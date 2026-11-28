@@ -5373,6 +5373,20 @@
  ],
  "Will Ethereum dip to $1,500 by December 31, 2026?": [
   {
+   "id": 8346,
+   "scanned_at": "2026-11-28T14:18:23.751763",
+   "date": "2026-11-28",
+   "agent": 58,
+   "market_price_t0": 58.8,
+   "edge": -0.007500000000000062,
+   "confidence": 0.585,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.58, 0.58). (0) Not resolved yet. The Binance data API's monthly klines put the lowest low in the window at 1505.68 (June 2026), and November's low so far is 1538.00, so no 1-minute low has reached $1,500. That read comes from the named source's own API, so the June near-miss does not count. (a) About 33 days remain, through Dec 31, 2026 23:59 ET. (b) If nothing changes, ETH sits about $1,645, roughly 9% above the strike, and the market resolves No. (c) No path: the $1,505–1,540 zone holds for a third time. Oversold RSI near 25–28, flushed open interest, a short-squeeze setup and the Dec 15 Glamsterdam testnet would drive a bounce, and BTC would hold $55k. (d) Yes path: a hawkish Dec 8–9 hike or a hot Dec 1–4 data run, tariff escalation and continued ETF outflows would push BTC below $55k. ETH's long-liquidation cluster near $1,550 would then cascade, and a single 1-minute wick only needs to print $1,500. On the numbers, a driftless barrier-touch model with 53–70% implied or realised vol over 33 days gives roughly 56–64%. That brackets the market's 58.75%, and I found no unpriced information strong enough to move far off it. Support has held repeatedly, but the strike sits inside the liquidation cascade zone, which roughly balances out, so I stay near the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8346",
+   "has_trace": true
+  },
+  {
    "id": 7772,
    "scanned_at": "2026-11-21T14:16:59.150322",
    "date": "2026-11-21",
@@ -8767,6 +8781,20 @@
  ],
  "Pete Hegseth out as Secretary of Defense by December 31?": [
   {
+   "id": 8356,
+   "scanned_at": "2026-11-28T17:29:39.509524",
+   "date": "2026-11-28",
+   "agent": 10,
+   "market_price_t0": 11.5,
+   "edge": -0.015,
+   "confidence": 0.64,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.10). (0) The condition has not been met. The War Department's Nov 26 article shows Hegseth still in office, making Thanksgiving troop calls, and no resignation, firing or successor has been announced. (a) About 33 days remain until Dec 31 ET, and an announcement alone would resolve Yes. (b) If nothing changes, the market resolves No. Trump has repeated his public backing as recently as Nov 27 (\"a great job,\" \"treated very unfairly,\" in the NY Post). Impeachment is dead for this Congress after the Nov 10 211-204 referral vote. Trump's post-midterm shake-up has so far hit White House staff (Wiles, Bauer, Hassett) rather than Hegseth. (c) No path: Trump keeps protecting him through the holidays and pushes any change into 2027, which is where Kalshi's longer-dated odds (about 43% by Q1, 53% by July) put most of the exit probability. (d) Yes path: an Esper-style December announcement timed so a successor can be confirmed by the 53-47 Republican Senate before Democrats take over. Trump has acknowledged that timing advantage, and the war is blamed for the midterm losses. Resignation calls from ex-aides Kasper and Ullyot and 24% favorability add pressure. Even so, no source shows a successor being lined up, and the one floated name (DeSantis) is reportedly not interested. The market anchor is 11.5% and has fallen steadily from post-election highs as nothing happened. With time decay and the fresh Nov 27 endorsement, I shade slightly below the market to about 10%, keeping a real tail for an abrupt Trump reversal.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8356",
+   "has_trace": true
+  },
+  {
    "id": 7781,
    "scanned_at": "2026-11-21T16:41:24.920332",
    "date": "2026-11-21",
@@ -11456,6 +11484,20 @@
   }
  ],
  "Will Bitcoin dip to $45,000 by December 31, 2026?": [
+  {
+   "id": 8348,
+   "scanned_at": "2026-11-28T15:09:45.846701",
+   "date": "2026-11-28",
+   "agent": 11,
+   "market_price_t0": 13.2,
+   "edge": -0.021500000000000005,
+   "confidence": 0.63,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.12). (0) Not resolved. Binance's own BTCUSDT klines put the lowest Low since Nov 24, 2025 at 55,130 (week of Nov 16–22, 2026). Spot is about $59.3k, so a YES needs a further drop of roughly 24%.\n(a) About 33 days remain, to Dec 31, 2026 23:59 ET.\n(b) Status quo: BTC stays in the $55–62k range and the market resolves NO.\n(c) NO scenario: the leverage flush is largely done and funding is neutral. Hedging clusters sit at $50–60k, and Strategy has a cash reserve, so no forced seller is identified. BTC chops or bounces through the Dec 8–9 FOMC and the Dec 25 expiry.\n(d) YES scenario: a hawkish FOMC (a hike or a 50bp signal) plus continued record ETF outflows breaks $55k. The cascade then runs through the $53.2k realized price and $50k, ending in a capitulation wick to $45k on a single Binance 1-minute candle.\nA driftless touch model at the ~52% DVOL gives about 7–8%. Using the skewed ~62% vol at the $50k strike gives about 14%, though implied vol usually overstates realized vol. December has never fallen more than 18% after a down November. The market's 13.15% looks somewhat rich, consistent with Polymarket's tendency to overprice tails relative to options. I shade it to about 10% while respecting the active bear trend and fat tails.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8348",
+   "has_trace": true
+  },
   {
    "id": 7775,
    "scanned_at": "2026-11-21T15:06:57.673556",
@@ -22774,7 +22816,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-11-28T11:43:37.702Z",
+  "last_sync": "2026-11-28T22:08:02.691Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -28497,6 +28539,20 @@
  ],
  "Will Magdalena Andersson be the next Prime Minister of Sweden?": [
   {
+   "id": 8370,
+   "scanned_at": "2026-11-28T21:39:49.062875",
+   "date": "2026-11-28",
+   "agent": 7.3,
+   "market_price_t0": 8.5,
+   "edge": -0.012499999999999997,
+   "confidence": 0.64,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.07). (0) Nothing is resolved yet. Regeringen.se, updated 26 Nov, still lists Kristersson, who is a caretaker and does not count. Andersson was already voted down on 15 Oct (99 yes, 248 no). The Speaker's third proposal, Kristersson for an M–C–KD–L government, goes to a vote on 30 Nov. C's förtroenderåd decides on 29 Nov.\n\n(a) About seven months remain before the 30 June 2027 deadline. The decisive events are the next two days, then a possible fourth vote around 18 Dec and a possible snap election by mid-March.\n\n(b) The status quo points to NO. C's leadership backs Kristersson, and TV4 reports a clear yes-majority in the council tally. Kristersson needs only 2 of C's 25 MPs to vote yes or abstain. If he takes office, the market resolves to him, since it counts only the first PM to assume office.\n\n(c) NO scenario: the council approves, Kristersson passes on 30 Nov, and Andersson resigns as S leader as Expressen sources suggest. Even if the council rejects the line, too few C MPs defect, or the fourth proposal goes to someone else.\n\n(d) YES scenario: the council rejects the line and Thand Ringqvist resigns. About 24 or more C MPs then vote no on 30 Nov. The Speaker returns the fourth vote to Andersson, and V accepts staying outside cabinet so S–MP–C can pass. Alternatively, S–V–C–MP wins a February/March snap election with Andersson still leading S, though her trust has fallen to 34%.\n\nRough chain math: council rejects ~35%, then the vote fails ~45%, then Andersson ends up PM ~35%. That gives about 5–6%, plus a small tail from the vote failing despite council approval, for roughly 7%. That is slightly below the 8.5% market anchor, with no new information strong enough to move further.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8370",
+   "has_trace": true
+  },
+  {
    "id": 7785,
    "scanned_at": "2026-11-21T18:16:48.499860",
    "date": "2026-11-21",
@@ -28760,6 +28816,20 @@
   }
  ],
  "Iran blockade lifted before Iran-Oman Hormuz agreement?": [
+  {
+   "id": 8364,
+   "scanned_at": "2026-11-28T20:02:56.873119",
+   "date": "2026-11-28",
+   "agent": 10.5,
+   "market_price_t0": 14.5,
+   "edge": -0.03999999999999998,
+   "confidence": 0.65,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.11). (0) Neither condition is met. CENTCOM's Nov 26 release and AP/Al Jazeera on Nov 27 show the blockade actively enforced, and the Iran-Oman framework (Aug 25 statement, mid-Nov understanding) still awaits formal approval. The market staying open shows those earlier statements did not qualify. (a) About 33 days remain until Dec 31. (b) Status quo: the blockade persists with no final Oman deal, which resolves No. (c) No: Trump holds the blockade (third carrier, decision point after New Year), or the Iranian parliament approves the Oman corridor deal and it is announced first. (d) Yes: a sudden mediated US-Iran package with the blockade lifted first, announced by Trump on social media as in June. Anchor and adjustment: this market is at 14.5%, but the sister 'US announces end of blockade by Dec 31' market at 13.7% is a strict upper bound for Yes. Part of that probability goes to No when an Oman deal is announced alongside or before a lift. The by-Dec-15 rung at 6.5% and Trump's post-New-Year framing also suggest the current price is slightly high, so I set Yes at about 10%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8364",
+   "has_trace": true
+  },
   {
    "id": 7716,
    "scanned_at": "2026-11-20T23:23:37.629036",
@@ -33125,6 +33195,20 @@
  ],
  "Claude 6 released by March 31, 2027?": [
   {
+   "id": 8362,
+   "scanned_at": "2026-11-28T19:11:10.545362",
+   "date": "2026-11-28",
+   "agent": 28.5,
+   "market_price_t0": 30.5,
+   "edge": -0.019999999999999962,
+   "confidence": 0.55,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.28, 0.29). (0) Not resolved. Anthropic's newsroom and models overview, both fetched 2026-11-28, show the newest models as Fable/Mythos 5.2 (Nov 9) and the 5.5 family. No version-6 name or ID appears anywhere.\n(a) About 4 months remain until March 31, 2027.\n(b) If nothing changes, the market resolves No.\n(c) No scenario: the model now in A/B testing ships as Opus 5.6 or Sonnet 5.6, and further 5.x point releases follow. The true generation jump keeps to the past 12.5–14.5-month gap between generations, landing around mid-2027. Anthropic's 'pace the frontier' posture and its post-IPO caution about releases reinforce this.\n(d) Yes scenario: a Jan–Mar 2027 Fable or Opus release (the next Mythos-class slot is roughly Jan–Feb on cadence) gets branded '6'. Anthropic made a similar whole-number jump from Opus 4.8 to Opus 5, and competition from OpenAI's GPT-6 branding could push the same way.\nAnchor: Polymarket sits at 30.5% and is trending down (-7.5% over 7 days). A stale Kalshi snapshot showed 44%, and the sibling Polymarket strike for June 2027 is 67.5%. Both put most of the probability after the deadline. The research adds no new signal the market lacks, and the only leaked IDs are 5.x. I shade slightly below the market to 28%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8362",
+   "has_trace": true
+  },
+  {
    "id": 6641,
    "scanned_at": "2026-11-07T21:39:49.494208",
    "date": "2026-11-07",
@@ -35049,6 +35133,20 @@
  ],
  "Will the Iranian regime fall by June 30, 2027?": [
   {
+   "id": 8353,
+   "scanned_at": "2026-11-28T16:41:58.999323",
+   "date": "2026-11-28",
+   "agent": 8,
+   "market_price_t0": 9.5,
+   "edge": -0.015,
+   "confidence": 0.63,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.08). (0) Resolution check: the condition is not met. Reporting from November 2026 (Iran International, CTP-ISW, Al Jazeera) shows Mojtaba Khamenei as Supreme Leader, still issuing directives. The IRGC and Basij answer to him, and Ghalibaf and Rezaei are leading talks with the US. Nothing shows the core structures dissolved or a provisional government formed. (a) About seven months remain until June 30, 2027. (b) If nothing changes, the Islamic Republic persists and the market resolves No. It has already survived Ali Khamenei's killing, the largest uprising since 1979 and nine months of war with its security forces intact, and it is expanding the Basij and executing protesters. (c) No: the regime grinds through the blockade, or reaches a Qatar-brokered deal that eases economic pressure. It suppresses the truckers' strike and third protest wave, and any renewed strikes after the new year do not produce defections. Even an IRGC takeover that keeps the core structures would not count. (d) Yes: renewed US-Israeli strikes in Q1 2027 combine with a rial collapse, fuel shortages and nationwide strikes to trigger the first real IRGC or Artesh split, and a provisional authority emerges within weeks, as fast as Romania or Egypt. I anchor on the Polymarket mid of 9.5%, which has fallen steadily from 19.5%. The sibling 'leadership change by June 2027' market sits at 15.5% and is a broader event that includes Mojtaba's death. Base rates (about 3-6% annual autocracy failure, elevated by the crisis) and INSS's finding that the security forces remain cohesive suggest the market is fair or slightly high. I shade down modestly to 8%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8353",
+   "has_trace": true
+  },
+  {
    "id": 8295,
    "scanned_at": "2026-11-28T00:40:09.341372",
    "date": "2026-11-28",
@@ -36371,6 +36469,20 @@
  ],
  "Will the lowest Baton Rouge river level be 6.00 ft or more by November 30?": [
   {
+   "id": 8359,
+   "scanned_at": "2026-11-28T18:23:34.486931",
+   "date": "2026-11-28",
+   "agent": 31.5,
+   "market_price_t0": 31.4,
+   "edge": 0.0010000000000000009,
+   "confidence": 0.525,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.27, 0.36). (0) Not resolved. USGS daily means show a window low of 6.38 ft (Nov 9), and the Nov 28-30 means are still pending. (a) About 2.5 days remain. (b) The status quo is a steep recession (6.68 ft on Nov 27). 15-minute data bottomed near 6.13 ft early Nov 28 and rebounded to about 6.7 ft, so Nov 28 likely clears. (c) No: the Nov 28 NWS forecast puts Nov 29 at 5.8-6.3 and Nov 30 at 5.6-6.0 (midpoint about 5.8), revised down from Nov 26. NWS midpoints tracked the USGS daily mean closely on Nov 27, upstream Memphis is at a new low, and the rise comes after the window. (d) Yes: the Nov 28 stall and rebound show the forecast is too low, and Nov 29-30 means hold at or above 6.00. The market mid is 31% with a wide spread. Given a forecast midpoint about 0.2 ft below the threshold and roughly 0.25 ft of error, I shade slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8359",
+   "has_trace": true
+  },
+  {
    "id": 7987,
    "scanned_at": "2026-11-24T08:16:32.384477",
    "date": "2026-11-24",
@@ -37024,6 +37136,20 @@
   }
  ],
  "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?": [
+  {
+   "id": 8350,
+   "scanned_at": "2026-11-28T15:57:15.523653",
+   "date": "2026-11-28",
+   "agent": 40.5,
+   "market_price_t0": 44,
+   "edge": -0.034999999999999976,
+   "confidence": 0.56,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.41, 0.40). (0) The October 28 leg is already a qualifying pause. The Fed's own release shows the range held at 3.75–4.00% on a 10-2 vote, and FRED DFEDTARU still reads 4.00. The December and January legs are still open. (a) About two months remain: Dec 9 must bring a hike of any size, and Jan 27 must bring a hold. (b) If nothing changes, the upper bound stays at 4.00% in December, and that resolves Other/No. The market does not expect that, since FedWatch prices a December hike at about 97–99%. (c) NO path: hot November CPI/PCE and Waller-style pressure lead to a 25bp hike in December, then another in January. Futures put that at about 57–65%, and JPM, BofA and Deutsche Bank all forecast it. (d) YES path: a 25bp or 50bp December hike, then a soft Dec 10 CPI (falling energy prices) or a weak jobs report or weak equities lead a guidance-averse Warsh Fed to wait until March. Citi and Fidelity's one-hike-then-wait view fits this path. The Polymarket anchor is 44%. Futures-implied odds for the joint sequence are about 35–40% (FatTail puts it at 39.3%), and the sibling Polymarket January market is reported at 54–64% for a hike. I shade slightly below the market toward futures, while noting that January odds have swung near parity within the past week.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8350",
+   "has_trace": true
+  },
   {
    "id": 7702,
    "scanned_at": "2026-11-20T19:44:50.031778",
@@ -38787,6 +38913,20 @@
  ],
  "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?": [
   {
+   "id": 8338,
+   "scanned_at": "2026-11-28T11:56:46.709284",
+   "date": "2026-11-28",
+   "agent": 48,
+   "market_price_t0": 48.5,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.54,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.47, 0.49). (0) The condition is not met and cannot be yet. FRED DFEDTARU and the Fed openmarket page put the upper bound at 4.00% after the Sept 16, 2026 hike, and the March 16-17, 2027 FOMC has not happened. (a) About 3.5 months remain until the March 17, 2027 statement, with the Dec 9 and Jan 27 meetings in between. (b) Status quo, meaning the Fed simply holds at the March meeting, resolves NO. (c) NO path: the Fed hikes in December and January and then pauses in March as inflation or equity stress eases. A 50bp move or a cut would also resolve NO. (d) YES path: the Fed keeps hiking at every other meeting (Dec hike, Jan hold, Mar hike), as Goldman, UBS and RSM forecast, or runs Dec-Jan-Mar as JPM, BofA, DB and BNP forecast, in 25bp steps while January CPI stays hot. The anchor is Polymarket at 48.5%. Sibling brackets sum to about 1.04, so the normalized price is about 47%. Kalshi's March 25bp hike is about 52% with a book summing near 105%, about 50% normalized. Polymarket's Dec-Mar path market puts all March-hike paths at about 44%. Investing.com reports pricing drifting toward shorter hike runs, and three-hikes-by-March odds fell from 52% to 35%. That points to a slight lean below the anchor, not a large move.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8338",
+   "has_trace": true
+  },
+  {
    "id": 7762,
    "scanned_at": "2026-11-21T11:07:23.689489",
    "date": "2026-11-21",
@@ -39008,6 +39148,20 @@
   }
  ],
  "Next Israeli government formed by November 30, 2026?": [
+  {
+   "id": 8367,
+   "scanned_at": "2026-11-28T20:51:11.373370",
+   "date": "2026-11-28",
+   "agent": 4.3,
+   "market_price_t0": 7,
+   "edge": -0.02750000000000001,
+   "confidence": 0.8300000000000001,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.04). (0) Resolution check: the condition has not been met. Credible reporting from Nov 28 (Times of Israel, Haaretz, Yahoo/Ynet, Al Jazeera) shows no government sworn in, and Netanyahu is still caretaker PM. The official Knesset and gov.il pages could not be read, so this rests on press reporting. (a) About two and a half days remain, until 11:59 PM ET on Nov 30, which is early morning Dec 1 in Israel. In practice that means a Knesset swearing-in session on Sunday Nov 29 or Monday Nov 30. (b) Status quo: every reported target date for the swearing-in is Wednesday Dec 2, a date tied to the anniversary of Eisenkot's son's death, or later. The mandate runs to Dec 6 and can be extended to Dec 20, so nothing forces him to move before Nov 30. (c) NO scenario: the Nov 29 Herzliya meeting with Netanyahu and the UTJ rabbinic approval expected around Nov 29 both take time. The coalition agreements are signed around Dec 2 and the confidence vote follows on Dec 2 or later. A new rotation-deal track could push it later still. (d) YES scenario: Eisenkot notifies Herzog and the Speaker on Nov 28 or 29, perhaps to shut out Netanyahu's lobbying of the haredi MKs. He holds the haredi portfolios himself and gets a snap minority-government vote passed on Nov 30. Advisers reportedly suggested an early announcement, but no source shows a session being scheduled. The Polymarket price of about 7% (bid 6, ask 8) looks slightly rich given that no reported plan points before Dec 2, so I shade it down to about 4.5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8367",
+   "has_trace": true
+  },
   {
    "id": 7789,
    "scanned_at": "2026-11-21T19:55:58.481951",
@@ -42187,6 +42341,20 @@
  ],
  "Will Denmark be 2nd in the World Happiness Report 2027?": [
   {
+   "id": 8342,
+   "scanned_at": "2026-11-28T13:31:40.779798",
+   "date": "2026-11-28",
+   "agent": 54.5,
+   "market_price_t0": 55.5,
+   "edge": -0.010000000000000009,
+   "confidence": 0.45999999999999996,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.50, 0.59). (0) Not resolved: no source shows the WHR 2027 ranking published or leaked. The official key-dates page sets publication for 20 March 2027, before the 1 April close and the 30 June fallback. Denmark's 2024–2026 score must beat Iceland and Costa Rica while Finland stays 1st. (a) About 3.7 months remain, and the underlying data are largely fixed. (b) Status quo is Iceland 2nd by 0.001 (7.540 vs 7.539) in WHR 2026. The appendix gives both a 2–4 rank interval, so the order is close to a coin flip, and two of three survey years carry over. (c) NO: Iceland's small, noisy samples land slightly high again, or Costa Rica (7.439, rising fast, 2nd among the young) closes its 0.10 gap; Danish youth wellbeing keeps slipping. (d) YES: Iceland regresses toward the 2023/2024 pattern, when Denmark led by about 0.06, and Denmark's structural edge among older adults restores the 2019–2025 run of 2nd places. Weighing Denmark against Iceland as roughly even, with a 10–15% Costa Rica tail, I land slightly below the 55.5% market anchor, giving partial weight to its recent +9% move.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8342",
+   "has_trace": true
+  },
+  {
    "id": 7622,
    "scanned_at": "2026-11-19T19:57:05.454181",
    "date": "2026-11-19",
@@ -43582,6 +43750,22 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.61, 0.63). (0) Not resolved: no January 2027 settles exist; latest Ornn OCPI-H200 settle is $6.79 (Nov 26), with Polymarket showing about $6.71 on Nov 28. (a) About two months until the 31-day January averaging window opens. (b) Status quo: if the index holds its Nov 18–28 range of $6.0–7.1, the January mean lands around $6.4–6.7, above $6.00. The Polymarket strike ladder ($5.50 at 74.5%, $6.50 at 50.5%, $7.00 at 33.5%) implies a January median near $6.50, consistent with the curve's implied $6.46. (c) NO: a sustained slide of about 10–12% takes the January mean below $6.00. Drivers would be the continued fade from the Nov 11 $7.75 peak, SpaceX re-listing Anthropic's 50k H200s at about $5 for early 2027, neocloud financing stress, slowing token spend, or a methodology change pushing resolution to a lower-priced fallback index. Monthly averages swung about 20% month to month (Sep $4.89, Oct $5.92, Nov $6.66), so this is plausible. (d) YES: tight spot supply and financing-driven demand for on-demand rentals keep December near $6.57 and January at $6.3–6.8. The $5 SpaceX quote is a reserved-style block excluded from the on-demand index and close to the old contract rate. A two-month-ahead mean with about 15% sd around $6.46 gives roughly 62–68%. I shade toward the 61.5% market anchor given the fresh bearish signals and unseen Nov 27–28 settles.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/8297",
+   "has_trace": true
+  }
+ ],
+ "Will the average Ornn H200 rental price in February 2027 be above $6.00?": [
+  {
+   "id": 8340,
+   "scanned_at": "2026-11-28T12:43:41.108512",
+   "date": "2026-11-28",
+   "agent": 60,
+   "market_price_t0": 61.5,
+   "edge": -0.015000000000000013,
+   "confidence": 0.45999999999999996,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.59, 0.61). (0) Not resolved: no February 2027 Ornn values exist yet. The index settled at $6.78 on Nov 27 and November to date averages $6.67 (data.ornn.com). (a) The averaging window is Feb 1–28, 2027, about 2–3 months away, which is a long horizon for a three-month-old index with ±10–15% daily moves. (b) Status quo: if the November $6.3–7.0 plateau holds, the February average is around $6.4–6.8 and resolves YES. The Polymarket implied curve puts February at about $6.3–6.4, and the venue prices YES at 61.5%. (c) NO: the spike unwinds toward October's $5.92 average or lower. Drivers include the reported SpaceX remarketing of about 50k H200s at roughly $5/hr for early-2027 delivery, falling B200/B300 prints and neocloud oversupply fears. A methodology change triggering fallback to lower non-Ornn benchmarks also favors NO. (d) YES: HBM/CoWoS tightness persists through H1 2027, provider list prices keep rising, monthly lows keep stepping up, and the February mean stays above $6.00. A center near $6.35–6.4 with about 20–25% three-month volatility implies roughly 60–62%, consistent with the market. I shade slightly lower for the SpaceX supply news and the small fallback-resolution risk.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8340",
    "has_trace": true
   }
  ]

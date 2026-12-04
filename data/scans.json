@@ -23250,7 +23250,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-04T13:46:47.311Z",
+  "last_sync": "2026-12-04T22:29:51.775Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -27185,6 +27185,20 @@
  ],
  "Russia military action against an EU country by December 31, 2026?": [
   {
+   "id": 8838,
+   "scanned_at": "2026-12-04T14:47:59.472094",
+   "date": "2026-12-04",
+   "agent": 19,
+   "market_price_t0": 23.8,
+   "edge": -0.04799999999999999,
+   "confidence": 0.505,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.20, 0.18). (0) Not met yet: the 20 Nov Kh-101s that fell in Poland are in the window, but Lublin prosecutors have established only origin and type, not intent, and Russia denies involvement. There is no consensus or Russian claim that the munitions were 'directed at' an EU target; earlier spillovers predate the window and the ship strikes were at sea. (a) About 27 days remain. (b) Status quo is NO. (c) NO: spillovers continue, more munitions are intercepted, no deliberate-intent finding arrives, and the strict rule language governs. (d) YES: the resolver weights Polish official framing ('intentional provocation', 'deliberately exploded', 'three strikes') on 20 Nov, or a new strike lands amid Peskov's 'symmetrical actions' threat and is read as deliberate. The market's jump from about 11% to 24% this week likely reflects adjudication risk and rhetoric rather than a new impact; I shade slightly below the 23.8% anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8838",
+   "has_trace": true
+  },
+  {
    "id": 8251,
    "scanned_at": "2026-11-27T11:39:39.408434",
    "date": "2026-11-27",
@@ -30724,6 +30738,20 @@
   }
  ],
  "Will no qualifying US-Iran senior diplomatic meeting take place by December 31, 2026?": [
+  {
+   "id": 8860,
+   "scanned_at": "2026-12-04T21:19:19.856010",
+   "date": "2026-12-04",
+   "agent": 91.5,
+   "market_price_t0": 91.5,
+   "edge": 0,
+   "confidence": 0.76,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.91, 0.92). (0) Resolution check: no source shows a qualifying senior-level US-Iran meeting since this market opened on Sep 22. The New York UNGA-sidelines contact on Sep 22–23 coincides with the opening date. The market is still trading actively and has moved from 13% to 91.5%, so it evidently was not settled by that contact. (a) About 27 days remain until the Dec 31, 11:59 PM ET deadline, and they include the holiday period. (b) The status quo is Yes. Axios (Dec 4) cites US officials saying no direct talks are planned and the two sides are \"not currently engaged in any negotiations.\" Trump says he is \"not looking\" for a deal and has deferred decisions to January. Rezaei, Ghalibaf and Araghchi all condition any meeting on seven preconditions that the US calls unacceptable. Low-level combat around Hormuz continues. (c) No scenario: inertia persists, the Pakistani and Qatari offers stay as message-passing, and any contacts remain technical or mediator-to-one-party, which the criteria exclude. (d) Yes would fail only if a mediator-led breakthrough came first. That could be Pakistan's Dec 4 Islamabad invitation or Qatar/UAE channels coordinated by Vance, leading to a quickly announced senior round with both delegations in the same city before New Year. Past rounds were convened within days of openings (Islamabad in April), so this tail is real but small. I anchor on the 91.5% market and hold roughly there, because the research reinforces the deadlock and surfaces no unpriced catalyst.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8860",
+   "has_trace": true
+  },
   {
    "id": 8283,
    "scanned_at": "2026-11-27T21:13:38.973807",
@@ -39083,6 +39111,20 @@
  ],
  "Will Anthropic have the #1 AI model at the end of December 2026?": [
   {
+   "id": 8850,
+   "scanned_at": "2026-12-04T18:00:04.829800",
+   "date": "2026-12-04",
+   "agent": 7,
+   "market_price_t0": 10.3,
+   "edge": -0.03249999999999999,
+   "confidence": 0.6799999999999999,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.07). (0) The question is not resolved yet. The publisher's Hugging Face dataset (Nov 22 snapshot) and the Dec 4 aggregators agree that Google holds Text Arena style-control ranks 1–3, with Gemini 4 Carbon at about 1527–1539. Anthropic's best model, Opus 5.5, is 4th–5th and roughly 20–25 points behind. (a) About 27 days remain until the Dec 31 noon ET check. (b) If nothing changes, Google stays #1 and this resolves NO. (c) NO path: Anthropic keeps its reported pause on general frontier releases (Amodei's Nov 30 essay, single-source but echoed by two reports). Google may also add Gemini 4.1 models in mid-December, which would raise the bar further. (d) YES path: a new Claude flagship (the rumoured Opus 5.6, possibly an 'Opus-next' in stealth testing) debuts above roughly 1535 and is ranked before Dec 31. A smaller path is Carbon's low-vote score drifting down sharply, but Argon and Neon would still sit above Anthropic. The market anchor is about 10% (mid, wide spread) and the higher-volume sibling 'best AI model' market is 9.5%. The release-pause report and Fable 5.2 failing to take Text #1 justify shading slightly below the anchor, while frequent crown turnover keeps it from going lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8850",
+   "has_trace": true
+  },
+  {
    "id": 8049,
    "scanned_at": "2026-11-25T01:45:13.871107",
    "date": "2026-11-25",
@@ -42511,6 +42553,20 @@
  ],
  "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?": [
   {
+   "id": 8863,
+   "scanned_at": "2026-12-04T22:13:58.360415",
+   "date": "2026-12-04",
+   "agent": 85,
+   "market_price_t0": 84.8,
+   "edge": 0.0024999999999999467,
+   "confidence": 0.6799999999999999,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.84, 0.86). (0) Not resolved. The market settles on the Dec 31, 2026 regular-hours close. NVDA closed Dec 4 at $138.81 (Yahoo/FMP), and on about 24.15B shares that is roughly $3.35T, below $4.00T. Reaching $4.00T needs a close of about $165.6.\n\n(a) About 27 calendar days and 18 trading days remain.\n\n(b) Status quo: if nothing changes, market cap stays near $3.35T, which resolves Yes. After-hours trading after the NT 10-Q filing pushed the price roughly 2% lower still.\n\n(c) Yes scenario: the overhangs keep the stock pinned through year-end. These include the delayed 10-Q with material weaknesses, the board probe of Huang, export-control and congressional scrutiny, and demand fears tied to OpenAI's reported revenue miss. A December penalty box leaves it under $165.\n\n(d) No scenario: a clean 10-Q filed within the Rule 12b-25 window (around Dec 9), a board clearance and a risk-on tape produce a roughly 20% squeeze. That kind of move is plausible given realized volatility near 124% and the +31% single-day jump on Nov 23 that briefly took it near $3.98T.\n\nOn the numbers: with at-the-money implied volatility of 63%, the needed log move of about 0.18–0.20 is roughly 1.05–1.15 sigma, which gives about 13–15% for No. Fat tails and the regime of realized volatility add a few points. The negative catalyst mix and the absence of a scheduled positive catalyst offset that. This lands almost exactly on the market's 84.75% Yes, so I stay close to the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8863",
+   "has_trace": true
+  },
+  {
    "id": 8287,
    "scanned_at": "2026-11-27T21:55:15.575391",
    "date": "2026-11-27",
@@ -43630,6 +43686,20 @@
   }
  ],
  "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be above $4T at the end of 2026?": [
+  {
+   "id": 8841,
+   "scanned_at": "2026-12-04T15:36:06.599366",
+   "date": "2026-12-04",
+   "agent": 14.5,
+   "market_price_t0": 17,
+   "edge": -0.024999999999999994,
+   "confidence": 0.63,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.14, 0.15). (0) Not resolved. Leg 1 is very likely already met: Nvidia's Nov 12, 2026 release and 8-K announced Huang 'has resigned' inside the window, the rules count the announcement itself with no reversal clause, and Polymarket's sibling 'announced resignation or removal again' markets imply the venue treats it as counting. I keep ~10% risk that the Nov 23 reinstatement is read as making it moot. Leg 2 is open: NVDA closed about $139.46 on Dec 4 (~$3.37T), and $4T needs ~$165.6 on ~24.15B shares, a ~19% rally. (a) About 18 trading sessions remain until the Dec 31 close. (b) Status quo leaves the cap near $3.4T, so 'Resigned/removed – Under $4T' wins and this contract resolves No. (c) NO: the AI sell-off from the OpenAI revenue report and the late 10-Q persists, and with no earnings before February NVDA ends December around $130–155. A fresh departure would likely push the cap down further. (d) YES: a clean 10-Q filing, the investigation clearing Huang, or an AI sentiment rebound drives a rerating like the Nov 23 +31% day, and NVDA closes at or above ~$166. With extreme realised volatility, a 19%+ move in four weeks is roughly a 13–21% event; times ~0.9 for leg 1 gives about 12–17%. The market's 17% sits at the top of that range and is falling, so I shade slightly below it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8841",
+   "has_trace": true
+  },
   {
    "id": 8261,
    "scanned_at": "2026-11-27T14:56:55.843027",
@@ -45103,6 +45173,20 @@
  ],
  "Will Anthropic be the #2 AI lab at the end of December 2026?": [
   {
+   "id": 8844,
+   "scanned_at": "2026-12-04T16:23:57.996868",
+   "date": "2026-12-04",
+   "agent": 22,
+   "market_price_t0": 22.1,
+   "edge": -0.0010000000000000009,
+   "confidence": 0.56,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.25, 0.19). (0) Not resolved. The resolution check rests on the publisher's Hugging Face text_style_control snapshot from 2026-11-22, the latest Text board. That snapshot has Google #1 (Gemini 4 Carbon 1526.5), Meta #2 (Muse Wonder Max 1511.9) and Anthropic #3 (Opus 5.5 High 1507.0), with overlapping confidence intervals. The 11-Nov Labs-view snapshot matches, showing Lab Rank 2 for Meta and 3 for Anthropic.\n(a) About 27 days remain until the 2026-12-31 noon ET check. That leaves room for one or two board republications and possibly a new model listing.\n(b) If nothing changes, Meta stays #2 and the market resolves NO. A displayed tie on Lab Rank still goes to the higher score under the tiebreak, which favours Meta.\n(c) NO scenario: Muse Wonder's lead of about 5 points persists on mature vote counts (~17k and ~19k), and Fable 5.2 (already listed at 1502) does not climb. Meta might also list its stronger Wonder Full on Text. A further NO path is an Anthropic model jumping to #1 and pushing Google to #2.\n(d) YES scenario: republication drift flips the order. Scores have moved 5–15 points between publications, and the Oct 28 board had Opus 5.5 at 1516 against Meta at 1499. Other routes are Fable 5.2 rising as votes accrue (it is strong in creative writing and English) or a rumoured Opus 5.6 listing in late December, with Google holding #1.\nSome trackers (BenchLM, whatisthelatest) show Anthropic ahead, but they likely mix the non-style-control subset, so I discount them. The market sits at 22% with a wide 10/34 spread on thin volume. Given that volatility and the possible release, I nudge slightly above it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8844",
+   "has_trace": true
+  },
+  {
    "id": 8016,
    "scanned_at": "2026-11-24T15:48:49.699216",
    "date": "2026-11-24",
@@ -45634,6 +45718,20 @@
   }
  ],
  "Will Ink launch a token by December 31, 2026?": [
+  {
+   "id": 8852,
+   "scanned_at": "2026-12-04T18:51:41.656704",
+   "date": "2026-12-04",
+   "agent": 7.3,
+   "market_price_t0": 8.7,
+   "edge": -0.014499999999999985,
+   "confidence": 0.6799999999999999,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.08). (0) Not resolved. Ink's X account (@inkonchain) posts from Nov 30 to Dec 3 show no INK launch. As of Dec 1–4, inkfnd.com, the edgex write-up and CryptoDiffer all say no token is live and no TGE date has been set. (a) About 27 days remain until 11:59 PM ET on Dec 31, 2026, and that stretch runs through the holiday period. (b) If nothing changes, this resolves No: no snapshot, checker, contract address or Kraken listing notice has appeared. The usual sequence of snapshot, then checker, then claim and listing would have to fit inside four weeks. (c) No path: the undated Dec 1 @inkfndhq \"follow for $INK info\" post turns out to be a routine or anti-scam reminder. The TGE then slips into 2027, consistent with 17 months of missed informal windows (Q2, then July–September, then Q3–Q4) and a weak market (BTC around $49.7k). (d) Yes path: Nado's points closed Nov 12 with locked balances, and claim infrastructure reportedly exists. The Dec 1 thread would then be followed by a quick announcement and an immediate Kraken listing with live trading before year-end. The market anchor is about 8% mid (bid 6%, ask 10%), and the sibling FDV markets imply a similar 7–8%. I find nothing unpriced that would move me much. The lack of any official date with four weeks left nudges me slightly below the mid.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8852",
+   "has_trace": true
+  },
   {
    "id": 8274,
    "scanned_at": "2026-11-27T18:31:03.086850",
@@ -46574,6 +46672,70 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.05, 0.05). (0) The condition has not been met. The DOJ Pardon Attorney list, updated Nov 23, does not name Huang, and no reporting through Dec 3 shows a grant. That includes the expected batch of 60+ clemencies, and no source puts Huang on it. (a) About 28 days remain, until Dec 31, 2026, 11:59 PM ET. (b) The status quo is No. Huang has not been charged, has not received a target letter, and has no named offense. AG Blanche, Vance and Trump all say he has no criminal exposure or that DOJ found no evidence. Trump called a pardon \"always an option\" but \"not necessary,\" and on Dec 3 said the probe should finish and Huang should keep working. (c) No path: the Dec 9 House Intelligence hearing and the Dec 17 Lutnick testimony pass without charges against Huang. Trump leaves him alone, and any preemptive pardons are saved for the end of his term. (d) Yes path: the Megaspeed/Alice Huang charges expected \"in the weeks ahead\" reach into Nvidia, or a false-statement referral comes out of the testimony. Trump, who intervened personally to get Huang reinstated and has issued preemptive pardons to Giuliani and others, then adds Huang to a year-end batch. The market sits at 7.1% and has drifted down, from 17.75% at the high and 16% after the reinstatement. I go slightly below it. Trump's own \"not necessary\" stance, Vance's dismissal, and the lack of any trigger favour No. Trump's unpredictability, an active clemency pipeline that bypasses DOJ, and a widening probe justify keeping a real tail.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/8773",
+   "has_trace": true
+  }
+ ],
+ "China ballistic missile launch by December 31?": [
+  {
+   "id": 8857,
+   "scanned_at": "2026-12-04T20:28:42.240739",
+   "date": "2026-12-04",
+   "agent": 9.5,
+   "market_price_t0": 10.9,
+   "edge": -0.014499999999999999,
+   "confidence": 0.61,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.09). (0) No source shows a qualifying launch since the market opened on 2026-11-14. The early-November Yellow Sea SLBM/ICBM claim, the October DF launches shown by CCTV, and the late-October missile used as a target for the Shiyan-33 interceptor all fall before the window. The resolution-source read found nothing for Nov 14 to Dec 4. (a) About 27 days remain, until Dec 31, 11:59 PM ET. (b) If nothing changes, the market resolves No. Taiwan's defence ministry reported on Dec 1–2 no signs of large PLA drill preparations, and there is no December NOTAM, maritime closure or announced test. The two notified open-ocean strategic tests came about 21 months apart (Sept 2024, July 2026), so a third so soon is unlikely. (c) NO scenario: December passes with amphibious and coast-guard activity and Zhuhai airshow displays. Domestic tests stay unannounced or carry no missile type, so no reputable outlet reports a specific ballistic launch. (d) YES scenario: a year-end drill like Justice Mission-2025 includes DF fire, or a YJ-20/21 anti-ship test is publicised. Alternatively, CCTV airs footage of a dated DF launch, or Taiwanese officials brief Reuters on an unannounced launch. The Oct–Nov cadence of reported or rumoured launches (DF-26 footage, a no-notice DF drill, three NOTAM sets) makes this genuinely possible. The market mid is about 11% (bid 7%, ask 14%, last trade 6%). Research adds no specific trigger, and some evidence (no drill preparations, half the 'peak season' gone) leans slightly toward No, so I sit at about 10%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8857",
+   "has_trace": true
+  }
+ ],
+ "AI lab announces Riemann Hypothesis solution in 2026?": [
+  {
+   "id": 8854,
+   "scanned_at": "2026-12-04T19:40:47.464967",
+   "date": "2026-12-04",
+   "agent": 45,
+   "market_price_t0": 46,
+   "edge": -0.010000000000000009,
+   "confidence": 0.42,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.45, 0.45). (0) The Riemann Hypothesis proof was announced Nov 20, 2026 by Anthropic staff mathematician Levent Alpöge on his personal site, 'working with Claude', and certified by the Lean FRO and Mathlib Initiative. No official Anthropic statement exists as of Dec 4, and the resolution-source read is 'unclear'. YES hinges on whether an employee's hedged personal post counts as an announcement by an 'official representative of the lab', or whether credible-reporting consensus ('the Anthropic announcement' per Nature) suffices. (a) About 27 days remain. (b) Status quo means continued corporate silence, leaving the outcome to resolver interpretation; the 21.5-point weekly drop to 46% suggests traders lean toward a strict reading. (c) NO: Anthropic stays silent through Dec 31 and the resolver deems the personal 'I believe' post insufficient. (d) YES: Anthropic or Amodei officially adopts the result before year-end, or the resolver accepts the CEO-cleared employee announcement plus press consensus. I find no unpriced information that justifies moving materially from the 46% anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8854",
+   "has_trace": true
+  }
+ ],
+ "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?": [
+  {
+   "id": 8847,
+   "scanned_at": "2026-12-04T17:12:54.522862",
+   "date": "2026-12-04",
+   "agent": 54.5,
+   "market_price_t0": 55,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.51,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.55, 0.54). (0) Resolution check: the 10–11 Nov Abu Dhabi round came before market creation on 12 Nov, so it does not count. No later senior meeting is confirmed as of 4 Dec 2026. What still has to happen is that the next qualifying meeting begins in the UAE before 31 Dec 2027.\n(a) About 13 months remain until the deadline.\n(b) Status quo: nothing is scheduled. Peskov calls Abu Dhabi the working venue but says other options exist, and the EU is pushing for a European venue.\n(c) NO path: the dispute over Europe's seat or US scheduling convenience moves the next round to Geneva, Istanbul or Europe. Alternatively, a Gulf security shock like March 2026 displaces it, or the track stalls past 2027. The sibling market prices 'no meeting by end-2027' at about 16%.\n(d) YES path: a US-brokered trilateral or POW-related follow-up round meets in Abu Dhabi in December or early 2027. That would match three of the four 2026 rounds and Russia's stated starting assumption, and Peskov's earlier venue calls proved accurate.\nAbout 84% chance of any meeting, times roughly 62–65% chance it is in the UAE, gives about 0.53–0.55. That matches the 55% market mid, so I stay at the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8847",
+   "has_trace": true
+  }
+ ],
+ "Will Ethereum reach $2,400 in December?": [
+  {
+   "id": 8836,
+   "scanned_at": "2026-12-04T14:00:58.118466",
+   "date": "2026-12-04",
+   "agent": 4.3,
+   "market_price_t0": 6.9,
+   "edge": -0.02650000000000001,
+   "confidence": 0.72,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.04). (0) Not resolved. Binance daily klines from data-api.binance.vision show a December high of $1,726, set on Dec 1 and partly before the ET window opened. Spot is about $1,580–1,590, so $2,400 needs about +50%.\n\n(a) About 27 days remain, until 11:59 PM ET on Dec 31.\n\n(b) Status quo is No. ETH just made a multi-month low near $1,480 on Dec 3, sits below all its key moving averages, ETF outflows resumed ($155M on Dec 3), and a Fed hike is near-certain on Dec 9.\n\n(c) No scenario: ETH chops between $1,450 and $2,000. Relief rallies stall at the EMA cluster around $1,750–2,110, as they have this downtrend, where bounces have been under 10–20%.\n\n(d) Yes scenario: the Dec 3 flush proves to be capitulation. A dovish Fed surprise or fading quantum fears triggers a reflexive short squeeze. ETH clears $2,100, then runs a further 14% to wick $2,400. This year's June-low rebound of about +55% shows the size is possible, but it took longer than a month.\n\nOn the math, a driftless touch probability at 60–70% implied volatility is about 2%, and fat tails lift that to maybe 3–5%. The market anchor is a 6.9% mid on a wide spread (6%/8%), but the last daily close was 2.8% and the last trade 5%. The $2,300 sibling at about 9¢ and $2,500 at about 5¢ look rich relative to the volatility math. I land slightly below the mid, at about 4%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8836",
    "has_trace": true
   }
  ]

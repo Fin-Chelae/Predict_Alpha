@@ -9047,6 +9047,20 @@
  ],
  "Pete Hegseth out as Secretary of Defense by December 31?": [
   {
+   "id": 8934,
+   "scanned_at": "2026-12-05T17:56:32.062100",
+   "date": "2026-12-05",
+   "agent": 10.5,
+   "market_price_t0": 12.5,
+   "edge": -0.01999999999999999,
+   "confidence": 0.63,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.11). (0) The condition has not been met. War.gov, updated Dec 5, still lists Hegseth as Secretary of War, and his Dec 5 schedule includes a Singapore bilateral and the Reagan Forum keynote. He was still issuing general-officer nominations on Dec 4. No resignation or removal announcement exists. (a) About 26 days remain until Dec 31 ET. An announcement alone would resolve Yes, but the holiday period cuts into that window. (b) If nothing changes, he stays and the market resolves No. Trump called the Dec 2 Washington Post replacement-shopping report \"FALSE\" on Dec 3, and the Pentagon says Hegseth will serve the full term. (c) No scenario: this plays out like the early-November replacement rumors, which faded after Trump's repeated votes of confidence. The impeachment push is dead in this Congress after the 211-204 referral vote, Democratic action can only come in January, and no willing successor has emerged (Ratcliffe reportedly prefers the CIA, DeSantis is focused on 2028). (d) Yes scenario: Trump decides to use the Republican lame-duck Senate, or wants to unlock a defense budget deal, and announces Hegseth's departure or a face-saving resignation before year-end. Pressure is real: four Post sources say an exit is \"when, not if,\" and his former chief of staff Joe Kasper has called for him to resign. The Polymarket anchor is 12.5% (bid 12, ask 13). The Kalshi ladder puts much more of the exit risk in Q1 2027 (Feb 1 at ~37%) than in December. I shade slightly below the market because of Trump's explicit denial, the confirmation timing that makes a December move impractical, and the failure of the November rumor cycle, while keeping meaningful weight on Trump's habit of firing people abruptly after denying it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8934",
+   "has_trace": true
+  },
+  {
    "id": 8356,
    "scanned_at": "2026-11-28T17:29:39.509524",
    "date": "2026-11-28",
@@ -14284,6 +14298,20 @@
   }
  ],
  "Will Ethereum hit $1,000 or $3,000 first?": [
+  {
+   "id": 8929,
+   "scanned_at": "2026-12-05T16:20:13.603496",
+   "date": "2026-12-05",
+   "agent": 67,
+   "market_price_t0": 69,
+   "edge": -0.019999999999999907,
+   "confidence": 0.62,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.66, 0.68). (0) Resolution check: neither level has been hit. Binance klines show the lowest low since February at 1,243.20 (Dec 5), above $1,000. The highest high was 2,807.34 (September), below $3,000. ETH last traded near $1,294. The price history points to Yes being the $1,000 side: Yes has climbed from 11.5% to 69% as ETH crashed. (a) About 26 days remain until Dec 31, 11:59 PM ET. (b) Status quo: if ETH stays between the two levels, the market resolves 50–50, so the Yes value is 0.5. (c) NO / 50–50 scenario: the $1,243–1,313 capitulation wick, with DVOL at its 100th percentile and extreme fear, marks a local low. ETH then bounces or ranges between $1,300 and $1,900 through the Dec 9 FOMC and never prints $1,000 on Binance. A $3,000 touch would need a gain of more than 130% and is roughly zero. (d) YES scenario: a hawkish FOMC, continued ETF outflows (14 straight days) and further long liquidations push a 1-minute wick to ≤$1,000. That is about a 23% drop, roughly 1σ on 90–110% implied vol over 26 days. Heavy trading in the Deribit Dec 25 $1,000 put shows traders are targeting that level. A barrier model gives a ~28–34% chance of touching $1,000. That implies a Yes payout of about 0.30 + 0.5×0.70 ≈ 0.65–0.67. This is close to the 69% mid inside a wide 63/75 spread, so I stay near the market, slightly below.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8929",
+   "has_trace": true
+  },
   {
    "id": 7713,
    "scanned_at": "2026-11-20T22:42:54.273579",
@@ -23334,7 +23362,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-05T11:56:12.363Z",
+  "last_sync": "2026-12-05T22:18:20.469Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -25906,6 +25934,20 @@
   }
  ],
  "Will Russia capture Orikhiv by December 31, 2026?": [
+  {
+   "id": 8941,
+   "scanned_at": "2026-12-05T20:27:01.152374",
+   "date": "2026-12-05",
+   "agent": 4.8,
+   "market_price_t0": 7,
+   "edge": -0.0225,
+   "confidence": 0.72,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.05, 0.04). (0) Nothing shows the condition met. ISW's text through December 1–4 mentions only a Russian advance 'west of Orikhiv' and an earlier 'infiltration mission' inside the city, which is a non-qualifying layer. DeepState does not mark Russian presence in Orikhiv, and Ukrainian forces say the city remains under their control. I could not view the map shading directly, but the text gives no sign of qualifying shading at the station. (a) About 26 days remain until December 31. (b) Status quo is No: the station is in the built-up area, and Russian lines (Mala Tokmachka, Novodanylivka) are still short of the outskirts on mapped sources. (c) No path: Russian micro-groups keep infiltrating through tree lines but ISW keeps them in the infiltration layer. Ukraine clears them, and the shading never reaches the station icon before the deadline. (d) Yes path: Russian groups dug into the southeastern outskirts near Pryvokzalna Street, the sector closest to the station, consolidate under the roughly 50k-troop push. ISW geolocates footage and upgrades the area to Assessed Advances covering part of the icon, and the shading persists one update cycle. There is a small extra tail from a settlement, but the ceasefire market sits at about 2.5%. The Polymarket anchor is 7% (bid 6, ask 8). ISW's latest updates show no Orikhiv movement, the General Staff reports no active operations on the axis on December 3, and Russia has repeatedly missed its Orikhiv deadlines. I therefore shade slightly below the market to 5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8941",
+   "has_trace": true
+  },
   {
    "id": 7805,
    "scanned_at": "2026-11-22T00:54:48.265471",
@@ -36239,6 +36281,20 @@
  ],
  "Will the Iranian regime fall by June 30, 2027?": [
   {
+   "id": 8936,
+   "scanned_at": "2026-12-05T18:45:31.066665",
+   "date": "2026-12-05",
+   "agent": 9,
+   "market_price_t0": 12.5,
+   "edge": -0.035,
+   "confidence": 0.585,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.09, 0.09). (0) The condition is not met. The resolution-source read and reporting from Dec 2–5, 2026 (GZERO, Al Jazeera, The National) agree that Mojtaba Khamenei and the IRGC still control the country. The 2026 handover from Ali Khamenei counts as succession, which the rules exclude. (a) About 207 days remain until June 30, 2027. (b) If nothing changes, the result is NO. The regime has absorbed the largest uprising since 1979, the killing of its Supreme Leader, a war and a naval blockade, and no security-force defections have been reported. (c) NO scenario: the regime muddles through winter and the anniversary protests, holding them down with lethal force as it did in January. It may also reach a deal or ceasefire with the US, or drift into an IRGC-dominated garrison state. All of these resolve NO under the continuity clause. (d) YES scenario: the fiscal collapse deepens, with oil exports at zero, unpaid salaries and inflation near 90%. The truckers' and bazaar strikes then merge with the Dec 28 anniversary into a nationwide uprising, which renewed Israeli or US strikes could reinforce. That leads to defections in the security forces and a provisional authority replacing the Islamic Republic. The market is at 12.5%, and the sibling contract for regime fall before 2028 is at about 16%. That implies traders see most of the risk in the next 7 months, which is consistent with the economic squeeze peaking this winter. Even so, the outside-view base rate is about 1–3%. Hawkish collapse calls (the Mossad Q1 2027 claim) have a poor record. Polymarket also tends to overprice long-shot YES outcomes. I therefore shade a few points below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8936",
+   "has_trace": true
+  },
+  {
    "id": 8353,
    "scanned_at": "2026-11-28T16:41:58.999323",
    "date": "2026-11-28",
@@ -38369,6 +38425,20 @@
  ],
  "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?": [
   {
+   "id": 8931,
+   "scanned_at": "2026-12-05T17:09:53.564824",
+   "date": "2026-12-05",
+   "agent": 38.5,
+   "market_price_t0": 42,
+   "edge": -0.034999999999999976,
+   "confidence": 0.555,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.39, 0.38). (0) Not resolved yet. The Fed's Oct 28 press release and minutes confirm the first leg was a hold at 3.75–4.00%. FRED DFEDTARU still shows the upper bound at 4.00% as of Dec 5. Two things still have to happen: a hike on Dec 9 and a hold on Jan 27. (a) The deadline is Jan 27, 2027, about 7.5 weeks away, with two decisions left. (b) If nothing changes, the Fed would hold in December, which resolves Other/No. But December hike pricing is about 97–100% across CME, OIS and Kalshi, so the question is really about January. (c) NO: the Fed hikes 25bp in December and either signals or delivers another hike in January. Waller, Logan, Musalem, hot core CPI and PCE, a 10-year above 5%, and CME's roughly 68–69% January hike odds all point this way. (d) YES: the Fed hikes 25bp (or 50bp) in December with no guidance, consistent with Warsh's no-signal style. December 23 PCE and January jobs data come in soft after November's −6k payrolls, and the 2027 voter rotation of gradualists skips January. That is the ABN AMRO and Bloomberg-survey path. Pricing gives roughly 0.97 × P(January hold). Polymarket's January no-change market sits near 43% (per a blocked-page snippet) and CME near 31%. The market's 42% sits at the dovish end of that range. Given that the survey consensus favours a January hold while futures are more hawkish, I shade slightly below the anchor to 0.39. I also allow small tail risks: January turning out to be the no-vote strategy meeting, or a December hold.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8931",
+   "has_trace": true
+  },
+  {
    "id": 8350,
    "scanned_at": "2026-11-28T15:57:15.523653",
    "date": "2026-11-28",
@@ -40285,6 +40355,20 @@
  ],
  "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?": [
   {
+   "id": 8924,
+   "scanned_at": "2026-12-05T14:44:52.248955",
+   "date": "2026-12-05",
+   "agent": 50,
+   "market_price_t0": 52,
+   "edge": -0.020000000000000018,
+   "confidence": 0.52,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.51, 0.49). (0) Nothing is resolved. The upper bound is 4.00% (FRED DFEDTARU, Fed open market page), and the March 16–17, 2027 decision is about 14 weeks away. (a) Before it come the December 9 FOMC with its new dot plot, the January 27 FOMC, and roughly three CPI and payroll prints. (b) The status quo of no change at March would resolve NO, but the Fed is clearly in a hiking cycle. Inflation is hot (core PCE 3.3%, headline 3.8%), almost all participants expect more hikes, and a December hike is about 97% priced. (c) NO path: the Fed hikes in December, hikes again in January, then pauses in March to stay near a one-hike 2027 median. Alternatively, the weak payroll trend (-6k in November), falling gasoline, tighter financial conditions and a more dovish 2027 voter rotation push it into a pause, as ABN AMRO, ING and JPMorgan AM expect. (d) YES path: the December hike is followed by either a January hold with hot CPI, making March 'the path of least resistance' (Goldman and RSM base case), or three straight hikes (JPMorgan, Musalem). The anchors are this market at 52%, Kalshi's same-meeting 25 bp hike at about 54%, and CME's marginal third-hike odds at about 48% as of Dec 1. All three sit in a tight 48–54% band. The research adds no clear unpriced information: the weak jobs report argues slightly NO, while sticky inflation and hawkish speakers argue YES. I stay near the consensus, shading a hair toward 50% given volatile path dependence and about a 2% chance of a 50 bp move.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8924",
+   "has_trace": true
+  },
+  {
    "id": 8338,
    "scanned_at": "2026-11-28T11:56:46.709284",
    "date": "2026-11-28",
@@ -40788,6 +40872,20 @@
   }
  ],
  "Marco Rubio out as Secretary of State by December 31, 2026?": [
+  {
+   "id": 8926,
+   "scanned_at": "2026-12-05T15:33:55.638969",
+   "date": "2026-12-05",
+   "agent": 6.3,
+   "market_price_t0": 7.2,
+   "edge": -0.009499999999999995,
+   "confidence": 0.715,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.06). (0) The condition is not met. The State Department biography still lists Rubio as Secretary of State, 'January 21, 2025 - Present', and December 2–5 reporting and official schedules show him active: the NATO ministerial in Brussels and White House meetings with European national security advisers. No resignation or removal has been announced. (a) About 26 days remain until 11:59 PM ET on December 31, 2026. An announcement alone would resolve Yes, even if the departure takes effect in 2027. (b) If nothing changes, he stays and the market resolves No. Since the midterm-driven exit rumors of November 5–8, Rubio has said serving the full term was 'always been my plan', Trump said 'I think so' when asked whether Rubio would stay, and the State Department called the reports fake news. (c) No: the rumor cycle fades as it did in November, when the adjacent 'out by Nov 30' market expired No. Rubio keeps holding both roles into 2027, and a 2028 run needs no resignation in 2026 because Vance decides in 2027. (d) Yes: as part of Trump's post-midterm reshuffle (Wiles replaced by Miller, Trump promising 'a few more changes') and amid a seven-official senior aide exodus, Rubio announces in December that he will leave in early 2027, possibly with Sergio Gor named as successor. I anchor on Polymarket's 7.2% mid, with a 5.75% last close and a falling trend. Kalshi's announcement market showed about 11% for this period, but that reading is snapshot-based and partly inconsistent. The research adds no fresh on-record signal beyond anonymous leaks and staff departures, so I stay slightly below the market, near an elevated base rate of roughly 2–3% per month adjusted upward.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8926",
+   "has_trace": true
+  },
   {
    "id": 8010,
    "scanned_at": "2026-11-24T14:17:47.510762",
@@ -44155,6 +44253,20 @@
  ],
  "Will Moonshot AI be added to the Chinese Military Companies list by June 30, 2027?": [
   {
+   "id": 8943,
+   "scanned_at": "2026-12-05T21:18:42.058059",
+   "date": "2026-12-05",
+   "agent": 9.5,
+   "market_price_t0": 12.5,
+   "edge": -0.03,
+   "confidence": 0.63,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.09, 0.10). (0) Not resolved: the June 8, 2026 list (188 entities) has no match for Moonshot, Kimi, Yuezhi or Anmian. There is no later 1260H release, and Nov 23-27 reporting still shows no designation of any kind. Alibaba's ~30-36% stake is a minority, so the parent-company route fails. (a) About 7 months remain, to 2027-06-30. (b) The status quo is No. Past update gaps were 12-17 months, and the deadline is ~12.7 months after the June 2026 update, so only the shortest cadence fits; I estimate ~30-40% for any new list in the window. (c) NO path: the next update slips past the deadline or omits Moonshot. Reasons for caution include DoD's WuXi injunction loss, the unenacted FY2027 NDAA, trade diplomacy that has gated list timing, Moonshot's founder control with no SASAC/MIIT trail, and Commerce/Treasury handling the Moonshot pressure. (d) YES path: an early-2027 or off-cycle update adds Moonshot on military-civil-fusion grounds, citing the Kratsios/Bessent distillation and chip-diversion accusations and backed by Congress's Sec. 1651 naming of Moonshot. No DoD leak or recommendation letter like the one that preceded the Alibaba/Baidu/BYD listings has appeared, and DeepSeek was held back in June. Starting from the market's 12.5% (trending down), ~35% for an update times ~25% for inclusion, plus a small off-cycle tail, gives about 9%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8943",
+   "has_trace": true
+  },
+  {
    "id": 8247,
    "scanned_at": "2026-11-27T09:22:59.009742",
    "date": "2026-11-27",
@@ -44442,6 +44554,20 @@
   }
  ],
  "Will Inde Navarrette be the #1 searched actor on Google this year?": [
+  {
+   "id": 8938,
+   "scanned_at": "2026-12-05T19:38:25.243696",
+   "date": "2026-12-05",
+   "agent": 53,
+   "market_price_t0": 51.5,
+   "edge": 0.015000000000000013,
+   "confidence": 0.42,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.53, 0.53). (0) Not resolved: the /year-in-search/2026/ page returns HTTP 404 and the hub still shows 2025 (Mikey Madison #1 actor). (a) About four months remain before the Mar 31, 2027 deadline, and release is expected within days (Dec 10 ~73–87%, Dec 15 ~96%), so non-release risk is tiny. (b) Status quo: Navarrette is the plurality favourite at 51.5% on Polymarket and ~58% on Kalshi. Her low-baseline breakout (Obsession >$500M, Rogue casting, SNL, awards buzz into December) fits Google's year-over-year spike ranking, as Madison and Katt Williams did. (c) NO: Russell Brand's November conviction, sentence and Dec 4 appeal produce a late global spike and Google labels him an actor, or Pattinson (18% on Kalshi) or a regional name tops the list, as the 2025 d4vd upset showed can happen. (d) YES: the standard spike list rewards Navarrette's sustained surge from near-zero, while Brand's high 2023–25 search baseline blunts his year-over-year spike and he may be classed as a comedian or personality. The recent 9-point Polymarket drop just before release is a mild warning sign given past insider trading on these markets, but Kalshi sits higher, so I land slightly above the Polymarket mid.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8938",
+   "has_trace": true
+  },
   {
    "id": 8269,
    "scanned_at": "2026-11-27T17:09:20.190801",
@@ -45773,6 +45899,20 @@
  ],
  "Will the average Ornn H200 rental price in March 2027 be above $5.00?": [
   {
+   "id": 8919,
+   "scanned_at": "2026-12-05T13:01:57.101486",
+   "date": "2026-12-05",
+   "agent": 65.5,
+   "market_price_t0": 66.5,
+   "edge": -0.010000000000000009,
+   "confidence": 0.5,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.67, 0.64). (0) Not resolved. No March 2027 values exist yet. The latest Ornn settle is $6.07 (Dec 4), and recent monthly averages are Oct $5.92, Nov $6.70 and Dec-to-date $6.49.\n(a) About 3–4 months remain. The resolving value is the mean of the daily settles across all of March 2027.\n(b) Status quo: the index plateaus in its Q4 range of $5.5–7, which resolves YES comfortably. The Polymarket-implied March forward sits around $5.84–5.94, about 15–20% above the strike.\n(c) NO scenario: the post-Nov-19 export-rule supply release deepens. Freed Chinese-reserved capacity is being resold, and multiyear rates are reported down 20–40%. SpaceX is reportedly marketing ~50k returned H200s at ~$5/hr for early-2027 delivery. Blackwell/Rubin supply and neocloud financing stress add to the pressure. Together these drag the index back toward its July (~$4.86) and September ($4.44) lows. An Ornn restatement or methodology change is a further NO path.\n(d) YES scenario: Hopper supply stays tight after Nvidia's China exit. Neocloud list prices stay at their Dec 1 step-ups (Crusoe $5.40, Hyperstack $5.00, CoreWeave $8.14), and other indices (Silicon Data, Thunder) show firm or rising rents, keeping March in the $5.5–6.5 range.\nThe market anchor of 66.5% is consistent with the January $5 strike at ~80%, the March $6 strike at ~52% and the recent downtrend. A simple volatility model gives somewhat higher odds, but recent negative momentum and the forward quote near the strike offset that. I stay close to the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8919",
+   "has_trace": true
+  },
+  {
    "id": 8240,
    "scanned_at": "2026-11-27T06:59:57.438543",
    "date": "2026-11-27",
@@ -45804,6 +45944,20 @@
   }
  ],
  "Will the average Ornn B300 rental price in March 2027 be above $12.00?": [
+  {
+   "id": 8916,
+   "scanned_at": "2026-12-05T12:16:20.072087",
+   "date": "2026-12-05",
+   "agent": 30,
+   "market_price_t0": 34.5,
+   "edge": -0.044999999999999984,
+   "confidence": 0.525,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.30, 0.30). (0) Not resolved: Ornn's OCPI-B300 page shows $10.74 on Dec 4, 2026, with no March data; YES needs the March 1-31 mean of finalized settles above $12.00. (a) About 3 months until the window opens, then a full 31-day average. (b) Status quo of about $10.74 is roughly 12% below the strike, so it resolves No; Polymarket's forward curve and sibling strikes imply a March mean near $11 (Above $11 at 49c, Above $12 at 35c). (c) NO: the index stays below $11.70 as Asian neocloud B300 resales (leases reportedly up to 20% below October), Rubin instances on AWS and SpaceX's spot cut to $10-12 keep on-demand prices soft; fallback sources sit at $7-10. (d) YES: strong demand (Nvidia says B300 rates are up 60%+ since launch), 15%+ early-2027 server price hikes and short-term rental demand lift the index back to October-type levels ($12.29 average) for all of March; high volatility ($9.70-$14.23 range) keeps this tail real. A lognormal with mean about $11 and about 18% three-month volatility gives roughly 30% above $12. I shade slightly below the 34.5% anchor because the oversupply news is fresh and the December $12 strike, at about 30% in late November, now looks set to fail, a sign the crowd has leaned too optimistic on upside strikes.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8916",
+   "has_trace": true
+  },
   {
    "id": 8223,
    "scanned_at": "2026-11-27T03:12:33.169432",
@@ -46134,6 +46288,20 @@
   }
  ],
  "Will the average Ornn H200 rental price in February 2027 be above $6.00?": [
+  {
+   "id": 8945,
+   "scanned_at": "2026-12-05T22:10:51.294744",
+   "date": "2026-12-05",
+   "agent": 50,
+   "market_price_t0": 54.5,
+   "edge": -0.04500000000000004,
+   "confidence": 0.44,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.50, 0.50). (0) Not resolved. No February 2027 settles exist; the latest Ornn settle is $6.07 on Dec 4, and a secondary report puts Dec 5 at $5.99. (a) About 12 weeks remain until the Feb 1–28 window, and resolution follows in early March. (b) Status quo: spot sits at the $6.00 strike. Polymarket-implied curves put the Feb '27 mean around $6.02–$6.20, so holding today's level is roughly a coin flip, and the anchor is the market's 54.5%. (c) NO: the post-spike slide from $7.75 continues. Supply loosens through China-rule reservation cancellations and Anthropic's roughly 50k returned H200s, offered at about $5/hr for early-2027 delivery. The index then reverts toward its Sep–Oct range of $4.44–$6.56. (d) YES: the December dip is just a pullback. Provider list-price hikes (Thunder mean $6.47, CoreWeave $8.14) and strong Hopper transaction demand hold the index in the $6.0–6.8 range through February. I shade slightly below the market for three reasons: momentum is downward (four straight declines), the supply-glut reports point specifically at early 2027, and the sibling January $6.00 market at 56.5% sits on a shorter horizon closer to the elevated December levels. The shade is small, given that the curve is noisy and monthly swings of 10–20% are routine.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8945",
+   "has_trace": true
+  },
   {
    "id": 8340,
    "scanned_at": "2026-11-28T12:43:41.108512",
@@ -47058,6 +47226,22 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.45, 0.44). (0) Not resolved. As of Dec 5, 2026, neither Prince, Cloudflare, an AI lab nor the NSA has named what the briefing covered. Every pointer toward elliptic curves is inference or rumour: Valsorda's reading of the advisory, Schneier's unnamed source saying \"P-256 broken\", the Drake and Bünz claims, and Ivezic's Amsterdam informants. (a) There are about 3.8 months left until March 31, 2027. (b) If nothing changes, details stay embargoed and the market resolves NO. Prince said \"we have time before any potential techniques are released\", the NSA reportedly asked the labs to pause cryptography work, and no disclosure date has been announced. (c) NO: the embargo outlasts the window. Or the finding turns out to be a quantum-circuit or resource reduction, which falls under the separate quantum option. Or a paper appears but nobody explicitly ties it to Cloudflare's briefing, or only one outlet reports the link. (d) YES: OpenAI or Anthropic publishes a classical sub-square-root ECDLP method for 256-bit curves, or several credible outlets report it as the subject of the briefing with Cloudflare among those briefed. This is plausible if it is timed around Chrome's reported March 15, 2027 P-256 CA distrust date. The signals for a classical elliptic-curve finding have weight: FT reporting that it is not RSA-2048, NCSC pointing to \"other algorithms\", Chrome acting on P-256, and Schneier's source. I put roughly 65% on the finding being an elliptic-curve weakness and about 65–70% on a qualifying confirmation arriving within the window. That gives roughly 0.43–0.46, which sits on the market's 46% mid, so I stay close to the anchor.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/8869",
+   "has_trace": true
+  }
+ ],
+ "P vs BQP proven equal by end of 2027?": [
+  {
+   "id": 8922,
+   "scanned_at": "2026-12-05T13:52:07.351436",
+   "date": "2026-12-05",
+   "agent": 9,
+   "market_price_t0": 16.5,
+   "edge": -0.07500000000000001,
+   "confidence": 0.585,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.10). (0) No listed source shows P = BQP proven as of 2026-12-05. There is no qualifying-journal paper, society statement, or Quanta/Nature/Science/Scientific American report. The only live claim is Shkreli's anonymous rumor, denied by OpenAI's Dan Roberts and Mark Chen, and Aaronson's posts suggest it was mangled; the real lab results look like galactic quantum Ring-LWE algorithms. (a) About 13 months remain to 2027-12-31. Journal review is too slow, so the realistic route is criterion (3): a public, likely Lean-checked proof that Quanta or Scientific American plus one more listed outlet describe as resolved. (b) Status quo is No, since no paper or named author exists. (c) No: the rumor fades as a garbled factoring/lattice result, and P = BQP needs both P = BPP and BPP = BQP; Aaronson gives BPP = BQP only ~30% of being true, and nothing appears. (d) Yes: amid unusual AI-lab output (VP≠VNP, Riemann and Navier–Stokes claims), a lab posts a formalized collapse proof, two listed outlets call it solved within weeks, and no error is flagged. The exact venue market sits at 0.165 (polymarket_related), with the market opened mid-rumor spike. I shade down because the rumor is denied, the statement is probably false by expert credence, and the resolution wording is strict, while keeping some weight on this world's AI-proof surprises.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/8922",
    "has_trace": true
   }
  ]

@@ -1207,6 +1207,20 @@
  ],
  "Will CATL be removed from Chinese Military Companies list by June 30, 2027?": [
   {
+   "id": 9038,
+   "scanned_at": "2026-12-07T01:42:18.606069",
+   "date": "2026-12-07",
+   "agent": 7.5,
+   "market_price_t0": 12,
+   "edge": -0.044999999999999984,
+   "confidence": 0.6499999999999999,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.07). (0) Not resolved. The June 2026 Federal Register list (2026-11571) still names CATL. The only delisting since then is WuXi AppTec's, ordered by a court on Nov 10, and no CATL removal notice appears as of Dec 7, 2026. (a) About 7 months remain until 11:59 PM ET on June 30, 2027. (b) If nothing changes, CATL stays listed and the market resolves No. DoD re-justified CATL's entry in June 2026 on MIIT/SASAC affiliation grounds, Congress (Moolenaar, Rubio) is pushing to keep it listed, and the House FY2027 NDAA would drop the fixed annual update, which weakens the mid-2027 republication route. (c) No: CATL's administrative reconsideration request, which has no deadline for a response, stays pending. CATL also does not sue, or sues too late to get an injunction and a compliance notice before June 30. (d) Yes: CATL sues soon and wins a preliminary injunction by spring, and DoW publishes a delisting notice as it did for WuXi. Alternatively, a Trump–Xi deal or a mid-2027 list update quietly drops CATL. The market sits at 12% with a falling 30-day trend. The research found no lawsuit, no DoD signal and no summit concession, and the courts' recent Hesai and DJI rulings left those designations in place. I therefore shade slightly below the market, while keeping some weight on Trump-era transactional diplomacy.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9038",
+   "has_trace": true
+  },
+  {
    "id": 8399,
    "scanned_at": "2026-11-29T05:49:37.357567",
    "date": "2026-11-29",
@@ -5397,6 +5411,20 @@
  ],
  "Will Trump's approval rating hit 35% in 2026?": [
   {
+   "id": 9043,
+   "scanned_at": "2026-12-07T02:44:46.905461",
+   "date": "2026-12-07",
+   "agent": 22,
+   "market_price_t0": 27.5,
+   "edge": -0.05500000000000002,
+   "confidence": 0.575,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.21, 0.23). (0) Not yet met. The resolution source (Silver Bulletin, updated Dec 4) shows about 36% approval. The lowest confirmed 2026 reading is 35.9% (Nov 24–25), and no source shows a value at or below 35.0%. The chart's exact decimals are paywalled, so a missed dip cannot be fully excluded, but secondary reports (Daily Kos, IBTimes, Wikipedia) put the low at 35.9%. (a) About 24 days of dates remain, through Dec 31, with finalization due by the Jan 4 noon cutoff. (b) Status quo is No: the line sits around 36.1–36.4%, roughly 1.1–1.4 points above the threshold, and Silver notes polling is sparse over the holidays, so the average moves slowly. (c) No: thin December polling, plus mixed inputs (YouGov at 37%, Harvard-Harris at 41%, Rasmussen at 41%), keep the line in the 35.8–37% range, and 35.9% stands as the 2026 low. (d) Yes: high-influence low-end pollsters (Reuters/Ipsos ~32%, CNN 34%, AP-NORC, Prolific ~33%) release in December. Lagged tariff and Nvidia/Huang base erosion then push the line down about 1 point, as it fell roughly 2 points from its post-midterm bounce in three weeks of November. The market's 27.5% is drifting down, falling 5.5 points in 30 days. The recent flat movement near the low (net -24.8 to -24.6) and the holiday polling drought argue for shading slightly below the market, though the series' volatility leaves a real path to Yes.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9043",
+   "has_trace": true
+  },
+  {
    "id": 8428,
    "scanned_at": "2026-11-29T15:30:42.455659",
    "date": "2026-11-29",
@@ -8826,6 +8854,20 @@
   }
  ],
  "NYSE marketwide circuit breaker before 2027?": [
+  {
+   "id": 9051,
+   "scanned_at": "2026-12-07T04:43:13.822976",
+   "date": "2026-12-07",
+   "agent": 3.5,
+   "market_price_t0": 5.1,
+   "edge": -0.0155,
+   "confidence": 0.77,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.04). (0) Resolution check: no source shows a Level 1, 2 or 3 marketwide halt between Nov 7, 2025 and today. The worst 2026 days were about -3.7% (Nov 20 close) and about -4.4% (Nov 5, intraday about -3.8% per another source), well short of the 7% trigger. The NYSE pages list no 2026 events. (a) About 17-18 trading sessions remain until Dec 31, 2026, and Level 1 and Level 2 can only fire before 3:25 pm ET. (b) If nothing changes, the market resolves No: the S&P sits around 7,297, and the Level 1 line is near 6,786. (c) No scenario: the Dec 9 Fed hike, which is about 92% priced, CPI, Broadcom earnings and the shutdown deadline pass with ordinary 1-3% moves, VIX stays in the low 20s, and the drawdown keeps its grind-and-rebound pattern into year-end. (d) Yes scenario: several shocks land together in the Dec 9-11 window, such as a hawkish dot plot, an Nvidia 10-Q or disclosure shock, a shutdown, and spillover from crypto deleveraging. That could hit a top-heavy, AI-concentrated index hard enough to gap it 7% or more before 3:25 pm. The anchor is Polymarket at 5% (bid 4%, ask 6%). The Dec 11 and Dec 18 sibling contracts trade at 1.5-2%, and Kalshi's equivalent is about 3%. A -7% day is more than a 5-sigma move at VIX around 22, and the base rate is only four trigger days since 2013, all in March 2020. The environment is genuinely stressed, which lifts the tail above that base rate, but long-shot bias likely inflates the 5% price. I shade slightly below the market, to about 3.5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9051",
+   "has_trace": true
+  },
   {
    "id": 8455,
    "scanned_at": "2026-11-30T00:54:39.461691",
@@ -21531,6 +21573,20 @@
  ],
  "Will Ukraine re-enter Obratne or Temyrivka by December 31?": [
   {
+   "id": 9030,
+   "scanned_at": "2026-12-07T00:04:25.766640",
+   "date": "2026-12-07",
+   "agent": 16,
+   "market_price_t0": 23,
+   "edge": -0.07,
+   "confidence": 0.51,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.16, 0.16). (0) Resolution check: the condition is not shown as met. ISW's own ArcGIS 'Claimed Ukrainian Counteroffensives' layer returned 0 features at the centre points of Obratne and Temyrivka. A wider box around both villages does touch one large counteroffensive polygon, last edited around Sept 28. The market is still trading, so that shading most likely does not overlap either village boundary, though this is unconfirmed. (a) About 24 days remain until Dec 31, and the shading must also survive the next ISW update. (b) Status quo is No. The Dec 4–5 ISW reports never name either village, the Hulyaipole front is static, and Ukrainian gains are being recorded elsewhere (southeast of Oleksandrivka, near Velyka Novosilka). (c) No: winter slows operations, Russia's roughly 50–70k troops on the Hulyaipole axis hold the line, and no geolocated Ukrainian presence appears in either hamlet before the deadline. (d) Yes: Ukraine already holds Novomykolaivka and Novohryhorivka next to Obratne, and Mashovets named Obratne as a Russian supply node and follow-on objective. ISW's Dec 1 method change also counts infiltration areas as Ukrainian gains, so a small geolocated raid or infiltration-clearing could get shaded. The market mid is 23%, but the spread is wide (16/30) and the last trade was 12%. The +10.5% weekly move has no specific news behind it in the research. I therefore sit near the bid, around 16%, giving weight to the proximity of Ukrainian lines.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9030",
+   "has_trace": true
+  },
+  {
    "id": 6724,
    "scanned_at": "2026-11-09T00:30:29.604793",
    "date": "2026-11-09",
@@ -23460,7 +23516,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-06T22:22:08.416Z",
+  "last_sync": "2026-12-07T13:22:57.694Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -33139,6 +33195,20 @@
  ],
  "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?": [
   {
+   "id": 9076,
+   "scanned_at": "2026-12-07T12:22:21.428582",
+   "date": "2026-12-07",
+   "agent": 58,
+   "market_price_t0": 55.5,
+   "edge": 0.025000000000000022,
+   "confidence": 0.475,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.55, 0.61). (0) Not met yet: the CPC RONI page shows first-published ASO 2.0 and SON 2.2 (~2.16 unrounded per PSL), so YES needs OND, NDJ or DJF to first print 2.3 or 2.4 with none at 2.5 or higher. (a) The remaining releases come around 5 Jan, 5 Feb and 5 Mar 2027, all before the 1 Apr close. (b) Status quo: the event is near its Dec–Jan peak and CPC's weekly relative Niño-3.4 is ~2.4; replacing September with a ~2.5 December gives an OND of about 2.35, which prints 2.4 and lands in the bin. (c) NO: overshoot. CPC's November outlook had OND and NDJ medians of 2.50 and 2.53 with ~60% odds of 2.5 or higher, weekly conventional indices are still at records, and an NDJ unrounded at ~2.45 or more prints 2.5. A stall at 2.2 is a minor route (~4% on the sibling market). (d) YES: OND or NDJ prints 2.3–2.4, capped by the lower-than-forecast SON, CPC's falling 2.5+ odds (83% to 60%), declining subsurface heat, the BoM relative index easing from 2.88, models running hot, and no historical RONI peak above 2.4. The market's 55.5% (vs 39.5% for 2.5+) already reflects the SON print, so I stay close to it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9076",
+   "has_trace": true
+  },
+  {
    "id": 8624,
    "scanned_at": "2026-12-02T00:51:48.977569",
    "date": "2026-12-02",
@@ -34894,6 +34964,20 @@
   }
  ],
  "Will the AfD be part of a German state government in 2026?": [
+  {
+   "id": 9029,
+   "scanned_at": "2026-12-06T23:07:05.743322",
+   "date": "2026-12-06",
+   "agent": 67,
+   "market_price_t0": 70,
+   "edge": -0.029999999999999916,
+   "confidence": 0.475,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.65, 0.69). (0) Not resolved yet. No state government includes the AfD as of Dec 6. Mecklenburg-Vorpommern (Schwesig re-elected in November), Berlin and Rhineland-Palatinate are closed off, so everything turns on the Saxony-Anhalt Minister-President vote on Dec 8.\n(a) There are about 25 days to the Dec 31 deadline. Ballots 1 and 2, a dissolution vote and ballot 3 can all fit before then, including a possible adjournment to Dec 15. A press-reported draft agenda has Siegmund's cabinet sworn in the same day if he wins.\n(b) If nothing changes, the Schulze caretaker cabinet stays and the market resolves No. Siegmund must actively win: 42 votes in ballots 1–2 (the AfD has 39), or a plurality of votes cast in ballot 3, where abstentions don't count. The BSW has pledged to abstain, and dissolution needs 42 votes, which the anti-AfD side likely can't muster.\n(c) No: the Dec 7 constitutional court ruling adds a 'no' option, or all 15 CDU members join SPD, Greens and Left behind a single alternative. That produces a 39:39 tie with zero defections, the caretaker government continues past Dec 31, and the market resolves No. A second No route is the resolution-source note that Siegmund will stand only in the first ballot. If true, he would need three secret CDU defectors, which removes the easy plurality path.\n(d) Yes: in a secret ballot, one or more CDU members defect or stay away (four outside votes went to the AfD Landtag president in October, and the CDU is badly divided). The third-ballot plurality rule then elects Siegmund, and he swears in his cabinet the same day.\nThe market's 70% is a reasonable anchor. I shade slightly lower for the unresolved court ruling, the claim that Siegmund will stand only in the first ballot, and the CDU's apparent move toward staying in the chamber and fielding its own candidate.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9029",
+   "has_trace": true
+  },
   {
    "id": 8448,
    "scanned_at": "2026-11-29T22:57:04.390924",
@@ -37539,6 +37623,20 @@
  ],
  "Jair Bolsonaro released from custody by March 31, 2027?": [
   {
+   "id": 9033,
+   "scanned_at": "2026-12-07T00:42:22.519392",
+   "date": "2026-12-07",
+   "agent": 9,
+   "market_price_t0": 20,
+   "edge": -0.11000000000000001,
+   "confidence": 0.705,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.09, 0.09) after one crux research pass. (0) The condition is not met. Reports from 5–6 Dec 2026 show Bolsonaro discharged from DF Star hospital and back under humanitarian house arrest, which the rules explicitly exclude. (a) About 3.8 months remain until 31 Mar 2027. (b) If nothing changes he stays under humanitarian house arrest serving 27y3m, which resolves No. (c) No scenario: the STF validates the Dosimetria Law by 15 Dec and Moraes recalculates the sentence. Even optimistic estimates put semi-open progression in late 2027 to 2028, and semi-open is still custody. Moraes's vote, joined 5-0 and confirmed by Migalhas and CNN Brasil, also calls any amnesty or indulto for these crimes unconstitutional, closing the political route. (d) Yes scenario: either Nunes Marques grants a suspension of sentence execution in the criminal revision (PGR opposes it, and he reportedly leans to a plenary referral rather than acting alone), or Lula grants a humanitarian indulto under an Alcolumbre deal around the February Senate vote, and it survives STF review. A third path is a sharp health decline prompting full suspension rather than continued house arrest. All of these are low-probability and unforeshadowed. The market sits at 20% after falling 18.5 points in 30 days. I go below it because every documented path either leaves custody in place or faces an explicit STF barrier, keeping some residual tail for an injunction or health shock.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9033",
+   "has_trace": true
+  },
+  {
    "id": 8662,
    "scanned_at": "2026-12-02T11:00:19.447613",
    "date": "2026-12-02",
@@ -37998,6 +38096,20 @@
   }
  ],
  "Saudi-Houthi ceasefire agreement announced by December 31?": [
+  {
+   "id": 9044,
+   "scanned_at": "2026-12-07T03:00:59.507869",
+   "date": "2026-12-07",
+   "agent": 5.5,
+   "market_price_t0": 7.5,
+   "edge": -0.019999999999999997,
+   "confidence": 0.75,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.05). (0) Resolution check: neither SPA nor Houthi sources nor credible reporting show any ceasefire agreement as of Dec 6-7. Fighting escalated over that period: the Houthis hit the Faisaliah Tower and Farasan, and the coalition announced a \"decisive military response.\" The Nov 30 Houthi proposal via Oman has gone unanswered, and Saudi envoy Radwan restated the UN-roadmap line at Doha. (a) About 24 days remain until 11:59 PM ET Dec 31. (b) If nothing changes, this resolves No. Positions are structurally incompatible: the Houthis want a bilateral deal with Riyadh, while Riyadh wants the UN roadmap with the Yemeni government. The only offer on the table may also be target-limited, which would not qualify. (c) NO scenario: tit-for-tat strikes continue through December, with only behind-the-scenes Oman or Iran contacts and leaked offers, and no joint dated announcement. (d) YES scenario: the US-Iran track resets (Qatar said \"within weeks\"), Iran leans on the Houthis, and Oman announces a general truce effective on a set date that Riyadh and Sanaa both confirm. Saudi economic pain and the lack of US backing make a sudden concession conceivable. The market sits at 7.5% mid (bid 6, ask 9) and has drifted down 16 points over 30 days. A related \"effective ceasefire\" market trades at 9%. With escalation intensifying, strict resolution criteria, and historical offer-to-deal gaps measured in months, I shade slightly below the market at 6%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9044",
+   "has_trace": true
+  },
   {
    "id": 8445,
    "scanned_at": "2026-11-29T22:16:51.397064",
@@ -39401,6 +39513,20 @@
  ],
  "Will Russia capture all of Chasiv Yar by December 31?": [
   {
+   "id": 9055,
+   "scanned_at": "2026-12-07T06:06:08.288069",
+   "date": "2026-12-07",
+   "agent": 14.5,
+   "market_price_t0": 21.5,
+   "edge": -0.06999999999999998,
+   "confidence": 0.555,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.15, 0.14). (0) Resolution check: the condition is not shown as met. The ISW storymap (finalized Dec 6) could not be read at the polygon level. No ISW text from Nov 7 to Dec 6 says Russia holds all of Chasiv Yar, and the September 30 strike of this same test resolved NO. (a) About 24 days remain until Dec 31, 11:59 PM ET. Shading must also persist through the next ISW update, so the effective window is slightly shorter. (b) Status quo: after about 32 months of fighting, ISW has never shaded the whole municipality, so if nothing changes the market resolves NO. Recent ISW and Ukrainian reporting is about Ukrainian counterattacks and a contested 'pocket' between Kostyantynivka and Chasiv Yar, plus ISW's finding that Russia failed to take any operationally significant objective in November. That points to stalled rather than accelerating Russian momentum. (c) NO scenario: the residual southwestern area stays unshaded or infiltration-only, which does not qualify, and fighting stays focused on the Kostyantynivka flank through year-end. (d) YES scenario: ISW acts on the Nov 7 Mashovets report of a Ukrainian withdrawal, or on new geolocated footage, and re-shades a small remnant as assessed control or advance. The rules' tolerance for a tiny unshaded border strip would then help. A settlement handover is very unlikely given the 5.5% ceasefire market. Market anchor: 21.5% mid, down 22 points over 30 days. That slide suggests traders watching the map see no completion. With no December evidence of a Russian push inside the town, I shade slightly below the market to about 15%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9055",
+   "has_trace": true
+  },
+  {
    "id": 8967,
    "scanned_at": "2026-12-06T03:36:29.612515",
    "date": "2026-12-06",
@@ -40046,6 +40172,20 @@
   }
  ],
  "Crypto Market Structure legislation becomes law in 2026?": [
+  {
+   "id": 9067,
+   "scanned_at": "2026-12-07T09:12:45.958001",
+   "date": "2026-12-07",
+   "agent": 2.5,
+   "market_price_t0": 20.8,
+   "edge": -0.1835,
+   "confidence": 0.875,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.03, 0.03) after one crux research pass. (0) Nothing shows the condition already met. Secondary reports (Forbes 11/11, coinperps ~11/24) and Bitwise SEC filings say H.R.3633 is not law; Congress.gov could not be read directly. (a) About 24 calendar days remain, but the Senate leaves around Dec 18 and the House around Dec 17, so only about 9–10 legislative days are left. (b) Status quo: no cloture refile or reconsideration is on the Senate floor schedule, funding and the NDAA fill the lame duck, the 119th Congress ends Jan 3, and the bill dies, so NO. (c) NO scenario: Congress passes the CR/NDAA without crypto text and adjourns; Moreno ('Zero', 'no scenario') and Hill ('not high') have already written off the lame duck, and Democrats, who take both chambers in January, have little reason to help. (d) YES scenario: Thune revives the Tillis motion to reconsider, an ethics deal flips about 10 Democrats, the Senate passes the substitute and the House clears it by Dec 17–18, or a full three-prong rider lands on the CR/NDAA. Neither path shows any sign of life. On the anchor: this market's 20.85% mid comes from a 4%/38% spread with a stale 2% last trade, so it is not informative. The deep sibling contract (Clarity Act signed in 2026, $26M volume) is at 2%, and Kalshi is about 1.2%. I anchor on those and land near 2–3%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9067",
+   "has_trace": true
+  },
   {
    "id": 6321,
    "scanned_at": "2026-11-03T20:29:32.041010",
@@ -41037,6 +41177,20 @@
  ],
  "Will OpenAI have the best Text-to-Image AI at the end of December 2026?": [
   {
+   "id": 9080,
+   "scanned_at": "2026-12-07T13:07:07.110009",
+   "date": "2026-12-07",
+   "agent": 77,
+   "market_price_t0": 75.5,
+   "edge": 0.015000000000000013,
+   "confidence": 0.61,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.77, 0.77). (0) The outcome is not yet resolved. The publisher's own Hugging Face snapshot (published 2026-11-29) and the Wayback copy of arena.ai both show OpenAI's GPT-Image-2.5 Sunburst at #1 (about 1430). OpenAI holds ranks 1–4, and the best non-OpenAI model, Microsoft's MAI-Image-2.7, trails by about 52 points. (a) The board is checked on Dec 31 at 12:00 PM ET, about 24 days from now. (b) If nothing changes, OpenAI wins. It has held #1 continuously since April 2026, and its lead also shows on BudgetPixel and Artificial Analysis. (c) NO path: Google ships its leaked Gemini 4-based Nano Banana Pro successor ('paper-volcano' / GEMPIX 3) in December, and it debuts above 1430 on the Overall board. This has precedent: Nano Banana Pro launched days after Gemini 3 Pro last year, and Google's earlier flagships took #1 on launch. The Gemini 4 base models shipped in Oct–Nov, and there are recent Cloud/Flow sightings. A much smaller chance is a surprise from xAI or Microsoft. (d) YES path: Google's launch slips into 2027, or it debuts below about 1430. Google's current best sits about 125 points behind, so a new model needs a large jump. OpenAI could also counter with its 'aurora' / GPT-Image-3 alphas. I put the chance of a Google launch before Dec 31 at roughly 40%, and the chance it then takes #1 by the check time at roughly 50%. That gives about 20–25% NO, consistent with the market's 75.5% mid. The recent 8-point drop likely already prices in the leaks, so I deviate only slightly.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9080",
+   "has_trace": true
+  },
+  {
    "id": 8439,
    "scanned_at": "2026-11-29T20:02:25.698330",
    "date": "2026-11-29",
@@ -41250,6 +41404,20 @@
   }
  ],
  "Will there be Houthi military action against Israel by December 31, 2026?": [
+  {
+   "id": 9046,
+   "scanned_at": "2026-12-07T03:42:35.026984",
+   "date": "2026-12-07",
+   "agent": 5,
+   "market_price_t0": 6.5,
+   "edge": -0.015,
+   "confidence": 0.705,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.05, 0.05). (0) Not resolved. The market opened 2026-09-30, so the April 4 open-area impact predates it and does not count. Sources (Wikipedia, ToI, CTP, Gulf coverage through Dec 7) show no Houthi launch at Israel since June 8–9, and those launches were all intercepted. (a) About 24 days remain until 11:59 PM IDT on Dec 31. (b) The status quo is No. The Houthis are fully committed to an escalating war with Saudi Arabia and Yemeni government forces, and have not fired at Israel for six months. (c) NO: Trump keeps holding Israel back on Iran until the new year and the Eisenkot government is still forming. The Houthis keep hitting Riyadh, and nothing is launched at Israel. Even if there is a brief flare-up, all launches are intercepted. (d) YES: a new Israeli government is sworn in mid-December and Israel or the US strikes Iran (Swan calls it a 'coin flip'; Trump says strikes 'would make sense'). The Houthis then resume launches at Israel as they did on June 8, and one missile or drone lands unintercepted on Israeli ground. That chain needs roughly 20% × 60% × 30%, about 4%, plus a small tail from other triggers. I anchor on the 6.5% Polymarket mid, which is in a 30-day downtrend, and shade slightly lower because of the strict non-interception requirement and short window.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9046",
+   "has_trace": true
+  },
   {
    "id": 8440,
    "scanned_at": "2026-11-29T20:44:25.517718",
@@ -43883,6 +44051,20 @@
  ],
  "Houthis enter Aden by December 31, 2026?": [
   {
+   "id": 9074,
+   "scanned_at": "2026-12-07T11:32:39.920367",
+   "date": "2026-12-07",
+   "agent": 7,
+   "market_price_t0": 10.5,
+   "edge": -0.03499999999999999,
+   "confidence": 0.64,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.07). (0) Not resolved. The resolution-source read and the Wikipedia timeline through Dec 6 show only missile and drone strikes on Aden (airport, Maashiq Palace, Tawahi and Khor Maksar facilities). Those are explicitly excluded, and no source reports Houthi ground forces in any of the listed districts. (a) About 24 days remain until 11:59 PM ET on Dec 31. (b) The status quo is No: the front has been largely static since the Nov 15 Bab al-Mandab withdrawal. Houthi lines sit about 60–100 km out, at Tur al-Bahah, Al-Maqatirah and Jabal Kharaz, and contested fighting continues in northern Lahj. (c) No scenario: fortified lines, Giants and Shield brigades held back for Aden's defence, and round-the-clock Saudi close air support behind a declared 'red line'. The Houthis keep favouring siege and attrition, as at Taiz, and a senior Houthi official said on Nov 17 they did not intend to advance further. (d) Yes scenario: a rear-area infiltration in Lahj succeeds and cuts the Taiz–Aden or Mokha–Aden supply roads. Southern units then withhold forces over the secession dispute, and a rapid collapse lets Houthi units reach Sheikh Othman or Dar Sad, much as they took Al-Maqatirah in three days. A less likely route is an armed Houthi cell operating inside the city that credible reporting treats as 'entry'. The market anchor is 10.5% and falling (-7 points over 7 days), and later-dated sibling contracts are priced at 16.5% (Jan) and 30.5% (Mar). Given no reported advance since mid-November and a 60+ km gap through prepared defences, I shade slightly below the market to about 7%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9074",
+   "has_trace": true
+  },
+  {
    "id": 8443,
    "scanned_at": "2026-11-29T20:57:44.485630",
    "date": "2026-11-29",
@@ -45015,6 +45197,20 @@
  ],
  "Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%?": [
   {
+   "id": 9069,
+   "scanned_at": "2026-12-07T09:57:42.205018",
+   "date": "2026-12-07",
+   "agent": 68.5,
+   "market_price_t0": 69.5,
+   "edge": -0.009499999999999953,
+   "confidence": 0.62,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.69, 0.68). (0) Not resolved yet. SIDRA shows IPCA at 4.10% year to date through October. November is due Dec 11 and the resolving December print on Jan 12, 2027. For YES, November and December together must compound to about 0.86–1.33%. (a) About five weeks remain, with two monthly prints still to come. (b) Status quo: the Focus median is 5.17% (Nov 30) and sell-side houses (XP, Genial, Rico) sit at about 5.2%, all inside the bucket but only about 0.15–0.2pp above its 5.00% floor. Polymarket's 69.45% mid reflects that. (c) NO scenario: downside surprises continue, as with the October IPCA, October IPCA-15 and November IPCA-15. November comes in near 0.30% (XP's cut forecast), and December comes in around 0.5% under the green energy flag with fresh produce reversing. That leaves 2026 at 4.9x%; the upside path above 5.49% needs more than 1.33% and is a thin tail. (d) YES scenario: November lands around 0.35–0.45%, supported by FGV IPC-S at 0.48% and IPC-Fipe at about 0.43–0.50%, and December lands around 0.55–0.75% on food, giving roughly 5.0–5.4%. Taking about a 0.2pp standard error on the two remaining months around a roughly 5.15% center, I get about 22–25% below 5.00% and about 5% above 5.49%. That is roughly in line with the market's anchor, so I stay near it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9069",
+   "has_trace": true
+  },
+  {
    "id": 8461,
    "scanned_at": "2026-11-30T03:02:21.858801",
    "date": "2026-11-30",
@@ -45074,6 +45270,20 @@
   }
  ],
  "Next Russia-Ukraine-EU Trilateral Diplomatic Meeting by December 31, 2026?": [
+  {
+   "id": 9072,
+   "scanned_at": "2026-12-07T10:46:57.550355",
+   "date": "2026-12-07",
+   "agent": 5.3,
+   "market_price_t0": 7.5,
+   "edge": -0.022499999999999992,
+   "confidence": 0.72,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.05). (0) No source shows a qualifying meeting so far. The Nov 10–11 Abu Dhabi round had the Europeans meeting only Ukraine and the US separately, and the Dec 4 call was virtual and without Russia. The resolution-source read confirms no date or venue is set as of Dec 7. (a) About 24 days remain, and late December includes the holidays. Russia's holidays run to Jan 8. (b) If nothing changes, the result is No: there is no scheduled round, the Kremlin is calling a multilateral format 'possibly pointless' after the transcript row, and Moscow conditions European participation on envoys first coming to Moscow, which Kallas rejected on Dec 3. (c) No path: there is no further round in 2026, or a US-Russia-Ukraine round happens in Abu Dhabi with Europeans again meeting Ukraine only on the sidelines. Even an E5-only European seat would fail, because the rules require EU-institution officials. (d) Yes path: Washington pushes Moscow to accept a hurried Abu Dhabi plenary in mid or late December under the Politico-reported structure, which names the EU as a participant. An official from Costa's or von der Leyen's office would then sit in the same session with Medinsky and Umerov. Precedent shows rounds can be confirmed within days, so this is possible but needs several unconfirmed steps. The market sits at 7.5% and is trending down, and the research supports a slightly lower figure. I stay near the anchor because rounds have been announced on short notice and Witkoff and Kushner claimed Putin agreed to include Europeans.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9072",
+   "has_trace": true
+  },
   {
    "id": 8484,
    "scanned_at": "2026-11-30T08:25:57.883880",
@@ -46729,6 +46939,20 @@
  ],
  "Magdalena Andersson announced resignation or removal by December 31, 2026?": [
   {
+   "id": 9040,
+   "scanned_at": "2026-12-07T02:17:15.342257",
+   "date": "2026-12-07",
+   "agent": 14.5,
+   "market_price_t0": 18.5,
+   "edge": -0.03999999999999998,
+   "confidence": 0.61,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.15, 0.14). (0) No source shows a qualifying announcement. The S homepage still presents Andersson as leader (news through 3 Dec), and repeated reports from 30 Nov to 6 Dec quote her saying she will stay and lead the opposition. (a) About 24 days remain until 31 Dec, and much of that is December budget votes followed by the Swedish holiday shutdown. (b) If nothing changes, she stays through year-end and the market resolves No. (c) No path: S rallies behind her through the S-V-MP budget fight against the Kristersson minority government, citing the risk of an extra election. Any handover is then timed to January, the spring district meetings, or an extra congress \"after New Year\", which is what even critics like Greider, Palm and Reformisterna propose. (d) Yes path: after the budget votes, with trust collapsed to 23% (a Novus analyst compared it to Sahlin before her exit) and pressure from the SSU and Reformisterna, she announces an orderly handover timetable before Christmas. That would count even if she stays in office for months. Sahlin announced roughly two months after her 2010 defeat, which is close to the current gap. The market fell from 59% to 18.5% as she reaffirmed staying, and the March 2027 market sits at 53.5%, consistent with a departure that is likely but expected later. I shade slightly below the market because the December calendar and the absence of any board move make a pre-New Year announcement less likely, though a sudden personal decision remains a real tail.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9040",
+   "has_trace": true
+  },
+  {
    "id": 8405,
    "scanned_at": "2026-11-29T07:59:42.990063",
    "date": "2026-11-29",
@@ -47746,6 +47970,134 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.35, 0.31) after one crux research pass. (0) Not resolved: NBS's latest release is October CPI at 0.7% y/y; November CPI is due 12-09 and December around Jan 9-11, 2027. (a) About five weeks and two prints remain, and the rules resolve on the December y/y 'Growth Rate Y/Y' column, not the 0.9% Jan-Oct average. Anchor: Polymarket at 39%; sibling November markets price November y/y at 0.6% or below with about 90% probability, consistent with the Standard Chartered and Lundgreen 0.5% calls. (b) Status quo: December y/y is roughly November y/y plus December 2026 m/m minus the +0.2% December 2025 base; with a typical December m/m of 0.0 to +0.1%, a November print near 0.5% implies December around 0.3-0.4%, below the band. (c) NO: November prints 0.4-0.5% on easing food and fuel, December m/m is flat against the tough base, and December y/y lands at 0.3-0.5%. (d) YES: November m/m only matches its soft -0.1% base and y/y holds near 0.7%, or December gets a vegetable or cold-snap spike, early Lunar New Year stocking and energy pass-through, keeping y/y at 0.6% or above. Monthly forecast errors of 0.1-0.5pp keep this uncertain, and a small chance of the resolver using the full-year average (about 0.8-0.9%) adds to YES. Net, I lean slightly below the market.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9009",
+   "has_trace": true
+  }
+ ],
+ "Will Zhang Guoqing be the next Party Secretary of Shanghai?": [
+  {
+   "id": 9064,
+   "scanned_at": "2026-12-07T08:26:29.347892",
+   "date": "2026-12-07",
+   "agent": 80.5,
+   "market_price_t0": 92,
+   "edge": -0.1150000000000001,
+   "confidence": 0.435,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.79, 0.82) after one crux research pass. (0) Resolution check: the condition is not yet met. Xinhua, People's Daily and shanghai.gov.cn carry no appointment, and the post has been vacant since Chen Jining was placed under investigation on 2026-11-24. (a) About 6.5 months remain before the 2027-06-30 deadline, and both precedent (6 months at most in 2006-07) and the 'none' market at about 1% suggest someone will be named before then. (b) Status quo: Zhu Zhongming runs Shanghai day to day, and an acting arrangement does not count. If nothing changes, the post stays vacant, but that is unlikely to last to June. (c) NO: the Dec 7 rumours from Deng Yuwen and others prove baseless, as Edwin Chiang claims. The centre then names a provincial chief (Zhao Yide, Yin Li and others) or another Politburo member, possibly after a long gap. (d) YES: Xinhua soon issues a notice that Vice Premier Zhang Guoqing will concurrently (兼任) serve as Shanghai secretary, following the Zhang Dejiang/Chongqing 2012 and Wei Jianxing/Beijing 1995 dual-hat template. Zhang was already among five wire-listed interim candidates and fits the norm that the Shanghai secretary sits on the Politburo. The market anchor is 92%, up from about 46% within a week, but the move appears driven entirely by unsourced X posts. The Dec 7 Politburo readout was economic only, and one commentator directly denies the rumour. I shade below the market to about 79% because the load-bearing claim has no official or mainstream confirmation, while still crediting the rumour's specificity, its several sources and the market's conviction.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9064",
+   "has_trace": true
+  }
+ ],
+ "Will the average Ornn B300 rental price in December 2027 be above $10.00?": [
+  {
+   "id": 9062,
+   "scanned_at": "2026-12-07T07:39:35.714443",
+   "date": "2026-12-07",
+   "agent": 47,
+   "market_price_t0": 53,
+   "edge": -0.06000000000000005,
+   "confidence": 0.42,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.48, 0.46). (0) Nothing is resolved yet. Ornn's page shows the OCPI-B300 at $10.45 on Dec 6, 2026, and no December 2027 values exist. (a) About 12 months remain; resolution depends on the mean of the December 1–31, 2027 daily settles. (b) If nothing changes, the index sits about 4.5% above the $10 strike and YES would win narrowly. But the index has been falling: down 20.6% in 30 days, from monthly averages of $12.29 in October to $11.46 in November to $10.67 so far in December. Other B300 price measures run lower (Silicon Data $8.61, listed on-demand median about $9.50). (c) NO scenario: 2027 supply arrives (SpaceX 3 GW, Nvidia AICP capacity, ex-China capacity) and Rubin reaches broad availability. Normal generational decay then pushes Blackwell on-demand rates below $10, consistent with the Polymarket curve sloping to $8.65 by December 2028. (d) YES scenario: HBM and packaging limits and Rubin delays extend Blackwell's tightness through FY2028, as NVIDIA's CFO said. The November dip then proves a reversion from the October spike, and the on-demand index holds at $10.5–12, as H100 prices defied decay in 2026. The market is at 53% (bid 52 / ask 54, up 7.5 points in 7 days), while the cross-strike implied Dec 2027 mean of $9.91 points to roughly 48–50%. There is also a small risk of a methodology change or discontinuation forcing a 50-50 resolution. I shade slightly below the market because of the downtrend and the lower readings from other price measures.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9062",
+   "has_trace": true
+  }
+ ],
+ "Will Hy4 debut at a score of at least 1480 by June 30, 2027?": [
+  {
+   "id": 9059,
+   "scanned_at": "2026-12-07T06:51:28.596725",
+   "date": "2026-12-07",
+   "agent": 13.5,
+   "market_price_t0": 17,
+   "edge": -0.035,
+   "confidence": 0.5349999999999999,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.13, 0.14). (0) Resolution check: the condition has not been met. Arena's own Hugging Face dataset (text, no-style-control, latest snapshot 2026-11-22, repo modified Dec 5) has no Hy4 row. Arena's changelog through Dec 4 lists Hy4 only on the Agent and WebDev boards. Two things must still happen: a non-AutoEval Text listing, and a style-control-off score of at least 1480.\n(a) About 7 months remain, until June 30, 2027.\n(b) Status quo: no Text listing, which resolves NO.\n(c) NO scenario: Arena keeps Hy4 off Text, or adds it at around 1450–1475. That is plausible because Tencent's Hy3 sits at 1440 on this board, about 15 points below its style-controlled score. Hy4's Intelligence Index of 35 also trails Kimi K3.1 Pro, which scored only about 1483 with style control on.\n(d) YES scenario: Arena adds Hy4 to Text and the larger 770B model gains about 40 points over Hy3, matching the Hy3-preview-to-Hy3 step of +39. It would then land near the Kimi and MiMo tier of 1480–1483.\nMarket anchor: the venue mid is 17%. The ladder runs 76.5% at 1440, 40% at 1460 and 4% at 1500, which implies the market prices a listing as fairly likely. I shade slightly below the market for two reasons. First, there is no Text listing after 33 days despite heavy traffic and Arena data on Hy4 elsewhere. Second, 1480 on the harsher no-style-control board needs a Tencent jump beyond the median Chinese flagship debut. The only number at or above 1480 is the unofficial openlm.ai figure of 1505, which is weak evidence.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9059",
+   "has_trace": true
+  }
+ ],
+ "Will Perplexity not IPO by December 31, 2027?": [
+  {
+   "id": 9053,
+   "scanned_at": "2026-12-07T05:20:43.376613",
+   "date": "2026-12-07",
+   "agent": 70,
+   "market_price_t0": 49,
+   "edge": 0.20999999999999996,
+   "confidence": 0.5800000000000001,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.71, 0.69) after one crux research pass. (0) Not resolved: no listing page, ticker, S-1 or confidential filing exists per Forge, Admiral Markets (Nov 13) and late-Nov coverage; Yes fails only if Perplexity files, clears SEC review, roadshows and closes a first trading day by Dec 31, 2027. (a) About 12.8 months remain. (b) Status quo is no IPO, which resolves Yes. Anchor: the Polymarket mid of 0.49 is a thin, wide quote (bid 0.32 / ask 0.66, last 0.65); Kalshi's same-horizon contract prices an IPO before 2028 at 34% on a looser criterion (S-1 effectiveness, pricing or ticker), implying 66%+ for no first-day close in 2027. The mid appears not to reflect the CEO's Nov 26 walk-back of his Nov 16 Q1 2027 filing remark ('2028 is our mental model' when asked about H1 2027), the lack of audited financials, cash generation only hoped for late 2027, a reportedly completed but unannounced $30B private round removing the need for capital, heavy live litigation, and a choppy post-Anthropic AI tape. (c) No: a confidential filing in Q1-Q2 2027 as ARR compounds, a reopened AI window, and a Q3-Q4 2027 listing, feasible on a 3-6 month filing-to-listing path. (d) Yes: management holds its consistent 2028 anchor (stated since March 2025), the filing slips past mid-2027 or markets stay hostile, or Perplexity is acquired. I put a 2027 first-day close at roughly 25-30%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9053",
+   "has_trace": true
+  }
+ ],
+ "Will Alexandria Ocasio-Cortez announce a Presidential run before 2028?": [
+  {
+   "id": 9050,
+   "scanned_at": "2026-12-07T04:34:20.896933",
+   "date": "2026-12-07",
+   "agent": 37.5,
+   "market_price_t0": 40,
+   "edge": -0.025000000000000022,
+   "confidence": 0.51,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.37, 0.38). (0) Not resolved. All sources dated through Dec 7, 2026 (NBC, Washington Post, Latin Times, 2028 Tracker) say AOC has made no presidential announcement and formed no exploratory committee. Draft PACs and DSA resolutions do not count.\n(a) The rules set the deadline at Dec 31, 2027, about 12.8 months away. I treat that as controlling, even though trading closes Dec 31, 2026.\n(b) Status quo is No. She keeps hedging (\"haven't ruled it out\") and needs an explicit, unambiguous declaration.\n(c) No path: Schumer's Dec 6 retirement opens a Senate seat that more than a dozen New York Democrats say is hers for the taking. Warren and Van Hollen have urged her to run for it. Most Democrats surveyed by Puck advised Senate first, and she framed a 2028 presidential run as 'all or nothing.' A Senate run, or drift and hedging through 2027, resolves No.\n(d) Yes path: after deliberating into spring 2027 she concludes the presidency offers more impact, with Pat Ryan as a Senate placeholder. She can use her $17.6M war chest, staff build-up and draft infrastructure, and the January 2028 South Carolina contest forces a 2027 launch.\nThe market sits at 40% after a 21-point drop on the Schumer news. A sibling Polymarket market prices 'run for President in 2028' at 39.5% against 53% for Senate and about 5% for neither, so the crowds agree. I shade slightly below the market because the clean Senate path and the explicit-announcement requirement both favour No, but I don't have strong new information to justify moving far.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9050",
+   "has_trace": true
+  }
+ ],
+ "Next Astra Model (6.3+) released by December 31, 2026?": [
+  {
+   "id": 9047,
+   "scanned_at": "2026-12-07T03:48:43.811140",
+   "date": "2026-12-07",
+   "agent": 62,
+   "market_price_t0": 68.5,
+   "edge": -0.06500000000000006,
+   "confidence": 0.48,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.62, 0.62). (0) Not yet resolved. OpenAI's news page (Dec 5), the ChatGPT release notes (Dec 4) and the API models page all show GPT-6.2 Astra as the newest model. TestingCatalog (Dec 7) confirms that no 6.3 Astra has been announced. (a) About 24 days remain until Dec 31 ET, and that stretch includes the Christmas and New Year slowdown. (b) If nothing changes, this resolves No: the only signal is unlabeled stealth routing, which does not qualify. (c) No: the routed \"Astra Next\" checkpoint turns out to be a silent 6.2 refresh or efficiency update. It could also slip into January, as the Jan 31 strike at 82.5% implies is plausible, fail safety review like 6.1, or ship under a non-Astra or limited-preview name. (d) Yes: OpenAI promotes the routed checkpoint to GPT-6.3 Astra around Dec 14–23 in ChatGPT, Codex and the API. That would mirror 6.2, whose model ID leaked about 16 days before its Nov 17 launch, and would also answer Anthropic's Opus Next stealth tests. OpenAI has shipped in December before, for example GPT-5.2 in Dec 2025. Several independent testers, including a knowledge-cutoff test, support a genuinely new checkpoint. The independent Kalshi crowd (about 65%) roughly agrees with the Polymarket anchor of 68.5%. I shade slightly lower for four reasons: the name is unconfirmed, no 6.3 ID appears in Codex catalogs (6.2's ID did leak there in advance), a sub-44-day Astra gap would be the fastest yet, and holiday timing works against a late launch.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9047",
+   "has_trace": true
+  }
+ ],
+ "Will Elon Musk post 1400+ tweets in December 2026?": [
+  {
+   "id": 9037,
+   "scanned_at": "2026-12-07T01:32:30.540983",
+   "date": "2026-12-07",
+   "agent": 48.5,
+   "market_price_t0": 50.5,
+   "edge": -0.020000000000000018,
+   "confidence": 0.585,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.48, 0.49). (0) Not resolved. The XTracker API, which is the resolution source, shows 275 posts for the December window (Dec 1 05:00 UTC to Jan 1 04:59 UTC) as of about Dec 7 01:26 UTC. That leaves about 1,125 posts still needed. (a) About 24.9 days remain, so YES requires roughly 45.2 posts a day from here. (b) If the current pace holds, the month lands near the line. December so far runs about 47 a day, and Polystrike's 7-day pace is 47.7 a day, which extrapolates to about 1,420–1,450. The sibling Dec 1–8 weekly market prices imply continued pace of about 50 a day. (c) NO path: the pace reverts toward the 30-day average (43.6 a day) or the 90-day average (41 a day). Four slow weekends (about 33 a day each) and a holiday lull pull the total to around 1,330–1,380. Only October 2026 cleared 1,400 among full months since January. The tracker can also read slightly low because it misses some deleted posts. (d) YES path: the hot early-December regime persists. A Tesla–SpaceX merger announcement before Christmas or FSD approval news could trigger one or two 100+ post days, like Oct 8 or Oct 30, or the late burst that rescued December 2025. With fat-tailed bursts and an open-ended top bucket, a modest shortfall is easy to cover. The market sits at 50.5% after a +19-point move, which already reflects the hot start. Mean-reversion evidence argues for a small shade below it, while the catalyst flow argues against shading further.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9037",
+   "has_trace": true
+  }
+ ],
+ "SpaceX Starship fully reusable before 2027?": [
+  {
+   "id": 9034,
+   "scanned_at": "2026-12-07T00:49:23.819966",
+   "date": "2026-12-07",
+   "agent": 26.5,
+   "market_price_t0": 46.5,
+   "edge": -0.2,
+   "confidence": 0.525,
+   "category": "Climate and Weather",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.30, 0.23) after one crux research pass. (0) No source shows a present-tense SpaceX or Musk declaration that Starship 'is fully reusable'. Musk's post-catch statements are future tense, and SpaceX's site (Dec 7) still says 'being designed for full reusability'. (a) About 24 days remain until Dec 31, 2026. (b) Status quo is No: Ship 42 is being retired, both Shotwell and Musk target the first ship reflight for early 2027, and Musk tied 'fully reusable' to an actual reflight and said 'many small fixes' are still needed. (c) No: Flight 16 slips into January (licence and booster static fire pending, Raptor issues flagged), or it flies and catches but Musk stays future tense. (d) Yes: Flight 16 launches about Dec 16-28 (related market 68.5% for launch by Dec 31), catches Ship 43 or both stages, and Musk tweets a loose present-tense 'fully reusable' claim that a lax resolver accepts. Launch about 0.68 x catch about 0.65 x declaration about 0.35-0.4 is roughly 0.16, plus loose-interpretation tail risk. The market mid of 46.5% (thin, up 20 points in 7 days, last trade 39%) may reflect information I lack, so I shade toward it from my bottom-up estimate of about 0.2.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9034",
    "has_trace": true
   }
  ]

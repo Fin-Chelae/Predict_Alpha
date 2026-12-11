@@ -767,6 +767,32 @@ function initHistRanges() {
     }));
 }
 
+/* ══════════════ price history (Data API v2) ══════════════
+ * CLOB /prices-history was retired on 2026-12-11 (HTTP 410). Its replacement,
+ * data-api /v2/prices-history, returns { data: [{ timestamp, price,
+ * resolution_seconds }], pagination }. Full history is available at 3h or 12h
+ * buckets; finer buckets only cover the last 30 days. Unlike the old endpoint
+ * it keeps history after a market resolves, so lost-but-unredeemed positions
+ * fall to 0 on the day they settle instead of dropping out of the curve.
+ * Points are placed at bucket END (timestamp + resolution_seconds): the docs
+ * don't say which end the timestamp marks, and this way a day's value can
+ * never use a price from after that day. */
+async function priceHistory(tokenId, interval, bucketSeconds) {
+  const out = [];
+  let cursor = null;
+  for (let i = 0; i < 10; i++) {
+    const page = cursor ? `&cursor=${encodeURIComponent(cursor)}` : '';
+    const j = await jget(`${DATA_API}/prices-history?token_id=${tokenId}` +
+                         `&interval=${interval}&bucket_seconds=${bucketSeconds}&limit=10000${page}`);
+    for (const r of j.data || [])
+      if (r.price != null) out.push({ t: r.timestamp + (r.resolution_seconds || 0), p: +r.price });
+    const pg = j.pagination || {};
+    if (!pg.has_more || !pg.next_cursor) break;
+    cursor = pg.next_cursor;
+  }
+  return out.sort((a, b) => a.t - b.t);
+}
+
 /* ══════════════ daily curve: replay chain activity ══════════════
  * P&L(day) = Σ cash deltas up to that day + Σ holdings × price(day).
  * Cash deltas come from trade/redeem/yield/reward usdcSize (fee-inclusive),
@@ -792,8 +818,7 @@ async function buildCurve(activity) {
     while (q.length) {
       const a = q.shift();
       try {
-        const r = await jget(`${CLOB}/prices-history?market=${a}&interval=max&fidelity=720`);
-        hist[a] = r.history || [];
+        hist[a] = await priceHistory(a, 'max', 10800);
       } catch { hist[a] = []; }
     }
   };
@@ -840,9 +865,7 @@ function loadWeekSparks(list) {
     while (q.length) {
       const a = q.shift();
       try {
-        const r = await fetch(`${CLOB}/prices-history?market=${a}&interval=1w&fidelity=60`);
-        if (!r.ok) continue;
-        const h = ((await r.json()).history || []).map(x => x.p).filter(v => v > 0);
+        const h = (await priceHistory(a, '1w', 3600)).map(x => x.p).filter(v => v > 0);
         if (h.length > 1) { weekHist[a] = h; drawSparks(); }
       } catch {}
     }

@@ -11,8 +11,8 @@ endpoints — there is no server and no build step:
 
 | Source | What |
 |---|---|
-| Polymarket data-api | open positions, full on-chain activity (fills, redeems, yield) |
-| Polymarket CLOB | tick-level prices (WebSocket book + midpoints), price history |
+| Polymarket data-api (v2) | open positions, full on-chain activity (fills, redeems, yield), price history |
+| Polymarket CLOB | tick-level prices (WebSocket book + midpoints) |
 | Polymarket gamma | market resolution (tells a settled position from a live one) |
 | Public Polygon RPC | pUSD cash balance (`balanceOf`, read-only) |
 

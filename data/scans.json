@@ -505,6 +505,20 @@
  ],
  "Will Javier Milei win the 2027 Argentina presidential election?": [
   {
+   "id": 9528,
+   "scanned_at": "2026-12-13T02:06:50.205764",
+   "date": "2026-12-13",
+   "agent": 47,
+   "market_price_t0": 49,
+   "edge": -0.020000000000000018,
+   "confidence": 0.5,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.48, 0.46). (0) Nothing has resolved. The CNE and DINE pages show only 2025 results, and the election is set for Oct 24, 2027, with any runoff in November. (a) About 10.5 months remain, including the PASO question, candidate registration, the August primaries if they survive, and the first round and runoff. (b) If December polling holds, Milei finishes first with about 33–38% but cannot reach 45%, or 40% with a 10-point lead. He then faces a runoff against Kicillof or Massa that polls call a dead heat: Proyección has it 41.3–41.5, QSocial and Mide lean to the opposition, and CB and Politpro lean to Milei. Status quo is therefore roughly a coin flip. (c) NO: the stalled disinflation, 7.9% unemployment and weak consumption persist. Peronism unites behind one candidate, possibly through PASO, if the Diputados suspension fails. Milei's roughly 41–42% ceiling (54% 'never vote') then costs him the runoff. (d) YES: H1 2027 brings a growth bump, inflation near 1.5% monthly and tax cuts. Peronism stays split with high-negative candidates, and Milei consolidates the anti-Peronist vote in a polarised runoff. The incumbent base rate of about 2/3 and the Banco Galicia fund survey (about 65%) support this path. The Polymarket anchor of 49% (bid 48 / ask 50) already reflects this balance. Approval near 35–40% with net negatives, plus a small non-candidacy or health tail, nudge me slightly below the market; the incumbency base rate and opposition fragmentation offset most of that.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9528",
+   "has_trace": true
+  },
+  {
    "id": 9004,
    "scanned_at": "2026-12-06T14:09:59.370012",
    "date": "2026-12-06",
@@ -7283,6 +7297,20 @@
  ],
  "Tyler Robinson convicted of homicide?": [
   {
+   "id": 9523,
+   "scanned_at": "2026-12-13T01:06:30.487690",
+   "date": "2026-12-13",
+   "agent": 5,
+   "market_price_t0": 10,
+   "edge": -0.05,
+   "confidence": 0.76,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.04). (0) Nothing has resolved yet. Robinson pleaded not guilty to all counts on Sept 1, 2026, and Judge Graf has set jury selection for June 21, 2028, with 105 days reserved for trial. That date is about 11 months after the July 31, 2027 deadline. (a) About 7.5 months remain. (b) If nothing changes, there is no trial and no judgment by the deadline, so the market resolves No. (c) The most likely No path: the defense keeps litigating the death-penalty aggravator, venue and discovery, the state keeps seeking death, and the case is still pending on Aug 1, 2027. Even the prosecution's earliest readiness estimate (Oct 2027) falls after the deadline. (d) The only plausible Yes path is a negotiated guilty plea with an admission, likely in exchange for life without parole, accepted by the court before August 2027. Utah has precedent for that kind of plea, and the reported evidence of guilt is strong. Against it, the County Attorney is publicly committed to death, the Kirk family and Trump are applying heavy political pressure for a full prosecution, there are no reported plea talks, and comparable deals (e.g., Kohberger) came much closer to trial. The market sits at 10% (bid 8%, ask 12%). I shade below it because the scheduling facts and the absence of any plea signal make a plea within 7 months unlikely, and an Alford-style plea might not even count under the rules.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9523",
+   "has_trace": true
+  },
+  {
    "id": 8953,
    "scanned_at": "2026-12-06T00:35:01.171935",
    "date": "2026-12-06",
@@ -11243,6 +11271,20 @@
  ],
  "AI bubble burst in 2026?": [
   {
+   "id": 9569,
+   "scanned_at": "2026-12-13T13:29:06.321128",
+   "date": "2026-12-13",
+   "agent": 50,
+   "market_price_t0": 49.3,
+   "edge": 0.007000000000000006,
+   "confidence": 0.525,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.50, 0.50). (0) Not met yet. SMCI's −50% condition is met ($21.58 close vs a ~$118.81 all-time-high close). SOXX is borderline: its Dec 10 close of $128.74 was ~41% below $218.65, but that high may be intraday. NVDA closed at $127.53 on Dec 11, 46.7% below its $239.24 closing high, so it needs a close at or below ~$119.62. The H100 index is $3.17 and rising, OpenAI/Anthropic show no bankruptcy or acquisition, and TSM/ASML/AVGO/ANET are only ~13–35% below their highs. (a) About 13 trading days remain to Dec 31. (b) Status quo is two or fewer conditions, so No. (c) No: NVDA holds its ~$125 support, which held on Nov 20 and Dec 10; the 10-Q overhang is cleared and the next earnings are outside the window; SOXX rebounds above its −40% line. (d) Yes: an Oracle miss on Dec 14, Micron on Dec 17, the Anthropic lock-up on Dec 15 or a hawkish Fed sends NVDA down another 6% to a close at or below $119.6; SOXX very likely sits below −40% on the same move, completing three with SMCI. A volatility-based barrier estimate gives ~55–65%. The close-only test, the holding support level, and ambiguity over SOXX's closing high and the 90-day window pull this to ~50%, consistent with Polymarket's 49.3% anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9569",
+   "has_trace": true
+  },
+  {
    "id": 8998,
    "scanned_at": "2026-12-06T12:38:38.397899",
    "date": "2026-12-06",
@@ -13841,6 +13883,20 @@
  ],
  "Will the National Regeneration Movement (Morena) win the most seats in the 2027 Mexico legislative election?": [
   {
+   "id": 9517,
+   "scanned_at": "2026-12-12T23:41:16.156368",
+   "date": "2026-12-12",
+   "agent": 94.5,
+   "market_price_t0": 92.8,
+   "edge": 0.01749999999999996,
+   "confidence": 0.76,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.94, 0.95). (0) Not resolved yet. INE's homepage still counts down to the 6 June 2027 vote and shows no results, so Morena still has to win the most single-party seats in the INE-certified count. Proportional seats are due by about 23 Aug 2027, well before the 31 Mar 2028 'Other' cutoff. (a) About 6 months remain to election day and roughly 8 months to certification. (b) Status quo strongly favours YES. Morena alone holds about 236–254 seats against about 70 for PAN. Every poll since Sep 2025 (37 per Sondagio) has it first: late-Nov/Dec 2026 raw numbers are Mitofsky 35, Buendía 40 and Enkoll 39, against 10–14 for the best rival. The opposition is split three ways, and MC refuses alliances. In 2021, the worst precedent, Morena took 35% of the vote and still led PAN by 84 seats. (c) NO would need a polling miss or collapse of 20+ points, for example from a major scandal, an economic shock or a US-relations crisis. Alternatively, an unusually aggressive shift of coalition winners onto PVEM/PT labels, or an unprecedented legal delay past March 2028, could trigger 'Other'. None of these is in evidence. Even the most opposition-friendly district model only reaches a bloc-level near-tie. (d) YES: Morena holds around 35–45% raw against a fragmented PAN/PRI/MC field, wins 120–180+ districts plus a proportional top-up, and lands around 195–250 seats against about 100 for the runner-up. I anchor on the Polymarket mid of 92.75% and nudge up slightly. The research shows no credible single-party challenger, but the declining trend, 64% soft vote and a long horizon keep some tail risk.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9517",
+   "has_trace": true
+  },
+  {
    "id": 9370,
    "scanned_at": "2026-12-11T02:24:48.728455",
    "date": "2026-12-11",
@@ -14667,6 +14723,20 @@
  ],
  "Will Variational launch a token by December 31, 2026?": [
   {
+   "id": 9560,
+   "scanned_at": "2026-12-13T10:15:46.391420",
+   "date": "2026-12-13",
+   "agent": 70.5,
+   "market_price_t0": 75.3,
+   "edge": -0.04800000000000004,
+   "confidence": 0.5,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.70, 0.71). (0) Not resolved. Variational's X feed through Dec 11–12 shows the week‑52 points distribution still running, a product update and no TGE. DropsTab shows no VAR markets. For YES, a date and first cutoff must be announced and VAR must be transferable and tradable by 11:59 PM ET Dec 31.\n(a) About 18 days remain.\n(b) Status quo, with nothing changing, is NO. Still, the official docs (updated about Dec 1) say Q4 2026, airdrop registration opened Dec 1 with TGE details promised \"in the coming weeks,\" and the CEO said in November they were \"on track\" for a TGE this year. Pre-TGE milestones are done: public mainnet, the $110M raise and registration.\n(c) NO: the reported MiCA white-paper notification of about Nov 30 plus 20 working days pushes an EU-inclusive launch to Dec 28–30. Holiday liquidity, listing logistics or unfinished partnerships then cause another slip into January. Registration running to Feb 27, 2027 gives cover, and the team already slipped once (Q3 to Q4).\n(d) YES: a date and cutoff post appears around Dec 15–24, timed to the MiCA window, with a Lighter-style Dec 29–30 CEX/DEX listing.\nThe Polymarket anchor is 75% and has drifted up over the past week. I shade slightly lower because no date was public 12 days after the \"coming weeks\" promise, and a last-days launch leaves little slack. The MiCA timing also lines up suspiciously well with a planned late-December TGE.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9560",
+   "has_trace": true
+  },
+  {
    "id": 8989,
    "scanned_at": "2026-12-06T09:32:59.775885",
    "date": "2026-12-06",
@@ -15138,6 +15208,20 @@
   }
  ],
  "Will FISA Section 702 reauthorization become law this year?": [
+  {
+   "id": 9520,
+   "scanned_at": "2026-12-13T00:26:54.949243",
+   "date": "2026-12-13",
+   "agent": 10.5,
+   "market_price_t0": 14.5,
+   "edge": -0.03999999999999998,
+   "confidence": 0.63,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.11, 0.10). (0) The condition is not met. Reporting through Dec 11–12 shows no Section 702/Title VII reauthorization enacted in 2026 beyond P.L. 119-87, which lapsed June 12. The named congress.gov page (H.R. 22) is the SAVE Act and is useless for tracking this. (a) About 18 calendar days remain, but the House plans to leave around Dec 17 and the Senate around Dec 18, so only roughly five legislative days are left. (b) The status quo is NO: collection continues under FISC certifications to about March 17, 2027, so no hard cliff forces action before the deadline. (c) NO path: the House rule fails again or passes narrowly, and the Senate cannot reach 60 votes. That fits a record where the Senate megabill cloture failed 45-50, the June motion to proceed failed 47-52, Wyden and Lummis threaten blocks, and Thune says Democrats have 'no incentive' with majorities arriving Jan 3. Separately, Jeffries says the NDAA vehicle is 'dead', and Reuters-cited experts said 702 was unlikely before Christmas. (d) YES path: Rules approves the two-year, no-warrant deal on Dec 14 and the 14 GOP rebels flip, as they did in the April 2024 analog. The House passes a standalone bill, enough Senate Democrats (Himes-style pro-renewal members, Reed) allow quick cloture before the break, and Trump signs. I anchor on Polymarket's 14.5% (bid 13 / ask 16) and shade slightly lower. The Senate's 60-vote and floor-time constraints are severe, and there is also minor wording risk if a three-year text is the one enacted.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9520",
+   "has_trace": true
+  },
   {
    "id": 8952,
    "scanned_at": "2026-12-06T00:05:59.457682",
@@ -23754,7 +23838,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-12T18:10:32.347Z",
+  "last_sync": "2026-12-13T17:40:02.055Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -30791,6 +30875,20 @@
  ],
  "Will David Lisnard advance to the second round of the next French presidential election?": [
   {
+   "id": 9519,
+   "scanned_at": "2026-12-13T00:10:39.367718",
+   "date": "2026-12-13",
+   "agent": 45,
+   "market_price_t0": 53.5,
+   "edge": -0.08550000000000002,
+   "confidence": 0.45,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.42, 0.48). (0) Not resolved: the first round is 18 April 2027, there are no Interior Ministry results, and Lisnard must place top two. (a) About four months remain, with right/centre unification talks in Dec–Jan, sponsorships due 12 March and the Le Pen cassation hearing on 4 March. (b) Status quo is No: split-field averages have Lisnard third at about 15–16% against Mélenchon at about 18%, whose voters are firmer (75% certain versus 58% of Lisnard's who could change their mind), and poll-based models give Lisnard about 20–23% to qualify. (c) No: Philippe stays in as he insists, the surge fades as Pécresse's and Zemmour's did in 2021–22, and Mélenchon holds second. (d) Yes: a January primary or poll-based process makes Lisnard the sole right/centre candidate, Philippe fades or withdraws, and the single-candidate polls (Elabe 21 v 19, Ifop 22 v 20) become reality, aided by strong momentum and a split left. The market's 53.5% after a +33-point month appears to price unification that has not happened, so I shade below it to 42%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9519",
+   "has_trace": true
+  },
+  {
    "id": 8992,
    "scanned_at": "2026-12-06T10:17:46.249613",
    "date": "2026-12-06",
@@ -31358,6 +31456,20 @@
   }
  ],
  "Will Indiana enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 9513,
+   "scanned_at": "2026-12-12T22:33:30.639384",
+   "date": "2026-12-12",
+   "agent": 13.5,
+   "market_price_t0": 27.5,
+   "edge": -0.14,
+   "confidence": 0.6,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.14, 0.13) after one crux research pass. (0) Not met: no statewide moratorium exists in Indiana law; the 2026 session enacted only HEA 1210 (revenue sharing), and all Indiana moratoria are local and do not qualify. (a) About 12.5 months remain, but the only regular window is the 2027 long session (Jan 11-12 to Apr 29, 2027); after that only a Braun-called special session could act, and there is no citizen-initiative route. (b) Status quo is No: visible 2027 efforts (Koch transparency, DeLaney incentive narrowing, Culp exemption repeal, Leising utility-tax repeal) are all incentive, transparency or ratepayer measures excluded by the rules; no statewide-pause sponsor has surfaced; Braun favors local control; Wright opposes moratoria; the national base rate is zero statutory moratoria from 30+ bills, with Maine's vetoed. (c) No: the legislature passes incentive repeal or transparency and conditional siting rules, which are 'permitted subject to conditions'. (d) Yes: backlash (16 House seats flipped, Huston defeated, 69% of voters opposed) pushes new leadership to pass a default pause on >=100 MW projects until objective standards exist, and Braun signs it by April. The market sits at 27.5%, but the same platform's June 30, 2027 contract is at 10%, which should capture nearly all session-based Yes probability; that inconsistency plus research showing no sponsor and governor resistance justifies pricing well below the anchor, with some weight kept on the strong backlash and unseen pre-filed bills.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9513",
+   "has_trace": true
+  },
   {
    "id": 8957,
    "scanned_at": "2026-12-06T01:36:04.949886",
@@ -32600,6 +32712,20 @@
   }
  ],
  "Will there be no next German Chancellor before 2028?": [
+  {
+   "id": 9570,
+   "scanned_at": "2026-12-13T14:16:02.863134",
+   "date": "2026-12-13",
+   "agent": 76.5,
+   "market_price_t0": 74,
+   "edge": 0.025000000000000022,
+   "confidence": 0.59,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.77, 0.76). (0) Not resolved. bundeskanzler.de still lists Merz as Chancellor on 13 Dec 2026, and no successor vote is scheduled. (a) About 12.5 months remain until 31 Dec 2027. (b) Status quo is Yes: Merz stays, including as head of a Union minority government or as acting Chancellor after a resignation, and no one else is elected. (c) The path to No: after the SPD congress (16–17 Jan 2027) or the NRW election (25 Apr 2027), the coalition agrees a Kanzlertausch to Wüst or Söder, who is elected with 316+ votes. Alternatively, a confidence vote lost by roughly mid-2027 leads to a snap election and a new Chancellor sworn in before year-end. (d) The path to Yes: Merz muddles through on a 12-seat majority, since both partners poll at a combined ~33% and fear an election. Wüst has publicly declined and is tied to NRW. Any late-2027 snap election would push a swearing-in into 2028. On the market side, Polymarket is at 74% (bid 70 / ask 78). The related 'Merz out by end-2027' market at 31% is an upper bound for No: it counts announcements and resignations that may not produce an elected successor in time. Individual successor markets (Wüst 11.5%, Söder 9%, Weidel 7%, Linnemann 5.5%) are inflated longshots, and a Weidel chancellery before 2028 is near-impossible. I lean slightly above the market at 77%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9570",
+   "has_trace": true
+  },
   {
    "id": 3754,
    "scanned_at": "2026-10-02T15:16:12.972385",
@@ -35127,6 +35253,20 @@
  ],
  "Claude 6 released by March 31, 2027?": [
   {
+   "id": 9547,
+   "scanned_at": "2026-12-13T06:27:04.233203",
+   "date": "2026-12-13",
+   "agent": 28,
+   "market_price_t0": 36.5,
+   "edge": -0.08499999999999996,
+   "confidence": 0.535,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.25, 0.31). (0) Not met: Anthropic's models overview (fetched 2026-12-13) lists only 5.x models (Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5), and the newsroom shows no version-6 launch. (a) About 3.5 months remain to Mar 31, 2027. (b) Status quo is No: Anthropic uses 5.x point increments, and major-version gaps have been about 14 months (Opus 5 in Jul 2026). (c) No: Amodei's Nov 30 essay delays pretraining of the next 'new and more powerful class' to January at the earliest and pauses general frontier releases until misuse classifiers improve; the leaked 'Opus Next' checkpoints ship as 5.6, which related markets price at 57% by Dec 31 and 88% by Jan 31. (d) Yes: a pre-delay checkpoint (Kaplan's index puts a Nov internal model 6.9 points above Fable 5.2; testers say '5.6/6') ships under a 6 label once the pause lifts, partly to match OpenAI's 6.x numbering. Anchoring on the 36.5% market (down from ~45% in early Dec), I shade lower because a January pretraining start rules out a true next generation by March, the release pause adds a gate, and the market's own 5.6 pricing implies 5.x naming for the near-term model; the rename path keeps real probability.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9547",
+   "has_trace": true
+  },
+  {
    "id": 8958,
    "scanned_at": "2026-12-06T01:38:01.142975",
    "date": "2026-12-06",
@@ -36987,6 +37127,34 @@
  ],
  "Zelenskyy out as Ukraine president by June 30, 2027?": [
   {
+   "id": 9573,
+   "scanned_at": "2026-12-13T15:01:22.389244",
+   "date": "2026-12-13",
+   "agent": 9.5,
+   "market_price_t0": 13.5,
+   "edge": -0.04000000000000001,
+   "confidence": 0.63,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.09). (0) Not resolved: AP and Kyiv Post reporting from Dec 12–13, 2026 still describes Zelenskyy as sitting president, with no resignation or removal announced. (a) About 6.5 months remain, to June 30, 2027. (b) The status quo is No. Martial law runs to Jan 29, 2027 and will likely be extended again, and it bars elections. No election law exists; the Rada working group has been stalled since May 2026. Working-group timelines put a vote 6+ months after martial law ends, so an election-based exit by June is close to impossible. (c) NO scenario: talks keep grinding on despite Trump's pressure, holiday truces don't become a durable ceasefire, martial law is extended, and Zelenskyy remains defiant and still leads first-round polls. (d) YES scenario: the US forces a package deal in Q1 2027 that includes Zelenskyy announcing a resignation or a handover, which the announcement clause would count. A smaller tail is assassination, a health event, or a corruption scandal reaching him directly. The Polymarket anchor is 13.5% and has trended down (-4.5% over 30 days). Related ceasefire-by-June markets sit at about 17%, but a ceasefire alone does not remove him. I shade slightly below the market because the resignation path has no reported basis, Zelenskyy has publicly rejected stepping down, and the February 2026 pressure episode fizzled. I keep meaningful weight on the unusually intense US leverage (Patriots, Starlink, the 'go to Moscow' call) and on tail events.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9573",
+   "has_trace": true
+  },
+  {
+   "id": 9533,
+   "scanned_at": "2026-12-13T03:07:19.404671",
+   "date": "2026-12-13",
+   "agent": 10.3,
+   "market_price_t0": 13.5,
+   "edge": -0.0325,
+   "confidence": 0.64,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.10). (0) The condition is not met. AP reporting from Dec 8–12, 2026 shows Zelenskyy acting as sitting president, and no resignation or removal has been announced. (a) About 6.5 months remain until June 30, 2027. (b) The status quo is No. Martial law was extended a 21st time to Jan 29, 2027, and further extensions have been routine. Under Article 108 and the martial-law law, his powers continue until a successor is inaugurated, so no term-expiry exit exists. (c) NO scenario: the holiday truces lapse, talks stall as the Kremlin signals they have, and martial law is extended again. Even with a ceasefire, the Central Election Commission's six-month preparation timeline pushes any vote past June 2027. (d) YES scenario: Trump's pressure, including the tense Dec 11 call and aid threats, forces a ceasefire in Q1 2027, and Zelenskyy formally announces he will step down or not run. The contract's announcement clause would count that as YES immediately. Smaller tails are assassination or incapacity, or a corruption scandal (Midas) reaching him. The market sits at 13.5% and has trended down 5.5 points over 30 days. The stricter polymarket.us sibling is at 11%. Related markets price a ceasefire by March 2027 at about 10.5%. Elections were called off once already this year, and Zelenskyy's trust is around 54–59%. I therefore shade slightly below the market, to about 10.5%. The announcement loophole and Trump's leverage keep me from going lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9533",
+   "has_trace": true
+  },
+  {
    "id": 9006,
    "scanned_at": "2026-12-06T14:55:26.204407",
    "date": "2026-12-06",
@@ -37246,6 +37414,20 @@
   }
  ],
  "Will the Iranian regime fall by June 30, 2027?": [
+  {
+   "id": 9534,
+   "scanned_at": "2026-12-13T03:28:49.234884",
+   "date": "2026-12-13",
+   "agent": 8,
+   "market_price_t0": 10.5,
+   "edge": -0.024999999999999994,
+   "confidence": 0.6,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.08). (0) The condition is not met. ISW/CTP (Dec 9), Al Jazeera (Dec 10) and TIME (~Dec 12) all show the Islamic Republic governing: Mojtaba Khamenei is Supreme Leader, Pezeshkian's government is functioning and the IRGC remains under clerical authority. Polymarket prices Mojtaba as head of state at end-2026 at 98%. (a) About 6.5 months remain, to June 30, 2027. (b) The status quo is No. The regime has survived decapitation, the January 2026 massacre, two strike rounds and a blockade with no recorded IRGC split. (c) NO path: the regime grinds through the siege by printing money and leaning on smuggled exports of about 200k bpd. It suppresses the January anniversary protests with pre-deployed Basij/Janfada units, and any elite shock takes the form of an IRGC-led consolidation, which the rules exclude as continuity. (d) YES path: oil revenue hits zero, IRGC and Basij pay arrears deepen, an anniversary uprising coincides with renewed US-Israeli strikes under Eisenkot, and security units refuse to fire. That would end in a transitional authority or loss of most cities. The anchor is the market at 10.5% (bid 10, ask 11). The generic autocracy base rate is about 1-2% for this window, and previous sibling markets consistently overpriced collapse; all resolved No, including the end-2026 rung now at 1-2%. Against that, the fiscal stress is genuinely extreme: 91% inflation, the rial past 3M per dollar, near-zero oil loadings and reported troop-pay arrears. Escalation in early 2027 is also plausible. I shade slightly below the market to about 8%, given the high resolution bar and the absence of any defection evidence.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9534",
+   "has_trace": true
+  },
   {
    "id": 9364,
    "scanned_at": "2026-12-11T01:24:28.718156",
@@ -38867,6 +39049,20 @@
  ],
  "Saudi-Houthi ceasefire agreement announced by December 31?": [
   {
+   "id": 9537,
+   "scanned_at": "2026-12-13T04:07:36.165628",
+   "date": "2026-12-13",
+   "agent": 4.5,
+   "market_price_t0": 6.8,
+   "edge": -0.023000000000000007,
+   "confidence": 0.745,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.05, 0.04). (0) No source shows the condition met. As of Dec 12–13, credible reporting (AFP/France24, Reuters via US News, Al Jazeera) shows escalating strikes in both directions. Riyadh has not answered the Houthis' Nov 29 7-point proposal. The spylab.ai 'Geneva signing' page is evidently fabricated. (a) About 18 days remain until 11:59 PM ET on Dec 31. (b) Status quo is continued fighting, which resolves No. The rules also require both sides to declare acceptance of the same general ceasefire with a specified effective date; Omani or Iranian statements, lulls, or partial target restrictions don't count. (c) NO path: Saudi Arabia keeps insisting on the UN roadmap with the Yemeni government while the Houthis demand a bilateral deal. Strikes on Riyadh and Saada continue, and the Iranian and Omani channels produce talk but no signed text by year-end. (d) YES path: Oman or Iran brokers a sudden package after a mass-casualty escalation, and both sides announce a dated general truce. The May 2025 Oman-brokered US-Houthi deal shows such announcements can come abruptly. The market sits at about 6.8% mid (last close 4%), and the sister 'effective ceasefire' market is at 6%. I see no unpriced information pushing up; the escalation and the strict criteria argue slightly below mid.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9537",
+   "has_trace": true
+  },
+  {
    "id": 9044,
    "scanned_at": "2026-12-07T03:00:59.507869",
    "date": "2026-12-07",
@@ -39516,6 +39712,20 @@
   }
  ],
  "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?": [
+  {
+   "id": 9498,
+   "scanned_at": "2026-12-12T18:23:12.982570",
+   "date": "2026-12-12",
+   "agent": 21.5,
+   "market_price_t0": 23.5,
+   "edge": -0.01999999999999999,
+   "confidence": 0.61,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.21, 0.22). (0) Two of the three legs are documented on the Fed's own pages. October 28 was a hold at an upper bound of 4.00% (10-2 vote), and December 9 was a 25bp hike to 4.25%; both are confirmed by the openmarket page and FRED's DFEDTARU series. YES now requires only that the upper bound stays at 4.25% at the January 26-27 meeting. A hike or a cut resolves Other/No.\n(a) There are about 6.5 weeks until the January 27 statement. Data still due before then: November PPI (Dec 15), November PCE (Dec 23), December payrolls (Jan 8), December CPI (around Jan 13) and December PPI (Jan 14).\n(b) The status quo is not 'no change'. Futures price a January hike at roughly 69-83%, so the hold probability is about 17-31%. Most brokerages (about 10 of 16) expect a January hike.\n(c) NO path: Waller, Cook and Goolsbee were hawkish on Dec 11, and Waller explicitly flagged 'another one quickly in January'. If inflation data stays sticky, the committee hikes 25bp, and the path becomes Pause-Hike-Hike, which resolves Other.\n(d) YES path: Warsh gave no forward guidance and set a high 'clearly and at sufficient speed' bar. He also noted tighter financial conditions, a stronger dollar and falling oil. A second weak payrolls print plus core CPI and core PCE at or below 0.2% could let the Fed skip to March. MUFG, MetLife and Levin argue for this.\nThe Polymarket mid of 23.5% already reflects the Dec 11 hawkish speeches, having fallen from 34.5%. The 82.7% FedWatch hike reading comes from a secondary source, and earlier same-day readings were near 70%. I shade slightly below the market toward the post-speech futures level, but keep meaningful hold probability because of data risk over the six weeks.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9498",
+   "has_trace": true
+  },
   {
    "id": 8931,
    "scanned_at": "2026-12-05T17:09:53.564824",
@@ -42721,6 +42931,20 @@
  ],
  "Will David Lisnard win the 2027 French presidential election?": [
   {
+   "id": 9575,
+   "scanned_at": "2026-12-13T15:46:15.689561",
+   "date": "2026-12-13",
+   "agent": 30.5,
+   "market_price_t0": 34.8,
+   "edge": -0.04349999999999998,
+   "confidence": 0.5,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.30, 0.31). (0) Nothing is resolved. The Interior Ministry has no results, and the first round is scheduled for 18 April 2027 with the runoff on 2 May. (a) About four months remain before round 1 and about 4.5 months before the runoff. (b) On today's polls Lisnard does not win. Le Pen leads round 1 at about 30–33%, and Lisnard averages about 13–16%, slightly behind Mélenchon at about 17–18%, in the realistic scenarios where the right is split. Sondages2027 has him reaching the runoff in only 4 of 64 recent hypotheses. (c) NO path: Philippe refuses a primary and the right/centre stays split four ways. Lisnard's one-month surge fades under programme scrutiny, as most December surges have since 1995 per the Lassence model. Mélenchon or Le Pen then takes the runoff spots, or Lisnard qualifies and loses a near coin-flip runoff to Le Pen or Bardella. (d) YES path: Retailleau and Attal rally to him and Philippe fades, which pushes him to about 20%+ and past Mélenchon. He then beats Le Pen on centre and left transfers, as Odoxa (53–47), Elabe (50.5–49.5) and Harris (50–50) suggest; Le Pen's cassation uncertainty adds upside. I estimate P(qualify) at about 50% and P(win runoff | qualify) at about 55–60%, which gives about 28–30%. The Polymarket anchor is 34.85%, matched by an earlier Kalshi price of about 34%, while the amateur Lassence model gives 17%. I shade modestly below the market because its recent +17pt move looks momentum-driven, but I respect its depth of $12M in volume.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9575",
+   "has_trace": true
+  },
+  {
    "id": 9454,
    "scanned_at": "2026-12-12T04:02:01.854785",
    "date": "2026-12-12",
@@ -42868,6 +43092,20 @@
   }
  ],
  "GPT-7 released by June 30, 2027?": [
+  {
+   "id": 9564,
+   "scanned_at": "2026-12-13T11:49:52.381944",
+   "date": "2026-12-13",
+   "agent": 46.5,
+   "market_price_t0": 50,
+   "edge": -0.03500000000000003,
+   "confidence": 0.435,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.47, 0.46). (0) Not resolved. OpenAI's News and API models pages (read Dec 11–12) show GPT-6.3 Astra, released 2026-12-11, as the flagship, and the API models page has no entry for GPT-7. For YES, OpenAI would have to publicly ship a model with a version of 7 or higher by June 30, 2027. (a) About 6.5 months remain. (b) The status quo is NO: OpenAI keeps shipping GPT-6.x point releases, with no GPT-7 name, model ID, date or system card announced. (c) NO path: OpenAI ships 6.4 and 6.5 through spring. A new pretrain at Abilene, slowed by safety pauses like September's and by staged compute, then lands as GPT-7 in H2 2027. That matches the 13-month GPT-5→GPT-6 gap and the analyst consensus. A gated or approved-organisation launch before June 30 would also fail the public-access test. (d) YES path: 6.x iterates fast (four releases in 15 weeks). Altman's Dec 11 line, \"think how happy you'll be for actual GPT-7,\" signals a distinct next step already planned. A pre-IPO incentive pushes a flagship rename in May–June 2027, possibly after a roughly 30-day pretrain-to-ship lag like GPT-5.5's. The Polymarket anchor is 50%, up 6 points this week on the Altman tease. Sibling markets fit a median around mid-2027: 87% by Dec 2027 on Polymarket and about 88% by Sep 2027 on Manifold. A stale Kalshi read had 35% by June 2027. I shade slightly below the market for gating risk and OpenAI's demonstrated willingness to hold back the whole number.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9564",
+   "has_trace": true
+  },
   {
    "id": 6872,
    "scanned_at": "2026-11-10T19:00:50.363462",
@@ -45637,6 +45875,20 @@
  ],
  "Will the US rank 19th or higher in the World Happiness Report 2027?": [
   {
+   "id": 9516,
+   "scanned_at": "2026-12-12T23:19:50.260726",
+   "date": "2026-12-12",
+   "agent": 68,
+   "market_price_t0": 65.5,
+   "edge": 0.025000000000000022,
+   "confidence": 0.55,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.68, 0.68) after one crux research pass. (0) Not resolved: WHR 2027 is not out. It is scheduled for about 20 March 2027, before the 1 April close. The latest reading, WHR 2026, put the US 23rd at 6.816, about 0.03 below Austria in 19th at 6.845. Four countries sit between them within 0.03. (a) About 3.5 months remain; the outcome depends entirely on the March 2027 publication. (b) Status quo: the rank would stay at 23rd, which is NO. But the window slides from 2023–25 to 2024–26, and the 2023 US single-year reading (6.52, per usstats.io, which reconciles exactly to the published averages) was the US low point. Swapping it out lifts the US average mechanically unless 2026 is equally weak. (c) NO: the 2026 US World Poll reading falls back to about 6.5–6.6, consistent with weak domestic Gallup Panel thriving and hope numbers. Alternatively, close rivals (Austria, Czechia, UAE, Saudi Arabia, plus those below) also shed weak years and climb. Either way the US stays 20th or lower. (d) YES: 2026 comes in near 6.7–6.9, similar to 2024–25. The 2025 World Poll read 6.97 despite similarly gloomy domestic panel data. That gives a US average of about 6.88–6.94, enough to pass the four near-tied countries. The market anchor of 65.5% (+15 points in 30 days) appears to already price this arithmetic. I shade slightly above it because the required 2026 drop is large, but I keep meaningful NO weight for unknown rival shifts, a secondary data source and sample noise of about 1,000 respondents.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9516",
+   "has_trace": true
+  },
+  {
    "id": 8752,
    "scanned_at": "2026-12-03T12:31:21.933124",
    "date": "2026-12-03",
@@ -45758,6 +46010,20 @@
   }
  ],
  "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election?": [
+  {
+   "id": 9552,
+   "scanned_at": "2026-12-13T07:56:00.676698",
+   "date": "2026-12-13",
+   "agent": 76,
+   "market_price_t0": 76.5,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.61,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.75, 0.77). (0) Nothing is resolved yet. The first round is set for 18 April 2027, and the Interior Ministry has no results; the resolution-source fetch was blocked, and no candidate list exists yet. (a) About four months remain: the Conseil constitutionnel list is due by 26 March, a possible Cassation hearing is set for 4 March with a ruling around early April, and the vote is 18 April. (b) Status quo is YES. Le Pen leads every December poll at 29.5–35% against Mélenchon at about 17–19% and Lisnard at about 14–18%, a lead of 11–16 points, and 82% of her supporters say they are certain of their choice. (c) NO scenario: the Conseil constitutionnel adopts the Guérin reading that the first-instance ban survives her Cassation appeal. Or a late Cassation rejection reopens her eligibility, or she withdraws as a precaution and Bardella runs; any of these resolves NO even if the RN tops the poll. A smaller NO path is the right consolidating behind Lisnard, who rose from 2% to about 16% since September, and overtaking her. (d) YES scenario: the QPCs are not transmitted on 16 Dec, the eligibility question is settled in her favour, as prosecutor-general Heitz's reading implies, and a fragmented field leaves her first with about 30%. I estimate roughly 85% that she is on the ballot and about 90% that she finishes first if she is, which gives about 0.76. That is in line with the Polymarket mid of 76.5%, so I stay close to the anchor, shading slightly down for Lisnard's momentum and the untested legal question.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9552",
+   "has_trace": true
+  },
   {
    "id": 8976,
    "scanned_at": "2026-12-06T05:31:05.353022",
@@ -46310,6 +46576,20 @@
   }
  ],
  "Will South African inflation be greater than 5.0% in 2026?": [
+  {
+   "id": 9567,
+   "scanned_at": "2026-12-13T12:39:35.228617",
+   "date": "2026-12-13",
+   "agent": 21.5,
+   "market_price_t0": 17.8,
+   "edge": 0.03750000000000003,
+   "confidence": 0.505,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.23, 0.20). (0) Not resolved: the latest Stats SA print is October 2026 at 5.2% y/y. November is due 15 Dec and the deciding December print on 20 Jan 2027; YES needs 5.1% or higher, and 5.0% resolves No. (a) About five weeks remain to the December release. (b) Status quo is the SARB central path of a ~5.4% November peak and 5.0% in December, which resolves No. (c) NO: the record R3.52/l petrol cut effective 2 Dec, after a flat November, removes roughly 0.4-0.5pp from the December index; against a +0.2% m/m December 2025 base this takes a ~5.4% November to about 4.9-5.0%. The cut was at the top of pre-announcement projections, possibly more than the SARB assumed. (d) YES: a hot November (5.5%+), rising core (4.2%) and PPI pass-through (8.1%), a rand ~4% weaker over the month, and festive food/services hold December at 5.1-5.3%, per PSG's Els. My arithmetic centres December near 5.0% with a ~0.25pp spread (YES ~35-40%), but the market at 17.75%, sibling 4.7-5.0% bucket at 54% and a 30-day slide of 12 points suggest traders see the fuel cut as decisive. I shade modestly above the market to 23%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9567",
+   "has_trace": true
+  },
   {
    "id": 8820,
    "scanned_at": "2026-12-04T09:17:35.275243",
@@ -47965,6 +48245,20 @@
  ],
  "Will the average Ornn B200 rental price in February 2027 be above $9.00?": [
   {
+   "id": 9542,
+   "scanned_at": "2026-12-13T04:58:54.026287",
+   "date": "2026-12-13",
+   "agent": 37,
+   "market_price_t0": 39.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.525,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.37, 0.37). (0) The condition is not met yet. No February 2027 values exist, and the Ornn OCPI-B200 last settled at $8.56 on Dec 11, about 5% below the $9.00 strike. (a) The resolution window is the 28 daily settles of February 2027, roughly 7–11 weeks away; trading closes Mar 1. (b) If nothing changes, the February average lands near $8.5–8.7, which resolves No. (c) NO path: the December drift continues or plateaus. Reasons include small-cluster supply weighing on the on-demand segment, reported 30–40% softness in term offers, broad H100/H200 weakness, and Ornn being the high outlier among B200 indexes. (d) YES path: the slide stops near $8.5 and supply tightness for 2027 restarts an Oct–Nov style rally of more than 10%, with February averaging at least $9.00. That is plausible given about 49% annualized volatility and monthly swings of ±10–20%. A rough lognormal estimate with zero drift gives about 40% for a 5% gap over this horizon; the slightly downward-sloping Polymarket curves cut that a little. The sibling Jan 2027 '>$9' trades at about 38%. I anchor on the market's 39.5% and shade slightly toward No for negative momentum and the backwardated curve.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9542",
+   "has_trace": true
+  },
+  {
    "id": 8970,
    "scanned_at": "2026-12-06T03:51:41.196546",
    "date": "2026-12-06",
@@ -48117,6 +48411,20 @@
  ],
  "Will the average Ornn H200 rental price in February 2027 be above $7.00?": [
   {
+   "id": 9514,
+   "scanned_at": "2026-12-12T22:54:57.127472",
+   "date": "2026-12-12",
+   "agent": 20,
+   "market_price_t0": 24.5,
+   "edge": -0.044999999999999984,
+   "confidence": 0.53,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.19, 0.21). (0) Not resolved. The data.ornn.com read shows the OCPI-H200 settled at $5.97 on Dec 11, and no February 2027 values exist yet. YES needs the February mean of daily settles to exceed $7.00. (a) The February 2027 window is about 7–11 weeks away, and resolution follows shortly after Feb 28. (b) Status quo means No: the index has never averaged above $7.00 in any month. The best month was November at $6.70, December month-to-date is $6.26, and the series is sliding from the Nov 28–29 highs. (c) NO path: on-demand Hopper supply loosens. Examples are SpaceX reportedly offering about 50k H200s for early-2027 delivery near $5/hr, Blackwell indices rolling over, and Ornn mean-reverting toward lower benchmarks such as Silicon Data at $3.69. February then averages $5–6.7. (d) YES path: the December dip proves to be noise, as the Nov 22 low did. The Dec 1 list-price hikes (CoreWeave, Crusoe) and HBM cost-push lift transacted prices, and February holds mostly at $6.80–7.50. Anchoring on Polymarket at 24.5%: the price is falling fast (-26 points in 30 days), and the Polymarket-implied forward curve centres near $6.00 for February with $7.00 near the top of its middle band. The January sibling prices $7.00 at about 28% despite being closer in time. A ~17% sustained rise to a record monthly average looks somewhat less likely than 24.5%, though high volatility keeps real tail mass, so I shade slightly below the market to about 19%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9514",
+   "has_trace": true
+  },
+  {
    "id": 8263,
    "scanned_at": "2026-11-27T15:41:52.833633",
    "date": "2026-11-27",
@@ -48241,6 +48549,20 @@
  ],
  "Will the average Ornn H200 rental price in June 2027 be above $6.00?": [
   {
+   "id": 9557,
+   "scanned_at": "2026-12-13T09:31:15.871566",
+   "date": "2026-12-13",
+   "agent": 44,
+   "market_price_t0": 47.5,
+   "edge": -0.034999999999999976,
+   "confidence": 0.42,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.44, 0.44). (0) Not resolved. No June 2027 values exist. The latest OCPI-H200 settle on data.ornn.com is $5.61 (Dec 12), below the $6.00 strike. (a) About 6.5 months remain: the resolving data is June 1–30, 2027, and the market closes July 1. (b) Status quo: if the index stays near today's $5.61, or near the December month-to-date average of $6.21, the June average sits right around the strike. Spot is below the line and has fallen over the last three prints. (c) NO path: the Rubin and B300 ramp after March 2027 pushes Hopper rents down, and Ornn's $1–2.50 premium over other benchmarks ($4.5–4.9 neocloud medians) narrows. The index then drifts back toward the $4.5–5.5 range it occupied in Sep–Oct, or the roughly $3.5 levels FutureSearch reported for mid-2026. (d) YES path: HBM and CoWoS tightness persists through H1 2027 and neocloud rate-card hikes (Crusoe and Nebius to $5.40) hold. The Dec dip proves to be noise in a $6–7 range, and June averages around $6.3+. The anchor is Polymarket at 47.5%, and the Polymarket-implied forward curve puts June at about $5.99, essentially at the strike. I shade slightly toward NO for three reasons: spot is below $6 and trending down; the structural depreciation of an older chip runs against an index that sits well above its peers; and a methodology fallback would use lower-priced benchmarks. Supply-tightness evidence keeps this near a coin flip.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9557",
+   "has_trace": true
+  },
+  {
    "id": 8984,
    "scanned_at": "2026-12-06T07:51:53.587424",
    "date": "2026-12-06",
@@ -48346,6 +48668,20 @@
   }
  ],
  "Will the average Ornn H200 rental price in February 2027 be above $6.00?": [
+  {
+   "id": 9581,
+   "scanned_at": "2026-12-13T17:26:13.591717",
+   "date": "2026-12-13",
+   "agent": 45,
+   "market_price_t0": 47.5,
+   "edge": -0.024999999999999967,
+   "confidence": 0.45999999999999996,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.45, 0.45). (0) Not resolved. No February 2027 values exist yet. The latest Ornn OCPI-H200 settle is $5.61 on Dec 12, below the $6.00 line. (a) Resolution depends on the mean of the February 1–28 daily settles, about 7–11 weeks away, so there is a lot of time for this volatile index, which has ranged $4.60–$7.75 since September. (b) If today's level persisted, the average would be about $5.61 and resolve No. The longer-run status quo is roughly flat, though: the median since September is $6.13, October averaged $5.92, November $6.70, and December to date $6.21. (c) No path: the November spike fades. SpaceX's roughly 50k H200s reportedly re-marketed for early-2027 delivery at about $5/hr weigh on transaction prices. The H100 index's 13% monthly decline spreads further, and February averages around $5.5–5.9. (d) Yes path: the Dec 12 print is a noisy low like earlier 1–3 day dips. Tight Hopper supply, rising neocloud list prices (Crusoe and CoreWeave raises) and strong AI demand return the index to its roughly $6.4–6.5 recent band. I anchor on the Polymarket mid of 47.5%, which sits close to the Polycopy-implied February centre of about $5.89. Downward momentum, the second-hand SpaceX $5 quote, and the rule that exactly $6.00 resolves No tilt me slightly below the market, but the dispersion is wide.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9581",
+   "has_trace": true
+  },
   {
    "id": 8945,
    "scanned_at": "2026-12-05T22:10:51.294744",
@@ -48468,6 +48804,20 @@
   }
  ],
  "Will the average Ornn H200 rental price in December 2026 be above $6.25?": [
+  {
+   "id": 9550,
+   "scanned_at": "2026-12-13T07:10:56.198510",
+   "date": "2026-12-13",
+   "agent": 28,
+   "market_price_t0": 30,
+   "edge": -0.019999999999999962,
+   "confidence": 0.56,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.29, 0.27). (0) Not resolved: Ornn shows Dec 1-12 settles totaling $74.47 (mean $6.21); latest settle $5.61 (30-day low). Yes needs Dec 13-31 to average about $6.29. (a) 19 daily settles remain; final values due around Jan 1, deadline Jan 7. (b) Status quo at $5.61 gives a December average of about $5.95, i.e. No. (c) No: the slide persists in a $5.6-6.1 band (October-like regime, export-control/oversupply stories, narrowing B300 premium), mean finishes around $6.0-6.15. (d) Yes: a quick 2-3 day snap-back like after the Nov 22 and Dec 7 troughs, then $6.4-6.8 for most remaining days (list-price hikes, firm demand), lifting the mean just above $6.25. Market mid is 30%, down from 46%; the ladder ($6.00 at 55.5%, $6.50 at 11.5%) implies a median near $6.05-6.10. My volatility-based estimate of 25-32% agrees, so I stay near the anchor, slightly shaded for the downtrend.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9550",
+   "has_trace": true
+  },
   {
    "id": 8982,
    "scanned_at": "2026-12-06T07:04:04.870605",
@@ -49121,6 +49471,20 @@
  ],
  "Will Google be the third-best AI Agent Lab at the end of December 2026?": [
   {
+   "id": 9527,
+   "scanned_at": "2026-12-13T02:00:35.945483",
+   "date": "2026-12-13",
+   "agent": 67.5,
+   "market_price_t0": 57.5,
+   "edge": 0.10000000000000009,
+   "confidence": 0.575,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.70, 0.65) after one crux research pass. (0) Not resolved; the check is Dec 31 noon ET. The resolution-source HF snapshot (Dec 10) predates GPT-6.3 Astra and shows Google #2. Arena's own Dec 12 posts say Astra debuted #2 at 1,385 on the Agent Arena Index and that this makes OpenAI the #2 lab behind Anthropic, so Google is now #3 (best models ~1,312-1,318). (a) About 18 days remain. (b) The status quo is Anthropic, OpenAI, Google, which resolves YES; Meta is ~100+ points below Google, so there is little risk from below. (c) NO mainly requires an unannounced Google flagship (Krypton, with conflicting release odds) to ship and score above ~1,385 before Dec 31, about 12-15%. Smaller NO risks are a ~70-point fall in Astra's 3.4K-session score, an AutoEval tag on Astra's Agent row (no evidence), or the Labs rank column differing from best-model order. (d) YES follows if Astra holds the high 1,300s and Google ships nothing better. The market moved from 6.5% to a 57.5% mid on thin volume with a 46/69 spread, which looks like an incomplete reprice of Arena's explicit lab-level statement, so I sit above it at 0.70.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9527",
+   "has_trace": true
+  },
+  {
    "id": 8671,
    "scanned_at": "2026-12-02T14:08:59.362654",
    "date": "2026-12-02",
@@ -49290,6 +49654,20 @@
   }
  ],
  "US recession by end of 2027?": [
+  {
+   "id": 9536,
+   "scanned_at": "2026-12-13T03:54:00.118583",
+   "date": "2026-12-13",
+   "agent": 26,
+   "market_price_t0": 33,
+   "edge": -0.07,
+   "confidence": 0.555,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.26, 0.26). (0) Not yet resolved. BEA and FRED show every quarter from Q2 2025 through Q3 2026 as positive: 4.0, 3.9, 0.2, 2.5, 2.2 and 4.3%. No NBER announcement was found, although the NBER page returned a 403, so that could not be checked directly. A Yes now needs two consecutive negative BEA prints among Q4 2026 through Q4 2027, or a fast NBER call. (a) About 13 months of data releases remain, running through the Q4 2027 advance estimate in late January 2028. Only about five quarters are left to decide it. (b) The status quo is No. Nowcasts for Q4 2026 are clearly positive (GDPNow 1.5–1.6%, NY Fed 3.0%). The Fed, SIFMA, Fannie Mae and Goldman all project roughly 2–2.6% quarterly growth through 2027. The Sahm rule reads -0.03 and initial claims are 181k. (c) No scenario: growth slows toward 2% in 2027 but stays positive, and any single weak or inventory-driven quarter is not followed by a second one. (d) Yes scenario: an AI-capex and equity unwind in H1 2027 coincides with continued Fed hikes and a flattening yield curve. Already-stalling payrolls give way to layoffs, and Q2 and Q3 2027 (or Q3 and Q4) print negative. The ~15% annual base rate for a recession starting is elevated by tightening, the one-engine AI economy and weak hiring. Counting advance estimates also makes a technical Yes somewhat easier. The Polymarket anchor is 33% and Kalshi's same-style contract is about 30%. Expert estimates run 15–30%, and recession markets have historically overpriced Yes, so I shade slightly below the market to about 26%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9536",
+   "has_trace": true
+  },
   {
    "id": 9292,
    "scanned_at": "2026-12-10T03:18:48.509133",
@@ -49600,6 +49978,20 @@
   }
  ],
  "Will the average Ornn H200 rental price in March 2027 be above $6.00?": [
+  {
+   "id": 9554,
+   "scanned_at": "2026-12-13T08:45:01.217629",
+   "date": "2026-12-13",
+   "agent": 45,
+   "market_price_t0": 48.5,
+   "edge": -0.034999999999999976,
+   "confidence": 0.42,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.45, 0.45). (0) Not resolved. The resolution window is March 1–31, 2027, and no March values exist yet; the latest OCPI-H200 settle on data.ornn.com is $5.61 (Dec 12). (a) About 3.5 months remain until the window opens, plus the window itself, with resolution in early April 2027. (b) If nothing changes from today, a March average near the current $5.61 spot resolves No. But the index swings 5–10% a day, and its history runs only about 3 months: Oct average $5.92, Nov $6.70, Dec to date $6.21, median since mid-September $6.13. (c) No scenario: early-2027 Hopper supply hits the market and holds March averages around $5–5.80. SemiAnalysis reported about 50k SpaceX H200s offered near $5/hr for early-2027 delivery, and Blackwell displacement adds to that. Hopper-complex softness is also visible in the H100 index. (d) Yes scenario: the December dip is noise. Provider list-price hikes on Dec 1 (CoreWeave, Crusoe), sold-out HBM and CoWoS, and Nvidia's Hopper recontracting comments keep the transacted index around $6.2–6.5. The market anchor is 48.5%, and the Polymarket-implied March mean of about $5.94 sits right at the strike. I lean slightly below the market because spot sits below the line, the trend is down, and the specific ~$5 forward supply quote lands in the delivery window. Bullish fundamentals and strong mean reversion in the series limit how far I move.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9554",
+   "has_trace": true
+  },
   {
    "id": 8987,
    "scanned_at": "2026-12-06T08:42:18.422772",
@@ -50634,6 +51026,198 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.90, 0.91). (0) The condition is not yet met. Russia and the Kremlin have confirmed Putin's proposed holiday ceasefires for Dec 31–Jan 2 and Jan 6–8, but Kyiv says discussions are 'still ongoing.' Under the rules, a mutually agreed, dated, general pause counts as a 'ceasefire agreement' with no minimum duration, so Ukraine's formal confirmation of either truce would likely resolve this combo YES. (a) About 6.5 months remain, to June 30, 2027. (b) If nothing changes, Ukraine probably confirms the truce. Kyiv has said since April it will accept a ceasefire 'in any form,' and Macron says Zelensky is 'ready.' There is also no live Polymarket price for the combo itself. The strongest anchor is the same-venue 'ceasefire agreement' leg: 0.83 by Dec 31, 2026 on $4.3M volume and 0.92 by Jun 30, 2027. That leg alone is a lower bound for this any-of-seven combo. These prices are far above the November snapshots (55–58%), so the crowd has clearly priced the holiday-truce news. (c) NO scenario: Kyiv declines or hedges, perhaps by proposing different dates as it did in May. Or the resolver judges the truce not to be a 'general' mutual agreement, and no later Easter or May 9 truce, framework, or binding guarantee materialises while Russia keeps its Donbas precondition. (d) YES scenario: Zelensky formally accepts the Dec 31 or Jan 6 truce, or a later Orthodox Easter or May 9 truce, and credible reporting confirms mutual agreement. A less likely route is a general ceasefire that brings in Coalition and US guarantees. I shade slightly below the 0.92 leg price because the truce's eligibility under the rules is ambiguous and the sibling quotes could be stale.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9426",
+   "has_trace": true
+  }
+ ],
+ "Next Claude Sonnet (5.6+) released by December 31, 2026?": [
+  {
+   "id": 9578,
+   "scanned_at": "2026-12-13T16:33:39.486793",
+   "date": "2026-12-13",
+   "agent": 43.5,
+   "market_price_t0": 53,
+   "edge": -0.09500000000000003,
+   "confidence": 0.435,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.42, 0.45). (0) Resolution check: the condition is not met. On Dec 13, Anthropic's live models overview and newsroom show Sonnet 5.5 as the newest Sonnet, with no Sonnet 5.6 or Sonnet 6 ID, system card or post. (a) 18 days remain until Dec 31 ET, and the last week falls in the holiday window. (b) If nothing changes, this resolves NO, since Anthropic does not pre-announce and nothing is scheduled. (c) NO: Amodei's Nov 30 essay says Anthropic paused general release of new frontier models until its misuse classifiers improve, with no end date. If that pause covers a Sonnet that outperforms Opus 5.5, or Anthropic simply waits until after the holidays, launch slips to January. One dated projection puts it on Jan 6. A limited-access release or a non-5.6 name would also fail. (d) YES: a finished 'Sonnet Next' checkpoint ships as Sonnet 5.6 alongside or just after Opus 5.6. Stealth testing reportedly ended Dec 1–2 and Claude Code holds 5.6 routing configs (both unverified). The pause would be read as covering only Mythos/Fable-tier models, consistent with the 90-day cadence pointing to about Dec 27. The anchor is the Polymarket mid of 53%, down 15 points in a week. The sibling Dec 21 strike at 24% implies the market expects much of the YES mass in the Dec 22–31 window, which is historically quiet for launches. I shade below the market because the only primary-source statement points to delay, the tester rumours have already missed earlier dates, and naming and access-type technicalities add NO paths.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9578",
+   "has_trace": true
+  }
+ ],
+ "P vs NP solved by end of 2027?": [
+  {
+   "id": 9562,
+   "scanned_at": "2026-12-13T11:00:25.093794",
+   "date": "2026-12-13",
+   "agent": 30,
+   "market_price_t0": 33,
+   "edge": -0.030000000000000027,
+   "confidence": 0.41000000000000003,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.31, 0.29). (0) No resolution route has been met. Clay's page still says \"Unsolved\" (rendered 2026-12-13), Quanta wrote on 2026-12-03/11 that P vs NP \"remains an open question\", and no lab or credible researcher has claimed a proof of the actual problem. The recent AI results (VP≠VNP, the ETH refutation, ω bounds) are adjacent problems that the rules explicitly exclude unless a listed source says they resolve P vs NP. (a) About 12.5 months remain, to 2027-12-31. (b) If nothing changes, this resolves No. (c) No scenario: AI keeps producing results on neighbouring problems, but P≠NP stays blocked by the relativization and natural-proofs barriers, as Fortnow argues. Alternatively, a claimed proof appears late in 2027 and listed outlets keep using attributive language (\"claims\") while verification is ongoing. (d) Yes scenario: a frontier lab posts a Lean-verified P≠NP proof built on its VP≠VNP and lower-bound toolkit. Lean FRO or Mathlib confirm the statement matches, as happened within days for the Riemann claim. Quanta plus Nature or NYT then call P vs NP resolved under route 3, with no waiting period. This world's pace (claimed Riemann, Navier–Stokes and abc results, and Aaronson's \"only a matter of time\") makes that genuinely plausible, far above the historical base rate. Anchors: this contract trades at 33% (bid 32 / ask 34, thin $15.7K volume). A higher-volume duplicate for Dec 31, 2027 sits at 38.5%, and the unequal plus equal sub-markets sum to about 34%. I shade slightly below because no claim on the actual problem exists yet and route 3 needs outlets to speak in their own voice, but I largely defer to the consensus.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9562",
+   "has_trace": true
+  }
+ ],
+ "Will Anthropic (ANT) 2027 revenue be above $100B?": [
+  {
+   "id": 9544,
+   "scanned_at": "2026-12-13T05:42:04.932101",
+   "date": "2026-12-13",
+   "agent": 86.5,
+   "market_price_t0": 86.5,
+   "edge": 0,
+   "confidence": 0.64,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.85, 0.88). (0) Nothing is resolved yet. FY2027 revenue cannot be reported before early 2028, and it will come via the Q4 2027 release or the 10-K, which should arrive well before the April 30, 2028 deadline now that ANT is listed on Nasdaq. (a) The operating year runs about 12.5 months from today, plus roughly 2–4 months of reporting lag. (b) Status quo: if revenue simply holds at the Q4 2026 pace (about $21.5–22B a quarter, or a run-rate near $89B entering December per GF's Pu), FY2027 lands around $86–90B, so a true stall resolves No. Clearing $100B therefore needs only about 2% monthly, or roughly 5% quarterly, sequential growth. Recent growth is far faster: 47% quarter-on-quarter in Q3 and the run-rate rose from $81B to $89B in about a month. (c) NO scenario: compute delivery slips, price cuts and open-weight competition squeeze consumption revenue, and usage-based customers without long-term contracts pull spend. Revenue then plateaus near the $68–90B run-rate, the stall case TalkMarkets and Burry model. (d) YES scenario: compute capacity roughly doubles in 2027 through the TPU, AWS and other deals, and roughly 900% net revenue retention keeps lifting quarterly revenue from about $24B toward $30B+ by mid-year. That produces the ~$123–131B that the consensus (20 analysts, average $129.8B, lowest exactly $100B) and independent models expect. I anchor on the Polymarket price of 86.5%, which agrees with the ladder of sibling markets ($120B strike at 66.5%, $140B at 54.5%). I shade it only slightly for the hard deceleration in Q3, the Reuters-reported internal plan implying only about $100–120B for 2027, and minor accounting and reporting risk such as a gross-to-net change.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9544",
+   "has_trace": true
+  }
+ ],
+ "Anthropic announces its own chip before 2028?": [
+  {
+   "id": 9538,
+   "scanned_at": "2026-12-13T04:13:53.975363",
+   "date": "2026-12-13",
+   "agent": 37,
+   "market_price_t0": 40,
+   "edge": -0.030000000000000027,
+   "confidence": 0.44499999999999995,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.35, 0.39). (0) Not resolved. Anthropic's newsroom shows no named chip and no own-chip design or manufacturing partnership as of Dec 13, 2026. The only official statement, the Aug 5 chip-team confirmation, is explicitly excluded by the rules. (a) About 12.5 months remain, to Dec 31, 2027. (b) The status quo is No. The programme is early: about 15 people as of November, job listings anticipating first silicon \"when it arrives\", and multiple analysts putting first silicon in 2028–29. Anthropic's public line is a non-committal \"multi-chip\" strategy. (c) No path: the team keeps designing quietly, the Samsung and Broadcom talks stay unconfirmed or slip, and the public-company caution visible in the S-1 risk factors keeps the language vague through 2027. (d) Yes path: Anthropic, now public, announces a Broadcom-style ASIC co-design or a Samsung foundry deal by press release, 8-K or earnings call. It could also disclose a 2027 tape-out, echoing OpenAI's quick partnership announcement and nine-month design-to-tape-out cycle. A partnership announcement alone qualifies, which lowers the bar. Investors' interest in the chip effort adds pressure to disclose. I anchor on the 40% Polymarket mid, which is thinly traded and falling, and shade slightly lower. Every concrete partner and spec detail is unverified third-party reporting, and most precedents took more than two years from team formation to a named chip.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9538",
+   "has_trace": true
+  }
+ ],
+ "Israel x Lebanon diplomatic meeting by December 31, 2026?": [
+  {
+   "id": 9531,
+   "scanned_at": "2026-12-13T02:43:33.233450",
+   "date": "2026-12-13",
+   "agent": 7.5,
+   "market_price_t0": 7,
+   "edge": 0.0050000000000000044,
+   "confidence": 0.665,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.07). (0) Resolution check: no qualifying meeting has occurred since the market opened. The slug suggests a creation date around Oct 22, and the stated open date is Nov 8; either way the last in-person round, Tampa on Oct 20–21, falls before it. The Dec 10 US-mediated military talks were held by video from separate US embassies, which the rules exclude as remote. (a) About 18 days remain, and they include the Christmas/New Year lull. (b) Status quo is No: no date or venue has been announced for any in-person, ambassador-level or same-city indirect round between Dec 13 and Dec 31. (c) No scenario: the Dec 10 Zoom call was in effect the year-end 'eighth round'. Eisenkot's new government, which struck Lebanon the day after taking office, then reviews policy, and Hezbollah street pressure in Beirut keeps contact remote. (d) Yes scenario: Washington follows through on the Al-Hadath-reported aim of a political-level meeting 'within 2–3 weeks' of Nov 26. It convenes a short-notice in-person round, either at the State Department with ambassadors Leiter and Moawad or in Rome, which Italy has offered to host, to settle the pilot-zone monitor issue; the US has arranged rounds within days before. The market sits at 7% after falling sharply following the video-only format. I see no unpriced evidence that would move this much, so I hold close to the anchor with slight upside for a quick ambassador session.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9531",
+   "has_trace": true
+  }
+ ],
+ "Will Iraq recognize Israel by December 31, 2027?": [
+  {
+   "id": 9524,
+   "scanned_at": "2026-12-13T01:14:55.560817",
+   "date": "2026-12-13",
+   "agent": 3.5,
+   "market_price_t0": 11,
+   "edge": -0.075,
+   "confidence": 0.81,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.03). (0) The condition is not met. The latest dated statement is PM al-Zaidi's on 29 Nov 2026 (JPost), in which he accused Israel of genocide and restated support for the Palestinians. The 2022 anti-normalization law, which carries life and death penalties, remains in force and is enforced. A YES would first need that law repealed or overridden, then an explicit, formal recognition act from Baghdad.\n\n(a) About 12.5 months remain, to 31 Dec 2027.\n\n(b) The status quo is NO. Iraq has never recognized Israel and is formally at war with it.\n\n(c) The most likely NO path is simply that nothing changes. Al-Zaidi's agenda stays domestic: PMF law, militia disarmament by June 2027, the Erbil disputes. His coalition depends on the Iran-aligned Coordination Framework and on Asa'ib's Sadiqoun, whose leader's brother is deputy PM. The 2022 law, passed with no dissenting votes and backed by Sunni leaders too, stays on the books. Hostility hardened after the Iran war and the reports of Israeli covert bases on Iraqi soil, and the October Waze ban points the same way.\n\n(d) A YES would need a sweeping US-brokered post-Iran-war package that adds Iraq to Trump's 'mandatory' Accords push. Fiscal leverage would have to split the Shia bloc, parliament would have to repeal the law, and Baghdad would have to issue an explicit recognition. No step of this has begun. Even the pro-Accords CSA ranks Iraq 7th of 9 candidates.\n\nThe market mid is 11%, but with a wide 9–13% spread, a 5.85% close yesterday and only $16k of volume, it is noisy. The research supports pricing below the mid, near the low end of the range, at about 4%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9524",
+   "has_trace": true
+  }
+ ],
+ "Will OpenAI's IPO valuation be between $1.0T and $1.25T?": [
+  {
+   "id": 9511,
+   "scanned_at": "2026-12-12T22:14:23.438495",
+   "date": "2026-12-12",
+   "agent": 17.5,
+   "market_price_t0": 18.4,
+   "edge": -0.009500000000000008,
+   "confidence": 0.475,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.18, 0.17). (0) Nothing has resolved: EDGAR shows no OpenAI S-1 or final prospectus. Yes needs a public filing and an IPO priced by 2027-12-31 at a fully diluted value in [$1.0T, $1.25T). (a) About 12.5 months remain to the deadline (trading closes 2027-07-01). OpenAI signals H1 2027 (Business Insider, Dec 11) but has slipped before. (b) Status quo is no IPO, which resolves to the lowest bracket (No); related markets put about 30% on no IPO by end-2027. (c) No if the listing slips to 2028, if a recovery lets OpenAI price above its $1.25T mark (investors reportedly expect it to top that), if the fully diluted count lifts a ~$1.1T headline above $1.25T (Anthropic's gap was 37%), if it lands exactly on $1.25T (goes to the higher bracket), or if weak demand forces a sub-$1T pricing. (d) Yes if OpenAI lists in H1 2027 into a soft tape at a modest discount to the $1.25T round, per FT investor remarks and Nasdaq Private Market marks of about $1.19T, with Altman's $1T floor holding. About 70% IPO odds times about 25-28% conditional gives roughly 18%, matching the market's 18.45% mid; no new information justifies moving.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9511",
+   "has_trace": true
+  }
+ ],
+ "OpenAI vs. Anthropic: First to another Millennium Prize Solution?": [
+  {
+   "id": 9510,
+   "scanned_at": "2026-12-12T21:55:37.146906",
+   "date": "2026-12-12",
+   "agent": 86,
+   "market_price_t0": 92.3,
+   "edge": -0.06300000000000006,
+   "confidence": 0.475,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.85, 0.87). (0) Resolution check: the market is not clearly resolved. The resolution-source read finds no qualifying OpenAI post in its RSS feed. Anthropic's only Riemann claim is Alpöge's personal-site note of Nov 20, which Anthropic itself has not endorsed and has declined to comment on.\n\nThe price action is very telling. This market jumped from a 33.5% close to a 92.3% mid (bid 0.895) in one day. On the same day, a separate market on whether OpenAI announces another Millennium solution by end-2026 jumped from 7% to 93%. Taken together, this strongly implies that Yes = OpenAI and that traders saw an OpenAI qualifying announcement on Dec 12 that my sources have not yet captured. The 'AI labs announce 1 more in 2026' market at 85% (with '2' at 9%) fits a view that the Alpöge claim does not count as an official Anthropic announcement.\n\n(a) About 384 days remain, to Dec 31, 2027.\n\n(b) Status quo: if the OpenAI claim is real and qualifying, OpenAI is first, because Anthropic has no corporate announcement.\n\n(c) NO path: the resolver counts Alpöge's Nov 20 Riemann post (CEO-consulted, Lean-certified, called 'the Anthropic announcement' by Nature) as Anthropic's announcement, so Anthropic wins. Other NO paths: OpenAI's new claim turns out to be partial, or concerns Navier-Stokes or another excluded problem. Or Yes actually maps to Anthropic.\n\n(d) YES path: OpenAI's Dec 12 announcement is a full solution to a qualifying problem, and the employee's personal post is ruled not to be an official Anthropic announcement.\n\nI discount slightly from the anchor because the OpenAI announcement is unverified, the outcome mapping is uncertain, and there is real dispute risk over the Alpöge claim.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9510",
+   "has_trace": true
+  }
+ ],
+ "Will Oracle default before 2028?": [
+  {
+   "id": 9506,
+   "scanned_at": "2026-12-12T20:19:36.215718",
+   "date": "2026-12-12",
+   "agent": 5.5,
+   "market_price_t0": 8.5,
+   "edge": -0.030000000000000006,
+   "confidence": 0.63,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.05). (0) No source reports a Credit Event, and the condition is not already met. Oracle is still investment grade at all three agencies: S&P BBB-, Moody's Baa2 negative and Fitch BBB stable. No missed payment, covenant breach, distressed exchange or refusal to pay has been reported as of Dec 10–12, 2026.\n(a) About 12.5 months remain until Dec 31, 2027.\n(b) Status quo is No. Maturities due in 2027 total about $10bn (the April $2.25bn note, the Nov $2.75bn note and a ~$5bn term loan with extension options). Against that, Oracle has roughly $57bn of pro forma cash after the November $20bn raise, plus an undrawn $10bn revolver. The Nov-2027 note trades near par, and the 2036 yield of ~8.9% is far below the 10-point-over-Treasuries 'Distressed' test.\n(c) NO scenario: Oracle keeps paying, uses equity and capex cuts if needed, and the stress lands in 2028–2030 as Chiltern, Fitch and Moody's analyses suggest.\n(d) YES scenario: OpenAI's funding troubles cascade in 2027 and Jupiter slips. Oracle then publicly refuses or withholds ≥$500M of lease or contract payments, or a sponsored vehicle it has equity in defaults. That vehicle path is weakened, though, because rent deferrals under the force majeure clause and counterparty-delay exclusions are carved out of the criteria. A distressed restructuring would also need a CCC+ rating or junk-level spreads first, a multi-notch fall within a year.\nThe market anchor is 8.5% mid (the 49.5% close was an opening artifact). Record CDS levels (~400bp) justify a far higher figure than the BBB base rate of <1%. Still, a near-term liquidity buffer this large suggests the market carries some long-dated YES premium, so I shade slightly below it, to 6%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9506",
+   "has_trace": true
+  }
+ ],
+ "Will the average Ornn H100 rental price in December 2026 be above $2.90?": [
+  {
+   "id": 9503,
+   "scanned_at": "2026-12-12T19:49:53.904525",
+   "date": "2026-12-12",
+   "agent": 54,
+   "market_price_t0": 59,
+   "edge": -0.04999999999999993,
+   "confidence": 0.435,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.54, 0.54). (0) Not resolved. Per Ornn's page, Dec 1–11 settles sum to 32.06 (mean ~$2.915). A rounded mean above $2.90 needs a total of at least 90.055, so Dec 12–31 must average about $2.90 or more. (a) 20 daily settles remain before Dec 31, with finalization in early January. (b) Status quo: holding Dec 11's $2.80 gives a December mean of about $2.84, which is No; reverting to the Dec 1–10 range (median ~$2.92) gives a narrow Yes. That makes it near a coin flip with a slight lean to No on the latest level. (c) NO: the early-December drop is a level reset, and the $2.80 print begins a lower regime. Thin holiday volume pushes late-December prints into the $2.70s–$2.80s; transacted Ornn prices have ignored rising list prices. (d) YES: the index mean-reverts off its ~$2.78–2.80 floor as it did after October's low. Neocloud price hikes and the firmer Silicon Data index ($3.18) signal tight supply, lifting remaining days to $2.92+. Market anchor is 59%, up from a 54.5% close on Dec 11, possibly reflecting a favorable Dec 12 settle I cannot see. The January >$2.90 sibling at 50.5% puts the expected level right at the strike. I shade slightly below the market given the downtrend and the last print 10 cents under the strike.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9503",
+   "has_trace": true
+  }
+ ],
+ "Will Google be the second-best AI Agent Lab at the end of December 2026?": [
+  {
+   "id": 9502,
+   "scanned_at": "2026-12-12T19:23:14.240555",
+   "date": "2026-12-12",
+   "agent": 25.5,
+   "market_price_t0": 33,
+   "edge": -0.07500000000000001,
+   "confidence": 0.51,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.30, 0.21). (0) Not resolved. The check is Dec 31, 2026 at 12:00 PM ET. Until Dec 10, Arena's Hugging Face dataset and Arena's own posts had Google as the #2 lab behind Anthropic. A Dec 12 fetch of the arena.ai page, however, shows OpenAI's GPT-6.3 Astra (Max) at #2 on the Agent Arena Index with 1,385, against Google's best of 1,318 (Neon). That would make OpenAI the #2 lab. (a) About 19 days remain. (b) Status quo: if the Dec 12 board holds, OpenAI is #2 and this resolves No. (c) No scenario: GPT-6.3 Astra's score settles above about 1,320. Its strong Code Arena gain (+57) and agent-oriented design make that likely, and Google has no flagship release scheduled before Dec 31. (d) Yes scenario: the early 1,385 score falls by roughly 70 points as sessions accrue, as GPT-6 Astra slid from #2 at launch to #8. Other routes are the entry being flagged AutoEval or preliminary and excluded, Neon's preliminary score rising, or the 1,385 figure proving wrong; one researcher could not reproduce it. The market anchor is a 33% mid with a wide 27–39 spread, a last trade at 25%, and the related OpenAI-#2 contract at about 40%. I see no information the market hasn't priced, so I shade slightly below the mid to reflect the size of the 67-point gap, while keeping weight on the unverified score and possible AutoEval exclusion.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9502",
+   "has_trace": true
+  }
+ ],
+ "Will Bitcoin's cryptography be broken by December 31, 2028?": [
+  {
+   "id": 9499,
+   "scanned_at": "2026-12-12T18:53:37.476314",
+   "date": "2026-12-12",
+   "agent": 12.5,
+   "market_price_t0": 19.5,
+   "edge": -0.07,
+   "confidence": 0.54,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.13, 0.12). (0) Not met: Kalshi News, Galaxy, Arkham and TokenPost (Dec 11–12, 2026) report no break, and the Dec 2–9 dormant-coin moves are owner migrations, which are excluded. (a) About 24.5 months remain to Dec 31, 2028. (b) Status quo is NO: zero qualifying breaks in 17+ years, best hardware ~48–96 logical qubits vs ~835–1,450 needed, IBM's 200-logical-qubit Starling due 2029, full SHA-256 untouched. (c) NO: hardware stays on roadmap and no actor derives a key and moves coins before 2029. (d) YES: a surprise fault-tolerant machine sweeps P2PK coins, or more plausibly an undisclosed classical/AI-found ECDLP shortcut (amid NSA alarm and NYT reports) is used on exposed keys. Market is 19.5% after falling from 49.5% in 5 days on thin volume; sibling strikes (6.5% mid-2027, 10.5% end-2027) imply steep back-loading. I estimate ~3–4% quantum plus ~7–9% unknown-cryptanalysis tail, so about 13%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9499",
    "has_trace": true
   }
  ]

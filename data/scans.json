@@ -23936,7 +23936,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-15T23:03:55.823Z",
+  "last_sync": "2026-12-16T14:21:44.666Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -32297,6 +32297,20 @@
  ],
  "Will Louisiana enact a data center moratorium by December 31, 2027?": [
   {
+   "id": 9785,
+   "scanned_at": "2026-12-16T07:31:40.873192",
+   "date": "2026-12-16",
+   "agent": 5.5,
+   "market_price_t0": 11,
+   "edge": -0.055,
+   "confidence": 0.6799999999999999,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.05, 0.06). (0) Nothing has resolved this yet. Secondary trackers dated through mid-December 2026 (ThirstyGrid, ServerCountry, electricchoice) show no statewide statutory moratorium in Louisiana and no pending bill. The only actions in the state are Landry's EO 26-058, which ties conditions to tax incentives, and local measures in New Orleans and Ascension Parish, all of which are excluded. (a) About 12.5 months remain, but the only realistic legislative window is the 2027 regular session, April 12 to June 10. It is a restricted fiscal session in which a moratorium bill would have to be prefiled by April 2 using one of each member's five non-fiscal slots. A special session can only consider what the governor puts in the call, and Landry opposes moratoria. (b) If nothing changes, the answer is No: no bill, no sponsor, and a pro-build governor and GOP Legislature. (c) No path: the Meta/Entergy fight stays at the Public Service Commission over cost allocation and landowner issues, any bill dies in committee, and the session ends June 10 without action. (d) Yes path: backlash over Hyperion and rates, plus 2027 election-year politics, pushes a legislator to prefile a pause on large-load interconnection above 100 MW. It would have to pass both chambers and get Landry's signature or a two-thirds override, and nothing like that has been seen nationally. The base rate is roughly zero of more than 30 statewide moratorium bills enacted by statute in 2025–26, and the two that passed legislatures (Maine, New York) were vetoed or replaced by an executive order. The market at 11% (and 9% for the June 2027 sibling) looks somewhat rich given the procedural and political barriers, so I shade below it to about 5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9785",
+   "has_trace": true
+  },
+  {
    "id": 9219,
    "scanned_at": "2026-12-09T04:55:41.304829",
    "date": "2026-12-09",
@@ -32398,6 +32412,20 @@
   }
  ],
  "Will Missouri enact a data center moratorium by December 31, 2028?": [
+  {
+   "id": 9767,
+   "scanned_at": "2026-12-16T02:25:27.210945",
+   "date": "2026-12-16",
+   "agent": 17,
+   "market_price_t0": 29,
+   "edge": -0.12,
+   "confidence": 0.53,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.19, 0.15) after one crux research pass. (0) Resolution check: nothing has resolved. Official and press sources as of Dec 15–16, 2026 show no statewide moratorium enacted. SB 73, the only qualifying bill, is prefiled only, with no committee referral, cosponsors or hearing. (a) About two years remain, which covers the 2027 and 2028 regular sessions (roughly January to mid-May), plus veto or special sessions. A statewide initiative is effectively off the table because no petition is circulating. (b) Status quo is No. Missouri passed nothing on data centers in 2026, and every 2026 moratorium bill died. (c) No scenario: leadership and Gov. Kehoe, who touts the 'generational' opportunity, the $15B Google project and the need for speed, steer the issue into a regulatory package (water, cooling, NDA ban, cost recovery) or conditional permitting like SB 53. Either would resolve No, and SB 73 dies in committee again. (d) Yes scenario: rural and farm backlash, local moratoria and Hawley's GOP cover grow before the 2028 elections. A narrowed SB 73 or a floor amendment then passes in 2028 and Kehoe signs it as the price of a deal, or a two-thirds override succeeds. The market sits at 29%, and comparable state 2028 markets are around 32–34%. However, the base rate is roughly zero of about 31 state moratorium bills enacted in 2026, and Maine's passed bill was vetoed. The sponsor herself said Jefferson City is unlikely to back a statewide approach, and the governor is actively recruiting projects. I therefore shade below the market to about 19%, keeping meaningful weight on rising salience and the two-session window.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9767",
+   "has_trace": true
+  },
   {
    "id": 9205,
    "scanned_at": "2026-12-09T01:55:08.902091",
@@ -32956,6 +32984,20 @@
   }
  ],
  "Will Indiana enact a data center moratorium by December 31, 2028?": [
+  {
+   "id": 9771,
+   "scanned_at": "2026-12-16T03:25:50.426352",
+   "date": "2026-12-16",
+   "agent": 21.5,
+   "market_price_t0": 32,
+   "edge": -0.10499999999999998,
+   "confidence": 0.525,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.18, 0.25) after one crux research pass. (0) Not resolved: the resolution-source read and December 2026 trackers show no statewide Indiana moratorium, only local ones (Indianapolis through 2027, 30+ counties), which don't count; the 2027 bill list isn't posted yet. (a) About two years remain, covering the 2027 long session (starts Jan 12, 2027) and the 2028 short session; Indiana has no citizen-initiative route (Ballotpedia). (b) Status quo is No: Braun says siting 'should remain local', Smaltz and Koch frame 2027 around incentive reform, transparency and ratepayer costs, and the business-backed fight is local-control preemption (HB 1333). (c) No: 2027/2028 pass tax-break limits, disclosure or preemption, none with a mandatory default prohibition on new facilities above 100 MW, matching the 2026 base rate where none of ~31 state moratorium bills became statute and Maine's was vetoed. (d) Yes: 69% voter opposition, a split GOP caucus, Democratic Senate gains, Braun's 2028 reelection and spreading Republican interest in pauses could yield a time-limited, rules-pending pause rider in 2028. The 32% Polymarket mid looks generous next to the same-venue Dec 2027 market at 18.5% on $5M volume, given no sponsor, filed bill or leader endorsement, so I shade below it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9771",
+   "has_trace": true
+  },
   {
    "id": 9201,
    "scanned_at": "2026-12-09T00:54:03.609421",
@@ -38784,6 +38826,20 @@
   }
  ],
  "Jair Bolsonaro released from custody by March 31, 2027?": [
+  {
+   "id": 9761,
+   "scanned_at": "2026-12-16T01:24:39.594874",
+   "date": "2026-12-16",
+   "agent": 10,
+   "market_price_t0": 17.5,
+   "edge": -0.07499999999999998,
+   "confidence": 0.63,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.10). (0) Not met: December 5–15 reports show Bolsonaro back in humanitarian house arrest, serving 27y3m; the rules exclude this. (a) About 3.5 months remain to March 31, 2027, much of it STF recess. (b) Status quo is No. The December 15 STF majority upholding the Dosimetry Law only enables a case-by-case recalculation; estimates of 19–22 years still put semi-open (still custody) in late 2027 or later. Per Veja, Moraes got Nunes Marques to defer the criminal-review petitions to 2027, and the defence has sought to keep house arrest rather than end it. (c) NO: sentence recalculated but humanitarian house arrest continues, no pardon, review not decided or rejected, amnesty unable to clear Congress, veto and STF by March 31. (d) YES: Lula, under reported PT and Alcolumbre pressure before the February Senate shift, signs a pardon or commutation that is implemented before any STF suspension, or a surprise plenary injunction frees him. With Lula re-elected and STF precedent against pardons for anti-democratic crimes, I price this near 10%, below the thin market's 17.5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9761",
+   "has_trace": true
+  },
   {
    "id": 9358,
    "scanned_at": "2026-12-11T00:14:54.653944",
@@ -45775,6 +45831,20 @@
  ],
  "Will Mark Rutte visit Ukraine by December 31, 2026?": [
   {
+   "id": 9803,
+   "scanned_at": "2026-12-16T14:03:46.038654",
+   "date": "2026-12-16",
+   "agent": 4.5,
+   "market_price_t0": 7.4,
+   "edge": -0.028999999999999998,
+   "confidence": 0.71,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.05, 0.04). (0) Resolution check: the market opened 2026-07-29. The only 2026 Rutte visits to Ukraine were 3 Feb and 3–4 Jun, both before the window. No source reports a visit from July through 16 Dec: his October–December meetings with Ukrainian officials were in Brussels, Dublin and Berlin, and the October NATO trip to Kyiv was by Assistant Secretaries General. So the condition is not yet met. (a) Fifteen days remain (17–31 Dec), and they include the Christmas and New Year holidays. (b) If nothing changes, this resolves NO. (c) NO scenario: Rutte stays on his Brussels and allied-capital schedule (Hungary 14 Dec, Finland PM 16 Dec), the holiday truces hold, Ukraine business keeps being handled in Brussels, and the year ends without a trip. (d) YES scenario: an unannounced train trip to Kyiv timed to a holiday truce, a truce collapse with a mass strike, or a breakthrough on security guarantees. His trips are typically disclosed only on arrival, so a silent calendar does not rule this out. On the base rate, about 5 trips in 20 months implies roughly 10% for a random 15-day window; the holiday timing, no signals, and the shift of Ukraine contacts to Brussels push that lower. The Polymarket mid is 7.4%, but the spread is wide (bid 2%, ask 12%) and the last trade was 3.8%. I land slightly below the mid at about 5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9803",
+   "has_trace": true
+  },
+  {
    "id": 8213,
    "scanned_at": "2026-11-27T00:49:23.941606",
    "date": "2026-11-27",
@@ -46166,6 +46236,20 @@
   }
  ],
  "Will the Fed increase interest rates by 25 bps after the April 2027 meeting?": [
+  {
+   "id": 9780,
+   "scanned_at": "2026-12-16T05:55:16.486236",
+   "date": "2026-12-16",
+   "agent": 21,
+   "market_price_t0": 18.5,
+   "edge": 0.025000000000000022,
+   "confidence": 0.55,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.20, 0.22). (0) Not resolved. The Fed's openmarket page and FRED DFEDTARU show the upper bound at 4.25% after the December 10, 2026 hike. No 2027 decision exists yet. YES needs exactly a 25 bp hike in the April 28, 2027 statement. (a) About 4.5 months remain, with the January 27 and March 17 meetings and Q1 inflation and jobs data still to come before April. (b) The status quo is a hold, which resolves NO. (c) NO path: the Fed hikes in January and March, then pauses. This is the modal path for futures (peak around 4.67–4.78%), the dot median (two hikes) and most banks (Deutsche, UBS, JPM, Barclays, EY). A soft data turn could also bring an earlier pause; November payrolls were -6k and core CPI was 0.2%. (d) YES path: a third consecutive hike in January, March and April, as Morgan Stanley forecasts (though it flags low confidence in the April step). Another route is OCBC's skip-and-resume pattern of January and April. Sticky inflation (PCE about 3.8%) and the eight officials who see three hikes support either. The Polymarket anchor is 18.5%; Kalshi snapshots are 20–22%, and futures-derived April-only estimates run 24–31% but are volatile and come from third-party calculations. I lean slightly above the market toward the cross-venue and futures cluster.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9780",
+   "has_trace": true
+  },
   {
    "id": 9222,
    "scanned_at": "2026-12-09T05:29:37.631914",
@@ -47787,6 +47871,20 @@
  ],
  "Another NVIDIA board member announced resignation or removal by December 31, 2026?": [
   {
+   "id": 9792,
+   "scanned_at": "2026-12-16T10:06:07.480352",
+   "date": "2026-12-16",
+   "agent": 7.5,
+   "market_price_t0": 7.5,
+   "edge": 1.3877787807814457e-17,
+   "confidence": 0.665,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.07). (0) The condition has not been met. NVIDIA's EDGAR 8-K list, checked through the Dec 9 filing, and every news source show no resignation or removal of a non-Huang director since the market opened on Nov 12. The only change to the board in that period was Huang's reinstatement on Nov 23. (a) About 15 days remain until Dec 31, 11:59 PM ET, and much of that is the holiday period. (b) If nothing changes the market resolves No. There is no scheduled catalyst: the Wachtell/independent-committee investigation has no end date, S&P's CreditWatch review runs to about late February, and directors next stand for election at the June 2027 annual meeting. (c) No path: directors who unanimously backed reinstating Huang stay in place while the investigation, the derivative suits and the NY AG probe play out, and any board refresh is packaged for 2027. (d) Yes path: a qualifying 8-K Item 5.02 is filed before year-end. That could come from the investigation report landing early, from a pre-emptive refresh with national-security appointees in which a long-tenured or audit-committee director steps down (Semafor and Bloomberg reported board-refresh talk), or from a director who opposed Huang resigning in protest after the Dec 16 NYT reports of further affairs. I anchor on the Polymarket price of 7.5%, which matches a quiet-period base rate of about 5-8% for a 15-day window. The crisis pressure, including the new Dec 16 revelations and the AG probe, adds some tail risk. Against that, the holiday timing and the incentive for directors to stay through the probe cut the other way. I land close to the market at 8%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9792",
+   "has_trace": true
+  },
+  {
    "id": 9237,
    "scanned_at": "2026-12-09T10:02:48.543558",
    "date": "2026-12-09",
@@ -48134,6 +48232,20 @@
   }
  ],
  "Will Afghanistan be last in the World Happiness Report 2027?": [
+  {
+   "id": 9758,
+   "scanned_at": "2026-12-16T00:24:04.763943",
+   "date": "2026-12-16",
+   "agent": 94,
+   "market_price_t0": 91,
+   "edge": 0.029999999999999916,
+   "confidence": 0.82,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.93, 0.95). (0) Not yet resolved. WHR 2027 is due on 20 March 2027 (official timeline, manuscript deadline 4 January 2027), and nothing has been published. (a) About three months remain to publication, and the rules allow until 30 June 2027 before an \"Other\" outcome. (b) On the status quo, Afghanistan is last. It has been last in every edition from 2020 to 2026, and in WHR 2026 it scored 1.446 against Sierra Leone's 3.251, with a 147–147 rank interval. Gallup's new May–June 2026 Afghan wave (94% suffering, a record, \"broadly in line\" with the years since 2021) is the likely new input, and it shows no recovery. (c) NO would need one of three things: WHR drops or flags Afghanistan for thin 2024–26 data (a single survey year), a newly included country such as Syria or Sudan scores below about 1.4 (unlikely, since Syria's suffering rate is 52% versus Afghanistan's 94%), or the report slips past 30 June. (d) YES is the default: the report appears in March, the three-year-average method is retained (it already kept Afghanistan ranked on 2023-only data in 2026), and Afghanistan stays near 1.4. The Polymarket mid is 91%, and Kalshi's sibling market shows about 93–95%. Given that the new Gallup data confirm no improvement, I lean slightly above Polymarket and leave a residual for exclusion or methodology changes and for timing.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9758",
+   "has_trace": true
+  },
   {
    "id": 9342,
    "scanned_at": "2026-12-10T19:21:31.003587",
@@ -50041,6 +50153,20 @@
  ],
  "Will Russia enter Druzkhivka by June 30, 2027?": [
   {
+   "id": 9773,
+   "scanned_at": "2026-12-16T04:25:30.187317",
+   "date": "2026-12-16",
+   "agent": 41.5,
+   "market_price_t0": 48,
+   "edge": -0.06499999999999995,
+   "confidence": 0.435,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.40, 0.43). (0) Not resolved. ISW's written assessments through Dec 13–15, 2026 show no assessed Russian infiltration, advance or control inside Druzhkivka. The Dec 3 milblogger claim and Pushilin's Dec 14 claim would at most count as 'Claimed' territory, which does not qualify. I could not read the live ArcGIS shading directly, so that check rests on ISW's text. (a) About 6.5 months remain, to June 30, 2027, and the window runs into the spring–summer campaign season. (b) If nothing changes, the answer is No: Russia still has not cleared Kostiantynivka or Oleksiievo-Druzhkivka, and ISW says efforts to reach the latter 'have failed'. Russian gains were only about 20 km² in November, and Ukraine has made local counter-advances. (c) NO scenario: Kostiantynivka stays contested through spring, Ukrainian drone dominance blunts small-group infiltration, and nothing reaches the Druzhkivka polygon. (d) YES scenario: Russian small groups from the southwest (Raiske/Petrivka, reported 3–5 km out) or via Kindrativka get geolocated inside the boundary, and ISW shades an infiltration zone that persists one update. The bar is low, and DeepState's Pohorilyi already mentioned 'first confirmed sightings' of Russians reaching Druzhkivka. The market sits at 48%, down from 77.5%. The Dec 31 sister market at 8% and the 38.5% price for full capture of Kostyantynivka by June 2027 are consistent with a coin-flip-ish view. The strong slowdown evidence and ISW's skepticism push me modestly below the market, to 40%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9773",
+   "has_trace": true
+  },
+  {
    "id": 9371,
    "scanned_at": "2026-12-11T02:28:14.438781",
    "date": "2026-12-11",
@@ -50545,6 +50671,20 @@
  ],
  "Strait of Hormuz traffic returns to normal by March 31, 2027?": [
   {
+   "id": 9797,
+   "scanned_at": "2026-12-16T11:16:06.143112",
+   "date": "2026-12-16",
+   "agent": 5.3,
+   "market_price_t0": 7,
+   "edge": -0.0175,
+   "confidence": 0.75,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.05). (0) The condition has not been met and is not yet impossible. PortWatch ArcGIS daily counts for 7–13 Dec are 1–12 a day, for a 7-day average of about 3.7, against a bar of 60. Nothing since the 14 Nov market opening has come close. (a) About 3.5 months remain until 31 Mar 2027, and PortWatch publishes with a lag of roughly 7–10 days. (b) Status quo is NO: since August the series has sat in a stable band of about 2–7 a day under Iran's toll and permit regime, the US blockade and continuing attacks on tankers. (c) NO scenario: talks stay stalled, as Rubio's 'foreseeable future' blockade remarks suggest. Or a deal arrives late and insurers' 2–4 month normalisation timelines mean AIS-visible traffic cannot reach 420 calls in a week before the deadline; ships running with AIS off would also depress the count. (d) YES scenario: the US accepts Iran's two-day MOU restoration in January. The blockade lifts, tolls end and a surge of stranded and backlogged ships pushes a single 7-day window to 60 or more. Only one qualifying date is needed. The key constraint is that even after the June MOU plus a safe corridor, PortWatch's best post-war 7-day average was 26.7. So even with a deal, more than double that record is needed. The related Polymarket market prices a US announcement ending the blockade by 31 Mar at about 33%. Only an early announcement leaves enough time, and even then reaching 60 is perhaps 20–30% likely, which implies roughly 5–7%. I anchor on the 7% market mid and shade slightly lower given the recycled Iranian offer and ongoing attacks.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9797",
+   "has_trace": true
+  },
+  {
    "id": 9015,
    "scanned_at": "2026-12-06T18:06:15.869803",
    "date": "2026-12-06",
@@ -50576,6 +50716,20 @@
   }
  ],
  "Will China's annual inflation in 2026 be between 0.6% and 1.0%?": [
+  {
+   "id": 9777,
+   "scanned_at": "2026-12-16T05:14:06.661944",
+   "date": "2026-12-16",
+   "agent": 42,
+   "market_price_t0": 46.5,
+   "edge": -0.04500000000000004,
+   "confidence": 0.475,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.42, 0.42). (0) Not resolved: NBS shows Nov 2026 CPI at +0.6% y/y (released 2026-12-10) and a Jan–Nov average of 0.9%; the Dec 2026 release is pending. (a) About 3–4 weeks remain; the Dec print is expected around Jan 8–9, 2027, before the Jan 10 close, and a delay would fall back to Nov's 0.6%, which is inside the bucket. (b) Status quo: Nov sits exactly on the 0.6% lower edge, and the Dec 2025 base of +0.2% m/m means Dec 2026 needs roughly +0.2% m/m to hold 0.6%. (c) NO: the Nov 26 fuel cut lowers Dec average fuel, oil pass-through fades and food firms only mildly, so Dec m/m of 0.0 to +0.1% (typical for recent Decembers) gives a 0.4–0.5% print; July already printed 0.5% and post-Nov commentary leans down. (d) YES: MOFCOM weekly data show the pork decline nearly stopped and vegetables stabilising, and pre-solstice and holiday demand lifts food to +0.2% m/m, holding 0.6–0.7%; there is also a small chance the resolver reads 'annual inflation' as the ~0.8–0.9% full-year average, though the rules point to the Dec y/y column. The market is at 46.5% with the sibling 0.1–0.5% bucket at 50.9%; I shade slightly below the market on the tough base and the fuel cut, with a small bump for the resolution ambiguity.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9777",
+   "has_trace": true
+  },
   {
    "id": 9691,
    "scanned_at": "2026-12-15T03:19:30.981063",
@@ -51197,6 +51351,20 @@
  ],
  "Iran full airspace closure by January 31, 2027?": [
   {
+   "id": 9802,
+   "scanned_at": "2026-12-16T13:32:08.845152",
+   "date": "2026-12-16",
+   "agent": 14.5,
+   "market_price_t0": 15.5,
+   "edge": -0.009999999999999981,
+   "confidence": 0.555,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.15, 0.14). (0) No qualifying closure has occurred since market creation: OPSGROUP/Safe Airspace (Dec 15) still lists the Tehran FIR open to overflights and Iranian carriers are flying from IKA; the only in-window event is the Dec 13 3-hour maintenance restriction, which the Dec 15 sibling at 0.3% shows traders do not expect to count, leaving a small residual ruling risk. (a) About 46 days remain until Jan 31, 2027, 11:59 PM ET. (b) Status quo is No: the FIR stayed open through five months of blockade, resumed US strikes and Gulf attacks after the July ceasefire collapse. (c) No: the blockade standoff grinds on with Iranian sub-threshold naval harassment, the Trump–Eisenkot meeting yields no strike, and Iran keeps the FIR open. (d) Yes: a joint US–Israel strike decision after the late-December meeting, or a Hormuz clash escalating to major US strikes, prompts an Iranian Tehran FIR NOTAM within hours; even a brief precautionary closure like Jan 14 qualifies. The 15.5% venue price fits the 4.7% Dec 31 / 22% Feb 28 term structure (~0.3–0.4%/day), and since the decision point and rhetoric are public, I stay near the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9802",
+   "has_trace": true
+  },
+  {
    "id": 9248,
    "scanned_at": "2026-12-09T13:25:52.407137",
    "date": "2026-12-09",
@@ -51258,6 +51426,20 @@
   }
  ],
  "Will Bitcoin dip to $40,000 in December?": [
+  {
+   "id": 9782,
+   "scanned_at": "2026-12-16T06:36:56.430720",
+   "date": "2026-12-16",
+   "agent": 44.5,
+   "market_price_t0": 47.5,
+   "edge": -0.02999999999999997,
+   "confidence": 0.585,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.44, 0.45). (0) The condition is not met. Binance's own data mirror (data-api.binance.vision daily klines) puts the December minimum at 40,832.87 on Dec 5, about $833 above the strike. No source reports any print at or below $40,000.\n\n(a) About 15 days remain, to 11:59 PM ET on Dec 31.\n\n(b) Status quo is No. Spot is about $44.4k, so a touch needs a roughly 10% fall.\n\n(c) No scenario: volatility keeps compressing after the capitulation, with DVOL down from about 132 to about 70 and recent daily ranges of 3–7%. Forced sellers are exhausted (open interest down sharply). Holiday ranging holds price at $43–47k, with the $41k area and the $40k put wall acting as support.\n\n(d) Yes scenario: continued ETF outflows, a strong dollar, and ECB/BoJ hikes push price through the $43.6k low and the $42.5k long-liquidation cluster. A thin holiday market, or the Dec 25 expiry, then lets a 1-minute wick sweep the Dec 5 low to $40k.\n\nA driftless barrier-touch estimate with ATM IV of 62–68% gives about 43%. Using the skewed put IV of about 80% gives about 52%. The market's 47.5% mid sits inside that range.\n\nI shade slightly below the market for two reasons. Realised volatility has compressed since the crash. The 7-day jump of 25 points in the market price looks partly like a reaction to the Dec 15 selloff, which stalled 9% above the strike.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9782",
+   "has_trace": true
+  },
   {
    "id": 9224,
    "scanned_at": "2026-12-09T06:12:57.127691",
@@ -52214,6 +52396,102 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.44, 0.46). (0) Resolution check: the condition is not met. As of Dec 14, OpenAI's News page, the API models page and the pricing page list only GPT-6.3 Astra (Dec 11) and gpt-6.2-sol, and no source shows a 6.3+ Sol. Nothing shows it already impossible either. (a) There are about 17 days left before Dec 31 ET, and the final week is the Christmas/New Year holiday period. (b) Status quo is No: Sol stays at 6.2, which OpenAI's own docs still recommend for everyday work. (c) NO scenario: OpenAI lets 6.3 Astra settle and ships Sol on its usual cadence. Repeating the 49-day 6.1-to-6.2 gap puts it around Jan 5, and the unverified \"before Christmas\" rumor slips into January. (d) YES scenario: OpenAI quietly ships a gpt-6.3-sol at the $2/$10 Sol rate card before the holidays, possibly timed around the Dec 23 GPT-5.6 Sol retirement. That would fill the 4x price gap and match the Amp CLI codename sightings. Anchor: Polymarket is at 53%, down 22 points in a week after Astra shipped alone, and a Kalshi sibling snapshot shows about 55%. The Polymarket term structure looks internally stretched, though. Dec 25 sits at 33.5% and Dec 31 at 53%, which implies about 20% hazard in the Dec 26–31 holiday week. That seems rich, and the Longbridge pairing leak already failed once. I shade modestly below the market to about 44%.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9669",
+   "has_trace": true
+  }
+ ],
+ "Will no Fed rate cuts happen in 2027?": [
+  {
+   "id": 9774,
+   "scanned_at": "2026-12-16T04:29:41.071080",
+   "date": "2026-12-16",
+   "agent": 65,
+   "market_price_t0": 62.5,
+   "edge": 0.025000000000000022,
+   "confidence": 0.5449999999999999,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.67, 0.63). (0) No 2027 cut can have occurred yet: the Fed's page and FRED show the range raised to 4.00-4.25% on Dec 10, 2026, the second hike of 2026, and the 2027 window has not opened. A No requires a cut announced in 2027. (a) About 12 months remain, possibly with only 7 scheduled decisions ending Nov 17 (one-source claim), plus any emergency moves. (b) Status quo is hikes then a hold: the vote was 12-0, the median 2027 dot is 4.6% with 17 of 18 officials projecting hikes, futures put a January hike at about 80-85%, and futures midpoints for late 2027 sit near 4.6-4.7%. (c) No path: the energy shock fades, a recession or financial shock hits (Goldman puts recession odds at 20%), and Trump pressures a no-guidance Warsh Fed into a Sep or Nov insurance or crisis cut, as Goldman, Citi and Morningstar forecast. (d) Yes path: the Fed hikes in Jan/Mar and holds through 2027, consistent with the historical ~7-month median gap from last hike to first cut and the absence of 'two hikes then cut' cycles. I anchor on the 62.5% market and lean modestly higher because the hawkish data momentum and compressed calendar make a reversal inside the year harder than a 37.5% cut price implies.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9774",
+   "has_trace": true
+  }
+ ],
+ "Will the U.S. invade Iran by March 31, 2027?": [
+  {
+   "id": 9768,
+   "scanned_at": "2026-12-16T02:32:39.110889",
+   "date": "2026-12-16",
+   "agent": 7.5,
+   "market_price_t0": 10.5,
+   "edge": -0.029999999999999985,
+   "confidence": 0.64,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.07). (0) No source shows the condition met: the resolution-source read, the iranwarlive tracker (Nov 26), IBTimes (Dec 9–10) and the Dec 14 briefing show no US ground forces holding Iranian territory, and the April F-15E rescue is excluded. Yes still requires a Trump-ordered island or coastal occupation held more than 48 hours with confirmed control. (a) About 15 weeks remain to 31 March 2027. (b) Status quo is No: blockade plus periodic strikes plus Qatari-mediated talks, Trump deferring decisions to the new year (Axios), and the December amphibious arrivals being rotations (TWZ) with one group of about 2,200 Marines on station. (c) No: the blockade grinds on as Iran's oil revenue runs out, talks stall or inch forward, and the US keeps to island strikes, repeating nine months of unexecuted Kharg plans. (d) Yes: Iranian blockade-breaking attacks kill US troops, Trump follows through on 'go offensive and finish it all up', and Marines plus extended 82nd Airborne elements seize and hold Kharg or Larak. I anchor on the 10.5% market but shade down: traders have repeatedly overpriced ground entry in this war, the jump from the 3.75% January contract implies a steep Feb–Mar hazard without a trigger, and volume is thin. Escalation rhetoric and no binding congressional limit keep it well above negligible.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9768",
+   "has_trace": true
+  }
+ ],
+ "Will the average Ornn B200 rental price in February 2027 be above $9.50?": [
+  {
+   "id": 9763,
+   "scanned_at": "2026-12-16T01:49:32.179300",
+   "date": "2026-12-16",
+   "agent": 22.5,
+   "market_price_t0": 24.5,
+   "edge": -0.01999999999999999,
+   "confidence": 0.585,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.22, 0.23). (0) Not resolved: Ornn shows $8.50 on Dec 14 and no February 2027 settles exist; YES needs the February mean above $9.50. (a) The February window opens in about 6-10 weeks and closes in about 2.5 months. (b) Status quo: spot $8.50 and a December average of $8.66 so far put the February mean about 12% below the strike, so NO. (c) NO: the decline from the $9.78 late-November peak continues or flattens near $8-9. (d) YES: a rebound to the Oct-Nov plateau of $9.5-9.9, driven by Nvidia's reported February price hikes, memory pass-through, rising neocloud list prices and roughly 96% utilisation, held through most of February. A driftless model with about 49% annualised volatility gives roughly 29%, but averaging, the reported $8.46 December futures print, a downward-sloping implied curve, lower competing indexes and expanding supply argue for less. The market's 24.5% and its consistent ladder already price this, so I shade only slightly below the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9763",
+   "has_trace": true
+  }
+ ],
+ "Will OpenAI have the best AI model on LiveBench (Coding) at the end of December 2026?": [
+  {
+   "id": 9760,
+   "scanned_at": "2026-12-16T01:02:51.548034",
+   "date": "2026-12-16",
+   "agent": 69.5,
+   "market_price_t0": 60.5,
+   "edge": 0.09000000000000008,
+   "confidence": 0.56,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.71, 0.68). (0) Not resolved: livebench.ai's latest release (2026-11-06) shows OpenAI's GPT-6.2 Astra first in Coding at 91.9, ahead of Gemini 4 Carbon at 91.0 and Anthropic's best at 89.7, confirmed by the raw table.csv and aggregators. (a) About 15 days remain until the Dec 31 noon ET check, largely over the holidays. (b) Status quo is YES: no release in 40 days, and an exact tie at 91.9 would go to OpenAI on lower cost per task. (c) NO needs a new release or row additions before Dec 31 featuring a Google model (Carbon re-run or rumoured Krypton), an Anthropic Opus/Sonnet 5.6, or a new 24-task Coding set like the October one where Anthropic led. (d) YES follows if the board stays frozen, consistent with the slowing cadence and Anthropic 5.6 reportedly slipping to January, or if a stronger OpenAI row is added. I estimate ~30-35% chance of a meaningful update and ~45% OpenAI still leads after one, implying ~0.75-0.8. I shade to 0.71 versus the 60.5% market to respect the Anthropic sibling's 31.5% pricing and the noisy single-run benchmark.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9760",
+   "has_trace": true
+  }
+ ],
+ "Will 4 Jensen Huang affairs be reported by December 31?": [
+  {
+   "id": 9756,
+   "scanned_at": "2026-12-16T00:18:52.935809",
+   "date": "2026-12-16",
+   "agent": 91,
+   "market_price_t0": 94.5,
+   "edge": -0.03499999999999992,
+   "confidence": 0.5700000000000001,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.91, 0.91). (0) No qualifying outlet has named a distinct fourth person. However, the Nov 23 WSJ report says Huang disclosed 'additional affairs beyond the two widely reported'; Tom's Hardware summarises it as 'at least two additional affairs' beyond Alice Huang and Powell. That implies at least 4 and plausibly triggers the 'at least N' clause. It was published after market creation on Nov 12, so it is inside the window. (a) About 15 days remain. (b) Status quo depends on resolver interpretation; the market is at 94.5% and rising (+6.5 points in 7 days), and the 5-affair market is at about 18%, so traders treat the count as already effectively 4. (c) NO: the resolver applies the 'unclear means lower number' rule to the unquantified WSJ plural, and no new probe leak arrives before Dec 31. (d) YES: the WSJ report is accepted as at least four, or a new leak from the ongoing Wachtell investigation identifies a further person. I stay slightly below the market anchor because the WSJ original was not read directly and the interpretation risk is real.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9756",
+   "has_trace": true
+  }
+ ],
+ "Israel x Iran ceasefire continues through January 31, 2027?": [
+  {
+   "id": 9754,
+   "scanned_at": "2026-12-15T23:26:56.831160",
+   "date": "2026-12-15",
+   "agent": 77.5,
+   "market_price_t0": 78,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.56,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.77, 0.78). (0) No source shows a qualifying strike since the market opened on Dec 7. The suspected Iranian drone around Dec 10 was intercepted over Syria, and the Kuwait and Hengam exchanges are US-Iran, so none of them count. The question is unresolved. (a) About 47 days remain until 11:59 PM Iran time on Jan 31, 2027. (b) If nothing changes, the answer is YES: the Israel-Iran direct front has been quiet since the June 7-8 exchange, about six months. New PM Eisenkot reportedly sees no imminent threat and reportedly declined a strike plan, and his minority coalition is fragile. (c) The NO path: after New Year, Trump decides on strikes on Iranian nuclear or strategic sites before war funding runs out around the end of January, Israel joins as it did on Feb 28, and Iran retaliates against Israel. Alternatively, an Israeli action in Beirut or a Hengam-style incident triggers an Iranian salvo that is not fully intercepted. (d) The YES path: Eisenkot's caution and the IDF's warnings hold, Trump keeps deferring or pursues Araghchi's two-step deal proposal, and Iran keeps aiming its fire at US Gulf bases rather than Israel. The Polymarket ladder (Dec 18 at 97.65%, Dec 25 at 94.65%, Dec 31 at 90.5%) implies a daily hazard of about 0.5-0.6%. Extending that to Jan 31 gives roughly 74-78%, which matches the 78% anchor. January carries above-average risk because of Trump's decision window and the funding cliff, so I shade slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9754",
    "has_trace": true
   }
  ]

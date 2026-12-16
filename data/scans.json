@@ -23936,7 +23936,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-16T14:21:44.666Z",
+  "last_sync": "2026-12-16T22:38:19.898Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -27373,6 +27373,20 @@
  ],
  "Will the highest score achieved by an OpenAI model on Humanity’s Last Exam in 2026 be 60% or higher?": [
   {
+   "id": 9826,
+   "scanned_at": "2026-12-16T21:14:18.671383",
+   "date": "2026-12-16",
+   "agent": 7,
+   "market_price_t0": 7,
+   "edge": 0,
+   "confidence": 0.62,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.06). (0) The condition is not met on the named source: the frozen agi.safe.ai table shows OpenAI's best as GPT-5 at 25.3%, and Scale's full-set board (mirrored through 2026-12-15) shows GPT-6 Astra at 54.8%. OpenAI scores of 60%+ appear only on HLE-Diamond (official CAIS post: GPT-6.3 Astra 66.3%), tool-assisted runs or third-party trackers. (a) About 15 days remain, over the holidays. (b) Status quo: both boards stay below 60%, so No. (c) NO: Scale does not add GPT-6.2/6.3 to the full-set board in time, and the resolver reads the leaderboard literally, treating Diamond as a different benchmark; a stale page is not 'unavailable', so the fallback clause does not trigger. (d) YES: the resolver accepts the CAIS Diamond chart as a 'clear equivalent metric', or Scale/agi.safe.ai adds a GPT-6.2/6.3 full-set entry at 60%+ before year-end. The market at 7% fell 32.5 points in a week despite GPT-6.3's release and public Diamond figures, implying traders expect Diamond not to count; the overall-70% market at 14% despite Diamond showing 74.3% supports that reading. The Gemini 60% market at 70.5% is hard to reconcile and adds residual ambiguity, so I sit slightly above the market for resolver leniency and a late Scale update.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9826",
+   "has_trace": true
+  },
+  {
    "id": 9227,
    "scanned_at": "2026-12-09T06:57:42.880478",
    "date": "2026-12-09",
@@ -29628,6 +29642,20 @@
   }
  ],
  "Will the next Google Gemini Pro model added to the Arena Leaderboard debut at a score of at least 1490?": [
+  {
+   "id": 9815,
+   "scanned_at": "2026-12-16T17:51:02.213414",
+   "date": "2026-12-16",
+   "agent": 3.5,
+   "market_price_t0": 5,
+   "edge": -0.015,
+   "confidence": 0.8,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.04). (0) Not resolved yet. The resolution source (the Arena HF dataset, published 2026-12-15) shows no new Pro-labelled Gemini since 3.1 Pro Preview. The Gemini 4 models (Carbon, Argon, Neon, Hydrogen) are not labelled Pro, so they do not qualify. (a) About 15 days remain: a qualifying model must first appear by Dec 31, 2026, 11:59 PM ET, or the market resolves No. (b) Status quo is No by non-occurrence. No Pro release is announced or leaked, 3.5 Pro was reportedly dropped (Reuters relay, partly contested), and the Gemini 4 line uses element names with no Pro tier. (c) NO: Google ships nothing Pro-labelled before year end, possibly releasing Krypton or a non-Pro model instead (Krypton by Dec 31 is priced at only 13%). (d) YES: competitive pressure from GPT-6.3 Astra at 1549 pushes Google into a surprise late-December 3.5 Pro or 'Gemini 4 Pro' that Arena lists under a Pro label. Given recent Google debuts at 1490–1528, it would likely clear 1490, though a mid-tier model could land near the line. The market sits at 5% (bid 2 / ask 8). I shade slightly lower because there is no evidence of any pending Pro launch, and conditional on a launch the chance of clearing 1490 is roughly 70%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9815",
+   "has_trace": true
+  },
   {
    "id": 7497,
    "scanned_at": "2026-11-18T07:05:21.252209",
@@ -40871,6 +40899,20 @@
  ],
  "Will Russia capture all of Chasiv Yar by December 31?": [
   {
+   "id": 9830,
+   "scanned_at": "2026-12-16T22:34:27.271209",
+   "date": "2026-12-16",
+   "agent": 7.5,
+   "market_price_t0": 10,
+   "edge": -0.024999999999999994,
+   "confidence": 0.685,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.08). (0) Resolution check: no source shows the condition met. ISW's Dec 15, 2026 assessment mentions Chasiv Yar only for a repelled Russian mechanized assault west of the town. The Dec 9 reporting has Ukraine still holding positions in parts of the town and in Virolyubivka. Nothing shows the whole municipality shaded, though I could not read the map itself. (a) About 15 days remain until 11:59 PM ET on Dec 31. Any new shading must also persist through the next ISW update cycle, and Russia has announced holiday ceasefires for Dec 24–26. (b) If nothing changes, the market resolves NO. The town has resisted full ISW shading for about 32 months, and ISW's July 2025 forecast of capture \"in the coming days\" failed. (c) NO scenario: Ukrainian brigades keep repelling assaults, as on Dec 11 and Dec 15, and hold the remaining southern and western pockets. Russia's effort stays focused on the Kostyantynivka pocket, and the map does not change by year end. (d) YES scenario: a push at Klynove or Virolyubivka cuts the garrison's logistics and forces a withdrawal. ISW then converts the remaining infiltration and grey areas to Russian-controlled terrain in one update. ISW's Dec 1 change in how it counts infiltration makes a batch conversion somewhat more plausible. I anchor on the Polymarket mid of 10%, which has fallen steeply (down 31.5 points in 30 days). The research adds no sign of an imminent collapse and points to the flanks holding, so I shade slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9830",
+   "has_trace": true
+  },
+  {
    "id": 9606,
    "scanned_at": "2026-12-14T01:13:10.545768",
    "date": "2026-12-14",
@@ -46635,6 +46677,20 @@
  ],
  "Will S&P 500 (SPX) hit $6,200 (LOW) in December?": [
   {
+   "id": 9820,
+   "scanned_at": "2026-12-16T19:07:41.561757",
+   "date": "2026-12-16",
+   "agent": 5.5,
+   "market_price_t0": 8,
+   "edge": -0.025,
+   "confidence": 0.6599999999999999,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.06). (0) Not met. Yahoo ^GSPC data show the lowest December low so far is 6,885.91, set Dec 16. The index was around 6,978 later that session, roughly 11% above 6,200, and the 52-week low of 6,316.91 sits above the strike. (a) About 10.5 regular sessions remain through the Dec 31 close, including the Dec 24 half-day. (b) Status quo is No: the index has held a 6,883–6,893 floor on three tests (Nov 20, Dec 15, Dec 16), and Dec 16 brought a bounce. (c) NO: Micron and triple witching pass without a crash, and the index grinds or enjoys a seasonal Santa rally, staying well above 6,200. (d) YES: Micron disappoints or a credit or hike scare triggers two or three 3–4% down days through the April low in thin holiday trading. That would be faster than November's worst 9% five-day panic, which still stopped about 11% above the strike. On VIX ~23, an 11% fall over ~10.5 sessions is about 2.3 sigma, a drift-free touch probability of roughly 2–3%. Fat tails, the stressed tape (credit spreads at cycle highs, no Fed put, realized vol above implied) and the bearish trend lift that toward 4–6%. The Polymarket mid of 8% (bid 6/ask 10) looks somewhat rich given typical longshot bias, so I shade below it to about 5.5% rather than ignore the consensus.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9820",
+   "has_trace": true
+  },
+  {
    "id": 9264,
    "scanned_at": "2026-12-09T19:03:35.000416",
    "date": "2026-12-09",
@@ -46858,6 +46914,20 @@
   }
  ],
  "Will Gemini Krypton debut with an HLE-Diamond score of 50% or higher?": [
+  {
+   "id": 9817,
+   "scanned_at": "2026-12-16T18:15:50.133556",
+   "date": "2026-12-16",
+   "agent": 32.5,
+   "market_price_t0": 31.4,
+   "edge": 0.01100000000000001,
+   "confidence": 0.49,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.32, 0.33). (0) Not resolved. The agi.safe.ai render and the CAIS dashboard show no Krypton entry, and no CAIS-issued Krypton score exists. Three things still have to happen by 2027-06-30: Google ships Krypton under that name (or confirms it is the same model), CAIS lists it or publishes a qualifying score, and that score is at least 50%. (a) About 6.5 months remain until the 2027-06-30 deadline. (b) If nothing changes, there is no qualifying model, and the market resolves No by default. (c) NO: per two Dec 12 leakers, the November Krypton checkpoint was dropped as weaker than Neon. Google could then ship the successor as Cobalt or another name without confirming the codename link, or CAIS might never chart it. (d) YES: the Dec 5 code leak tags gemini-4-krypton as Pro tier, and Google has kept leaked codenames at launch for Hydrogen and Neon. If Google ships it in Q1 2027 and CAIS lists it as it did Carbon (63.6%) and Neon (65.2%), the score almost certainly clears 50%. Every Gemini 4 model, even Argon and Hydrogen, is above 50% on CAIS-affiliated boards. So YES is essentially P(release and listing under a qualifying name). The sibling release market puts a release by Mar 31 at about 40%, and by June it might reach about 50%. Discounting for CAIS listing lag and the name rules gives roughly 30-35%. That is consistent with the 31% mid, and the sibling 55% and 60% strikes at 33-35% make the same point that the score bar barely matters. I stay near the market anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9817",
+   "has_trace": true
+  },
   {
    "id": 9165,
    "scanned_at": "2026-12-08T13:00:24.257126",
@@ -47663,6 +47733,20 @@
  ],
  "Will USD be between 3.0M and 3.5M Iranian rials on December 31?": [
   {
+   "id": 9825,
+   "scanned_at": "2026-12-16T20:50:37.199445",
+   "date": "2026-12-16",
+   "agent": 41.5,
+   "market_price_t0": 46.5,
+   "edge": -0.050000000000000044,
+   "confidence": 0.51,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.41, 0.42). (0) Not resolved. The 31 Dec Bonbast figure does not exist yet. Bonbast's live table shows about 289,500 toman, and a mirror showed 285,800 on 16 Dec. That is 2.86–2.90M rials, about 3.5–5% below the 3.0M floor.\n(a) About 15 days remain, and the single finalized 31 Dec daily figure decides it.\n(b) If nothing changes, the rate settles in 2.5–3.0M and this resolves NO. The rate has been below 300,000 toman since about 4–5 Dec, after a brief peak of 303,200 on 3 Dec. The CBI has taken rial-supportive steps: banknote easing, a wider rate corridor and crypto withdrawal curbs.\n(d) YES path: a fresh leg up of about 4–5%. Plausible drivers are:\n- monthly inflation near 5–7%, which alone gives roughly 2–3% drift over two weeks;\n- Chinese oil payments ending in mid-December;\n- deficit financing around the 22 Dec budget bill;\n- escalation over Rezaei's order to break the blockade;\n- new US sanctions.\nThe rial moved about 10% in one week in late November.\n(c) NO path: sideways or lower drift as CBI measures and a bourse rally absorb liquidity, with only tit-for-tat incidents and no shock.\nA rough drift-plus-volatility model (needed ~4.5%, drift ~2.5%, 15-day sigma ~5–6%) gives about 36–40% for clearing 3.0M, with a negligible chance of exceeding 3.5M. I shade slightly below the 46.5% market mid, to about 41%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9825",
+   "has_trace": true
+  },
+  {
    "id": 9188,
    "scanned_at": "2026-12-08T20:23:10.390568",
    "date": "2026-12-08",
@@ -48320,6 +48404,20 @@
   }
  ],
  "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?": [
+  {
+   "id": 9810,
+   "scanned_at": "2026-12-16T16:14:01.553412",
+   "date": "2026-12-16",
+   "agent": 16.5,
+   "market_price_t0": 15,
+   "edge": 0.015000000000000013,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.16, 0.17). (0) Resolution is not clearly met. The market opened Nov 12, so the Nov 10–11 Abu Dhabi round falls outside the window. The Dec 16 Novaya Huta border meeting had listed Ukrainian officials (Budanov, Arakhamia, Kyslytsya, Umerov), but Russia was represented only by Ambassador Gryzlov. He is not on the rules' named list, and a Kyiv Post source says he is not on Moscow's negotiating team. The Kremlin framed the meeting as linked to the prisoner swap, which risks the 'technical/implementation' exclusion. There is a lenient-resolver risk, since Gryzlov was the longtime Trilateral Contact Group representative, but the market barely moved after the Dec 16 news (7-day change -0.5%). That suggests traders largely think it does not count. (a) About 15 days remain until Dec 31, 11:59 PM ET, and the window includes the holiday ceasefire pauses. (b) Status quo is No. Peskov said Dec 7 there were no arrangements before New Year and later pointed to end-2026 or early 2027 with no date set. Witkoff's 'immediate' follow-up has no date or venue, and announced next rounds have repeatedly slipped. (c) NO: the ~700-person swap runs through the ombudspersons and security services, no Abu Dhabi-style round is convened before January, and Dec 16 is judged non-qualifying. (d) YES: either the resolver treats Gryzlov as a Putin-designated envoy, or a short-notice round or swap-linked meeting brings Medinsky, Dmitriev or Kostyukov face to face with Ukrainian officials before Dec 31. I anchor on the 15% market and add slightly for the ambiguity over Dec 16 and the US push for quick talks.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9810",
+   "has_trace": true
+  },
   {
    "id": 9255,
    "scanned_at": "2026-12-09T16:11:59.007987",
@@ -49035,6 +49133,20 @@
  ],
  "Will NVIDIA resume China AI chip shipments by June 30, 2027?": [
   {
+   "id": 9807,
+   "scanned_at": "2026-12-16T15:30:50.108839",
+   "date": "2026-12-16",
+   "agent": 17.5,
+   "market_price_t0": 19.5,
+   "edge": -0.020000000000000018,
+   "confidence": 0.585,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.17, 0.18). (0) The condition is not met. NVIDIA's Nov 17 earnings call, a spokesperson's statement to CNBC and the Dec 9 10-Q all say it has stopped shipping H200/Hopper to China and is \"not pursuing\" licenses for a successor. Nothing shows a qualifying shipment since market creation on Nov 24.\n\n(a) About 6.5 months remain until June 30, 2027. The Q4 FY27 report (late Feb) and Q1 FY28 report (late May) are the main official confirmation points.\n\n(b) If nothing changes, the answer is No. Guidance assumes zero China data-center revenue. NVIDIA took a $0.4B H200 inventory charge. The freeze has widened to non-qualifying RTX/L20 products. SEC, DOJ and Commerce probes plus congressional pressure make a voluntary restart legally unattractive.\n\n(c) No scenario: NVIDIA keeps its compliance-driven freeze while the investigations and leadership turmoil play out. Beijing also keeps blocking H200 imports to protect Huawei, and the 25% tariff and inspection terms keep shipments uneconomic.\n\n(d) Yes scenario: a Trump–Xi deal around the Jan 10 truce expiry formalizes \"export more chips.\" NVIDIA's existing H200 licenses (not revoked) then let it ship fresh H200s to Chinese customers after Beijing approves. Reuters, the FT or the May earnings call would confirm it.\n\nThe Polymarket anchor is 19.5%, with a coherent term structure: 13.5% for March and 37.5% for December 2027. The research adds little beyond what that price already reflects. I shade slightly lower because NVIDIA's own 10-Q language and the probes point to institutional caution lasting well past six months, and because chips already in Hong Kong moved to the mainland would not count.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9807",
+   "has_trace": true
+  },
+  {
    "id": 9159,
    "scanned_at": "2026-12-08T10:44:11.572721",
    "date": "2026-12-08",
@@ -49304,6 +49416,20 @@
   }
  ],
  "Magdalena Andersson announced resignation or removal by December 31, 2026?": [
+  {
+   "id": 9818,
+   "scanned_at": "2026-12-16T18:42:27.855631",
+   "date": "2026-12-16",
+   "agent": 6,
+   "market_price_t0": 7,
+   "edge": -0.010000000000000009,
+   "confidence": 0.72,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.06). (0) Not resolved. The S party homepage, as of 16 Dec, still calls Andersson party leader and shows no departure announcement. The SvD report that she will \"probably leave within six months\" relies on anonymous sources, which the rules explicitly exclude. (a) About 15 days remain until 31 Dec 2026, and they fall in the Christmas holiday period. (b) If nothing changes, the market resolves No: Andersson said \"Nu kommer jag att sitta kvar\" on 9 Dec, and on 15 Dec she presented new group leaders as business as usual. (c) No path: the board waits for the election-analysis report due in February 2027. The SvD timing for a congress decision is \"after Christmas\", Expressen says \"at the earliest in spring\", and even critic Greider suggested \"January or later\". Any announcement therefore lands in Q1–Q2 2027. (d) Yes path: party trust keeps collapsing (Novus trust at 23%, S behind M), more SSU districts and the Reformists keep up pressure, and the board and Andersson agree before New Year on an orderly handover at an extra congress, which she announces in late December. The Polymarket mid of 7% (bid 6 / ask 8) already reflects this. The sister market at 58.5% for March 2027 is consistent with most of the probability sitting in early 2027. The stale Kalshi 36% figure is thin and unreliable. I shade slightly below the market because every dated signal points past 31 Dec.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9818",
+   "has_trace": true
+  },
   {
    "id": 9040,
    "scanned_at": "2026-12-07T02:17:15.342257",
@@ -49970,6 +50096,20 @@
   }
  ],
  "Will the average Ornn B200 rental price in June 2027 be above $11.00?": [
+  {
+   "id": 9823,
+   "scanned_at": "2026-12-16T20:31:37.955468",
+   "date": "2026-12-16",
+   "agent": 18.5,
+   "market_price_t0": 21.5,
+   "edge": -0.03,
+   "confidence": 0.575,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.18, 0.19). (0) Not resolved: no June 2027 OCPI-B200 values exist; latest settle is $8.52 (Dec 15, 2026). (a) About 6.5 months until the June 1–30, 2027 averaging window, which needs a full-month mean above $11.00. (b) Status quo is No: December is averaging $8.65, the index is trending down, it has never printed above $9.94, and Polymarket's implied June 2027 forward is about $8.3–8.7 with a middle-50% band of about $6.12–$10.56, putting $11 above the upper-quartile edge. (c) No: the reported supply overhang (lease offers down 30–40%, unsold servers, SpaceX discounting) persists and the Rubin ramp pulls demand off B200, so the index drifts to $7–9, as in the June 2026 roughly 30% drop. (d) Yes: a second supply squeeze from 2027 memory prices, Nvidia's February 2027 price increases and provider list-price hikes lifts B200 past B300's roughly $10.7 and holds it above $11 for all of June, which needs about a 29% rally; the series' 2026 volatility makes that plausible but not likely. I anchor on the 21.5% market mid, which matches the forward band, and shade slightly lower for negative momentum, glut reports and the smoothing effect of a monthly average, while fat-tail volatility keeps me from going much lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9823",
+   "has_trace": true
+  },
   {
    "id": 9267,
    "scanned_at": "2026-12-09T20:27:25.468876",
@@ -52492,6 +52632,54 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.77, 0.78). (0) No source shows a qualifying strike since the market opened on Dec 7. The suspected Iranian drone around Dec 10 was intercepted over Syria, and the Kuwait and Hengam exchanges are US-Iran, so none of them count. The question is unresolved. (a) About 47 days remain until 11:59 PM Iran time on Jan 31, 2027. (b) If nothing changes, the answer is YES: the Israel-Iran direct front has been quiet since the June 7-8 exchange, about six months. New PM Eisenkot reportedly sees no imminent threat and reportedly declined a strike plan, and his minority coalition is fragile. (c) The NO path: after New Year, Trump decides on strikes on Iranian nuclear or strategic sites before war funding runs out around the end of January, Israel joins as it did on Feb 28, and Iran retaliates against Israel. Alternatively, an Israeli action in Beirut or a Hengam-style incident triggers an Iranian salvo that is not fully intercepted. (d) The YES path: Eisenkot's caution and the IDF's warnings hold, Trump keeps deferring or pursues Araghchi's two-step deal proposal, and Iran keeps aiming its fire at US Gulf bases rather than Israel. The Polymarket ladder (Dec 18 at 97.65%, Dec 25 at 94.65%, Dec 31 at 90.5%) implies a daily hazard of about 0.5-0.6%. Extending that to Jan 31 gives roughly 74-78%, which matches the 78% anchor. January carries above-average risk because of Trump's decision window and the funding cliff, so I shade slightly below the market.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9754",
+   "has_trace": true
+  }
+ ],
+ "Google announces it has achieved AGI before 2028?": [
+  {
+   "id": 9828,
+   "scanned_at": "2026-12-16T21:35:21.084972",
+   "date": "2026-12-16",
+   "agent": 18.5,
+   "market_price_t0": 27.5,
+   "edge": -0.09000000000000002,
+   "confidence": 0.53,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.20, 0.17) after one crux research pass. (0) Not met: Google DeepMind's official blog through December 2026 shows no AGI claim. Hassabis said in mid-December that current AI is not AGI, and Kavukcuoglu calls AGI the lab's 'north star'. (a) About 12.5 months remain until the 2027-12-31 deadline. (b) The status quo is No: official language stays at 'step toward AGI' or 'close at hand', and Google's own levels framework and 10-faculty test say AGI is not yet met. (c) No: Google keeps product framing, Hassabis keeps his 2028-30 timeline and his criticism of watered-down definitions, and staff remarks stay informal, which the rules exclude. (d) Yes: accelerating capabilities, Legg's personal 70% minimal-AGI-by-2028 forecast and rival 'AGI era' rhetoric lead Legg, Kavukcuoglu or Pichai to officially declare a 2027 Gemini model 'minimal AGI' or Level 2. I shade below the thin 27.5% market: no lab has ever formally declared AGI, the OpenAI-before-2027 market at 1.85% shows a strict reading of 'official', and Hassabis's optimistic window falls after the deadline. Definitional flexibility, competitive pressure and possible resolution leniency keep real upside.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9828",
+   "has_trace": true
+  }
+ ],
+ "Will Google have the best Math AI model at the end of December 2026?": [
+  {
+   "id": 9812,
+   "scanned_at": "2026-12-16T17:20:45.158181",
+   "date": "2026-12-16",
+   "agent": 59.5,
+   "market_price_t0": 51,
+   "edge": 0.08499999999999996,
+   "confidence": 0.475,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.55, 0.64). (0) Not resolved. Arena's own Hugging Face dataset (split 'latest', published 2026-12-15) is the closest read of the no-style-control Math view. It shows Google at ranks 1–3: Gemini 4 Argon at 1540.22, Neon at 1537.73 and Carbon at 1535.62. Anthropic's Claude Fable 5.1 (1532.05) and Opus 5 (1531.98) follow. GPT-6.3 Astra does not appear in the top five. (a) About 15 days remain until the 31 Dec 12:00 ET check. (b) If nothing changes, Google wins. The board has been stable since November, and Google's three models give it redundancy against Anthropic. (c) NO: Arena adds Astra (Max) to the Math category once it has enough category votes. Astra leads overall Text by about 21–26 points and tops Hard Prompts and Multi-turn, so it would plausibly land above 1540 and take #1 on score. A smaller route is Anthropic shifting ahead within the overlapping intervals. (d) YES: Astra never gets a Math entry by 31 Dec, enters below Argon (preference votes on Math have historically favoured Gemini and Claude), or is AutoEval-flagged, so Google keeps #1. The market's live mid is 51%, but the spread is very wide (16/86) and the last trade was 74%. Sibling markets price OpenAI at about 16% and Anthropic at about 8%, so the group is under-normalized and implies Google nearer 60%+. I put roughly 60% on Astra reaching the Math board and roughly 60% on it beating Google if it does, which gives Google about 55%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9812",
+   "has_trace": true
+  }
+ ],
+ "Will Google be the best AI lab at the end of January 2027?": [
+  {
+   "id": 9805,
+   "scanned_at": "2026-12-16T14:40:34.783985",
+   "date": "2026-12-16",
+   "agent": 36,
+   "market_price_t0": 39.5,
+   "edge": -0.03500000000000003,
+   "confidence": 0.485,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.38, 0.34). (0) Not resolved; the check is Jan 31, 2027. The publisher's raw (style-control-off) Hugging Face dataset, dated Dec 15, has OpenAI's GPT-6.3 Astra (Max) #1 at 1546 on only about 2,100 votes, with Google's Gemini 4 Carbon #2 at 1538 and Argon #3; the confidence intervals overlap. (a) About 6.5 weeks remain. (b) Status quo is NO, since OpenAI leads, but in the resolving raw view the gap is only about 7.6 points, not the 21 points reported for the default view. That favours Google more than traders reacting to headlines may assume. (c) NO: Astra's score holds or firms with more votes, or OpenAI (roughly 3-week flagship cadence) or Anthropic (about every two months) ships a stronger model before Jan 31. (d) YES: Astra's early score decays by about 8+ points, as fresh debuts often do on thin votes, and Carbon retakes #1; or Google ships an unannounced Gemini update; or Astra is flagged AutoEval and excluded. Anchoring on the 39.5% mid (last close 26.5%, related Jan 15 Google contract 30.5%), the narrow raw gap offsets the release-cadence risk, so I sit near the mid.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9805",
    "has_trace": true
   }
  ]

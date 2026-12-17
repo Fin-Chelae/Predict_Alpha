@@ -23950,7 +23950,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-17T09:48:32.512Z",
+  "last_sync": "2026-12-17T19:44:35.400Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -40441,6 +40441,20 @@
  ],
  "Will Google have the best AI model at the end of December 2026?": [
   {
+   "id": 9883,
+   "scanned_at": "2026-12-17T15:46:05.942104",
+   "date": "2026-12-17",
+   "agent": 15,
+   "market_price_t0": 11,
+   "edge": 0.039999999999999994,
+   "confidence": 0.595,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.15, 0.15). (0) Not resolved: the publisher's Dec 15 Hugging Face dataset (style control off) has OpenAI's GPT-6.3 Astra (Max) at 1545.99, ahead of Google's Gemini 4 Carbon at 1538.39. Even a shared rank 1 goes to OpenAI on score under the tiebreak. (a) About 14 days remain until the Dec 31 12:00 PM ET check. (b) Status quo is OpenAI first, so No; the market prices Google at 11% and the sibling OpenAI market at about 66%. (c) No: Astra's lead holds as votes accumulate, since it leads broadly on coding, multi-turn and hard prompts. Google has no flagship text release over the holidays (Titanium is restricted and cyber-only; Krypton is rumour). (d) Yes: Astra's debut score on about 2.1k votes (±15 interval) drifts down more than about 8 points as votes grow, so Carbon (12k+ votes, stable) retakes first on score; or a surprise late Gemini 4 release. A sampling-error calculation puts a 7.6-point reversal at roughly 12-15%, plus some debut-fade tendency and a small chance of a Google release, so I sit slightly above the 11% market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9883",
+   "has_trace": true
+  },
+  {
    "id": 9329,
    "scanned_at": "2026-12-10T15:19:34.749369",
    "date": "2026-12-10",
@@ -48791,6 +48805,20 @@
  ],
  "Will the average Ornn B200 rental price in March 2027 be above $8.00?": [
   {
+   "id": 9887,
+   "scanned_at": "2026-12-17T17:32:16.508274",
+   "date": "2026-12-17",
+   "agent": 57,
+   "market_price_t0": 61.5,
+   "edge": -0.04499999999999993,
+   "confidence": 0.45,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.56, 0.58). (0) The condition is not met yet. March 2027 settles do not exist, and the resolution page (data.ornn.com) shows the latest settle at $8.46 on Dec 16. (a) The resolution window is March 1–31, 2027, about 2.5–3.5 months away, and the market closes April 1. (b) If the index stays where it is, the March average of about $8.46 clears the $8.00 strike by roughly 6%, so the status quo favours Yes. The Polymarket implied curve also puts March near $8.50, but with an interquartile range of about $7.16–$9.91, which makes $8.00 well inside the plausible band. (c) No path: the near-daily decline since the Nov 26 peak of $9.78 continues at even 1–2% a month. Supply-glut signals make this plausible: term-contract cuts of 30–40%, sublease offers, earlier Vera Rubin deliveries, and SpaceX reportedly offering 2027 capacity at about $5. Convergence toward peer indexes (Silicon Data $7.55, SemiAnalysis $6.62) would also pull it down, along with the sharp NVDA selloff from $239 to about $123. Any of these would push the March mean under $8. (d) Yes path: the December slide is a post-peak adjustment that levels out at $8.2–8.6. Provider list-price hikes from Vultr, CoreWeave and Hyperstack, high utilization, and NVIDIA's Feb 2027 price increases would hold transacted prices above $8; Silicon Data's flat-to-rising index supports this. I anchor on the market's 61.5% and shade slightly lower. The main reasons are Ornn's persistent downward momentum, the curve's March point falling about $0.75 in two weeks, and the regime above $8 being only about 12 weeks old. A median roughly $0.50 above the strike against high volatility implies something in the high 50s.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9887",
+   "has_trace": true
+  },
+  {
    "id": 9334,
    "scanned_at": "2026-12-10T17:29:17.841942",
    "date": "2026-12-10",
@@ -50020,6 +50048,20 @@
   }
  ],
  "Israel x Iran ceasefire continues through December 31?": [
+  {
+   "id": 9894,
+   "scanned_at": "2026-12-17T18:49:03.549724",
+   "date": "2026-12-17",
+   "agent": 93,
+   "market_price_t0": 92.5,
+   "edge": 0.0050000000000000044,
+   "confidence": 0.6799999999999999,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.93, 0.93). (0) Not yet resolved. No source reports an Israeli or Iranian air or missile strike landing on the other's territory since the June 7–8, 2026 exchange, which predates the market's Aug 7 creation. The resolution-source read through Dec 16 and Wikipedia through Dec 14 both confirm this. December violence has been in Hormuz, at Gulf bases and in Kurdish Iraq, and the US strikes hit Qeshm; none of these count. (a) Fourteen days remain, to 23:59 IRST on Dec 31, plus up to 3 days if reports conflict. (b) If nothing changes, the market resolves Yes, which matches the 92.5% anchor and the consistent ladder (Dec 25 at 95%, Dec 28 at 94%). (c) NO path: Trump and the new PM Eisenkot agree a joint or Israeli operation at the Dec 22 Mar-a-Lago meeting and launch it before New Year. Alternatively, US–Iran escalation over the blockade leads Iran to fire missiles that impact Israel, per Rezaei's threats; CENTCOM is reportedly on standby. (d) YES path: Trump keeps his repeatedly stated 'decide after the new year' timeline. Eisenkot, who has publicly said there is no immediate threat and wants any offensive to secure a lasting result, does not move within nine days. Iran keeps targeting ships and US assets rather than Israeli soil. The evidence that a December strike is unlikely is fairly specific: Trump's after-new-year statements, the brief introductory framing of the meeting, and Eisenkot's caution. That supports holding at or slightly above the market rather than below it, but the elevated tension keeps meaningful mass on No.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9894",
+   "has_trace": true
+  },
   {
    "id": 9323,
    "scanned_at": "2026-12-10T13:23:11.441249",
@@ -51781,6 +51823,20 @@
  ],
  "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?": [
   {
+   "id": 9891,
+   "scanned_at": "2026-12-17T18:08:15.367487",
+   "date": "2026-12-17",
+   "agent": 45,
+   "market_price_t0": 41,
+   "edge": 0.040000000000000036,
+   "confidence": 0.55,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.45, 0.45). (0) The Fed's open market table and FRED confirm the December 8–9 decision was a hike (4.00% to 4.25% upper bound), so leg one is met and nothing is resolved yet. (a) About three months remain: January 27 is roughly six weeks away and March 17 roughly three months, with the December and January CPI and jobs reports in between. (b) Status quo: a hold at 4.25% at either meeting resolves NO. (c) NO: the Fed hikes in January (about 80–85% on CME, Kalshi and Polymarket) but skips March, continuing the every-other-meeting pattern (September hike, October hold, December hike); this fits softer data (November core CPI +0.2%, payrolls about −6k, oil down), Bowman's wait-and-see remarks and the Goldman and Citi final-hike-in-January calls. A January pause on soft December data is the other route. (d) YES: sticky inflation (core PCE about 3.3%, Williams calling it 'persistently too high') and hawks like Hammack and Musalem ('through the spring') drive front-loaded hikes, as Morgan Stanley, BofA and Danske forecast; 17 of 18 dots sit above current rates and the median implies two more 2027 hikes. Unconditional March-hike odds of about 56–62% should rise given a January hike, and CME cumulative 50bp-by-March ran about 45–54% around December 10–11, so the joint probability is in the mid-to-high 40s. That is slightly above Polymarket's 41% mid, so I shade up modestly.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9891",
+   "has_trace": true
+  },
+  {
    "id": 9335,
    "scanned_at": "2026-12-10T17:56:51.484636",
    "date": "2026-12-10",
@@ -52924,6 +52980,118 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.27, 0.28) after one crux research pass. (0) Not resolved. OpenAI News and the ChatGPT release notes (both updated Dec 15) name only GPT-6 Luna and GPT-5.6 Luna. No 6.1+ Luna has been announced, released or leaked. (a) 15 days remain (Dec 16–31 ET), and they include the Christmas holiday week. (b) If nothing changes, the answer is NO. Luna has stayed at 6.0 for 85 days while Astra reached 6.3, Sol 6.2 and Terra 6.1. OpenAI has refreshed Luna only through same-name snapshots (Oct 7, Oct 29), and those don't count. Its deprecation mappings commit customers to gpt-6-luna through Jan 14, 2027. (c) NO: OpenAI ships nothing more in December, or ships the rumoured GPT-6.3 Sol alone. A speculative tracker extrapolates GPT-6.1 Luna to early January. (d) YES: OpenAI repeats the Sep 22 joint Sol+Luna launch before Christmas, pairing the rumoured cheaper-tier GPT-6.3 Sol with a GPT-6.3 Luna. That would bring the only stale tier, the one serving Free and Go users, up to date with the rest of the family. The Polymarket mid of 50.5% sits on a thin market: $15K volume, a wide 48/53 spread, and a last trade of 46%. I don't see unpriced information that justifies it. The only rumour names Sol, not Luna, and nothing names a Luna successor. Because of OpenAI's fast 3–4 week cadence and the chance that a Sol launch brings Luna with it, I stay meaningfully below the market but well above a tail estimate.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9831",
+   "has_trace": true
+  }
+ ],
+ "Belgium snap election called by December 31?": [
+  {
+   "id": 9897,
+   "scanned_at": "2026-12-17T19:26:48.016141",
+   "date": "2026-12-17",
+   "agent": 5.5,
+   "market_price_t0": 12.6,
+   "edge": -0.07100000000000001,
+   "confidence": 0.76,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.05). (0) Not met. The Reuters and Eunews reports of 17 Dec, and Chamber Speaker De Roover, say the Chamber has not been dissolved, no declaration has been voted or published, and no election date has been set. De Wever has only begun drafting an Art. 195 revision declaration, and the rules say a stated intention does not count. (a) About 14 days remain until 31 Dec, and they include the Christmas recess, which VRT puts at two weeks before the Constitution committee meets. (b) If nothing changes, the result is No: a caretaker government through year-end, with dissolution expected in late January or February. Commentators such as RTBF, Faniel and Magnette cite a mid-March election (14/21 March), which under the 40-day rule implies dissolution in early February. (c) No scenario: MR's Bouchez keeps his explicit veto on the declaration in a cabinet that includes MR ministers, and N-VA keeps refusing an Art. 46 motion. Parliament recesses, and the declaration votes slip into January or later. (d) Yes scenario: the government agrees a draft by about 22 Dec, MR is overridden or brought round, and the Chamber and Senate vote in a special sitting. Publication in the Moniteur before 31 Dec would then set up a February election; the 2014 and 2010 precedents show the final steps can move fast. The market mid is 12.6% on a wide spread (8/17) and thin volume. I go below it because of the recess, MR's veto, the absence of any scheduled vote, and the corridor consensus on a March election, while keeping a small tail for surprise speed or loose resolution by credible reporting.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9897",
+   "has_trace": true
+  }
+ ],
+ "Lebanon declares state of emergency by December 31, 2026?": [
+  {
+   "id": 9895,
+   "scanned_at": "2026-12-17T19:06:31.872589",
+   "date": "2026-12-17",
+   "agent": 6,
+   "market_price_t0": 8,
+   "edge": -0.020000000000000004,
+   "confidence": 0.7,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.06). (0) No source shows the condition met. The PCM site lists no emergency item, and reports from 9–15 Dec, including ministerial and security sources, deny any plan. Aoun reportedly rejected the proposal, saying it would be more dangerous than the current situation. (a) About 14 days remain until 31 Dec, with the holidays in between. The 10 Dec and 17 Dec cabinet sessions were both postponed. (b) If nothing changes, the result is NO. The army is gradually tightening control under its existing powers, which officials say is their preferred route, and that route does not count. (c) The NO path: the 20 Dec Qassem rally passes without a major break, cabinet sessions stay stalled or meet without an emergency item, and the year ends with no decree. (d) The YES path: a sharp escalation such as an airport or port shutdown, mass casualties, an Israeli escalation or a disaster prompts an extraordinary session, as in the 2020 one-day precedent, and two-thirds approve a Beirut decree. The base rate is very low: about 4–5 such declarations in 70 years, and none even during the March 2026 war escalation under this same cabinet. Polymarket's 8% mid (7/9 bid/ask, last trade 6%) already reflects this. I shade slightly lower given the second postponement and the de-escalation brakes, such as Amal staying out of the protests and Hezbollah keeping its cabinet seats. I keep a tail for a sudden shock.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9895",
+   "has_trace": true
+  }
+ ],
+ "Will Russia announce a new forced mobilization by December 31, 2026?": [
+  {
+   "id": 9893,
+   "scanned_at": "2026-12-17T18:27:28.248398",
+   "date": "2026-12-17",
+   "agent": 5,
+   "market_price_t0": 7.1,
+   "edge": -0.02149999999999999,
+   "confidence": 0.745,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.05, 0.05). (0) Not met. The official portal (pravo.gov.ru) shows no presidential act from about 30 Nov to 17 Dec 2026 containing mobilization, reserve or draft terms. The Kremlin acts bank, last updated 8 Dec, shows none either, and secondary reporting through mid-December finds no announcement. (a) About two weeks remain, to Dec 31, 2026, 11:59 PM ET. (b) If nothing changes, this resolves No. The only scheduled event ahead is the year-end decree cluster: the 2027 conscription decree and possibly reservist-assembly decrees like those of Dec 8 and Dec 30, 2025. Conscription is explicitly excluded, and assemblies within Article 54 statutory limits or limited to contract volunteers are carved out. The 2025 special-assembly decree also stated reservists would not take part in the SMO. (c) NO scenario: Putin signs routine 2027 conscription and assembly decrees with the same language as last year. Meanwhile holiday truce and prisoner-swap diplomacy continues and contract recruiting stays the main channel. (d) YES scenario: a late-December reservist decree adds combat or SMO deployment, retention beyond statutory limits, or compulsory special assemblies for non-contracted inactive reservists. Alternatively, a surprise formal wave is declared despite 18+ Kremlin denials, and despite the Dec 10 Direct Line passing without any such signal. I anchor on the Polymarket mid of about 7% and shade slightly down. The predicted post-election window passed without a decree, the Direct Line offered only voluntary recruitment, and prior annual decrees contained no qualifying language. I keep a few points for resolver ambiguity over a 2027 assembly decree with classified sections, and for an unexplained 7-day price uptick.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9893",
+   "has_trace": true
+  }
+ ],
+ "Will the Doomsday Clock move closer to midnight?": [
+  {
+   "id": 9890,
+   "scanned_at": "2026-12-17T17:50:40.550906",
+   "date": "2026-12-17",
+   "agent": 81,
+   "market_price_t0": 85.5,
+   "edge": -0.04499999999999993,
+   "confidence": 0.585,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.80, 0.82). (0) Not resolved yet. The Bulletin's Clock page (fetched Dec 17, 2026) still reads 85 seconds, and the 2027 setting has not been published. (a) The Bulletin's Dec 14 advisory schedules the announcement for Jan 26, 2027, about nine weeks before the March 31 deadline, so the risk of it not being published in time is negligible. (b) Status quo means a hold at 85 seconds, which resolves No. The Board held in 2019, 2021, 2022 and 2024, so roughly 40% of the last decade's announcements, and it framed the 2024 hold as \"not stability.\" (c) No scenario: the Board argues that New START's expiry was already priced into the 2026 setting. It cites the April Iran ceasefire, the June MOU and the Shenzhen risk-reduction dialogue as offsets, and holds at the record 85 seconds. (d) Yes scenario: the Board cites developments since January 2026. These include the US–Israel war on Iran (Holz noted the 2026 setting predated it), Iran's talk of leaving the NPT and its suspended IAEA access, the actual lapse of New START with no talks, China testing allegations, Sarmat deployment, the Saudi enrichment deal and AI-bio risk. It then moves the clock even 1 second closer, extending the 2025 and 2026 streak. The market's 85.5% anchors this, and the run of new escalations in 2026 supports a move. However, the decade base rate of about 60% closer and the 2024 precedent of holding after a big move argue for shading slightly below the market, so I put Yes at about 80%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9890",
+   "has_trace": true
+  }
+ ],
+ "Will Ethereum dip to $1,200 in December?": [
+  {
+   "id": 9882,
+   "scanned_at": "2026-12-17T15:24:21.246403",
+   "date": "2026-12-17",
+   "agent": 20,
+   "market_price_t0": 21.5,
+   "edge": -0.014999999999999986,
+   "confidence": 0.63,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.20, 0.20). (0) Not resolved. Binance's own daily candles (data-api.binance.vision) put the December low at 1,243.20 on Dec 5, about 3.5% above the strike. No source shows any venue printing at or below $1,200 this month. (a) About 14 days remain, through 11:59 PM ET on Dec 31. (b) Status quo is No: ETH is around $1,400–1,460 after a sharp Dec 17 rebound from the 1,304.55 low on Dec 16, and $1,200 is roughly 15–18% below spot. (c) No scenario: the 12% short-covering bounce holds, the ECB and BoJ hikes are already priced, and the $1,243–1,300 support zone holds into thin holiday trading, so ETH chops between $1,350 and $1,550. (d) Yes scenario: the bounce fails, $1,300 and then the $1,243 cycle low break amid ETF outflows, Fed hawkishness and treasury-company or staking-exit selling, and a liquidation cascade wicks a single Binance 1-minute candle to $1,200. Volume is heavy in the $1,200 Dec 25 puts. A driftless touch model at about 75–85% vol gives roughly 18–24%, and Derive's put delta of about 0.11, roughly doubled for touch odds, gives about 20–25%. Both are consistent with the Polymarket mid of 21.5%. I see no unpriced information, so I stay near the anchor and shade slightly down for the latest rebound.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9882",
+   "has_trace": true
+  }
+ ],
+ "Iran full airspace closure by February 28, 2027?": [
+  {
+   "id": 9878,
+   "scanned_at": "2026-12-17T14:14:22.198297",
+   "date": "2026-12-17",
+   "agent": 21.5,
+   "market_price_t0": 22.5,
+   "edge": -0.010000000000000009,
+   "confidence": 0.525,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.22, 0.21). (0) Resolution check: no source shows a qualifying closure since the market opened on Nov 27. OPSGROUP and Safe Airspace (Dec 17) list the Tehran FIR as open to overflights, though under foreign Do-Not-Fly advisories. The Dec 13 three-hour radar-maintenance restriction did fall inside the window. However, the high-volume Dec 31 sibling ($2.2M traded) has fallen back to 3.4%, which signals that traders do not expect it to count. The Hormuz NOTAM is explicitly partial. (a) About 10.5 weeks remain until Feb 28, 2027, 11:59 PM ET. (b) Status quo: the FIR stays open under a blockade standoff, with Trump deferring a decision to the new year. That resolves No. (c) NO scenario: Eisenkot's fragile minority government keeps shelving strike options, and the US continues the blockade without air strikes. Any limited US–Iran naval clashes produce no general NOTAM; the Sept 1 denial after strikes resumed shows a strike does not automatically mean a closure. (d) YES scenario: a Trump–Eisenkot meeting in late December, or escalation from Iran's blockade-breaking attacks, leads to US and/or Israeli strikes. Iran's CAO then issues a FIR-wide closure, as it did on Feb 28 and in a brief precautionary form on Jan 14. The market's term structure (Dec 3.4%, Jan 14%, Feb 22.5%, Mar 32%) is internally consistent with a roughly 8–10% monthly hazard. I see no unpriced information strong enough to move far from the 22.5% anchor. The escalation signals and the expert view that a strike is 'implausible' not to happen are offset by reports that Eisenkot shelved the strike plan and by Iran's interest in keeping the airspace open.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9878",
+   "has_trace": true
+  }
+ ],
+ "Will Bitcoin's cryptography be broken by June 30, 2027?": [
+  {
+   "id": 9872,
+   "scanned_at": "2026-12-17T10:29:49.066507",
+   "date": "2026-12-17",
+   "agent": 5.3,
+   "market_price_t0": 7.5,
+   "edge": -0.022499999999999992,
+   "confidence": 0.585,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.05). (0) Nothing shows the condition met: Upbit/Dunamu (Dec 16) and Binance (Dec 3) find no attributed derived-key spend or SHA-256 mining break, and the December dormant-coin moves are reported as owner migrations. (a) About 6.5 months remain, to 2027-06-30, plus up to 30 days of adjudication for an incident reported late. (b) The status quo is No: quantum hardware is about 10-20x short in logical qubits, the largest ECC key broken on hardware is about 15-17 bits, and SHA-256 attacks reach only partial rounds with no practical preimage. (c) No: the AI-found ECC weakness behind the Dec 2 NSA advisory proves theoretical or confined to other curves, and the window passes without an attributed on-chain forgery. (d) Yes: that undisclosed classical weakness applies to secp256k1, someone makes it practical and drains exposed P2PK coins, and forensics gives consensus attribution before June 30. Against the 7.5% market anchor, I shade slightly lower because the price looks like fear premium and an on-chain, attributed theft within six months is a narrow path. I keep a meaningful tail because the agency warning is unexplained and secp256k1's status is unconfirmed.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9872",
    "has_trace": true
   }
  ]

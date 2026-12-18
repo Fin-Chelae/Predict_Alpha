@@ -23992,7 +23992,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-18T09:34:39.897Z",
+  "last_sync": "2026-12-18T19:45:07.922Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -30464,6 +30464,20 @@
   }
  ],
  "Will the UK’s 2026 inflation be between 3.5% and 3.9%?": [
+  {
+   "id": 9957,
+   "scanned_at": "2026-12-18T12:40:21.597180",
+   "date": "2026-12-18",
+   "agent": 15,
+   "market_price_t0": 20.2,
+   "edge": -0.05149999999999999,
+   "confidence": 0.61,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.17, 0.13). (0) The December 2026 print is not out yet; November is 3.6% (ONS, 16 December), inside the band, and the December figure is due 20 January 2027. (a) One monthly print remains, about a month away. (b) Staying at 3.5% or above needs the December index at 145.0 from 144.5, roughly +0.35% m/m, against a high December 2025 base (+0.4% m/m, tobacco and airfares). (c) No: pump prices are about 10% below the ONS November average by mid-December (RAC), taking roughly 0.2-0.3pp off the m/m; there is no repeat tobacco boost; ING forecasts about 3.2%; and the BoE's 3.75% Q1 path less about 0.45pp of Ofgem uplift implies December near 3.2-3.4%. (d) Yes: a strong Christmas airfare rebound plus firmer food and clothing offsets fuel and keeps the print at 3.5-3.6%, or a one-tenth upside miss lands it on the edge; 4.0% or above is near impossible before January. The Polymarket mid of about 20%, consistent with 78.5% on the 3.0-3.4% sibling, already reflects the petrol data and ING call after falling from about 60%; the evidence leans slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9957",
+   "has_trace": true
+  },
   {
    "id": 9400,
    "scanned_at": "2026-12-11T12:36:09.230589",
@@ -45047,6 +45061,20 @@
  ],
  "Will Alice Huang be federally charged by March 31, 2027?": [
   {
+   "id": 9958,
+   "scanned_at": "2026-12-18T13:18:14.082236",
+   "date": "2026-12-18",
+   "agent": 48.5,
+   "market_price_t0": 57.5,
+   "edge": -0.08999999999999997,
+   "confidence": 0.42,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.47, 0.50). (0) Not resolved. Every source checked on Dec 17–18 (CBS, Republic World, BigGo, Wikipedia) says Alice Huang is uncharged. The Dec 8 SDNY superseding indictment refers to her only as the unnamed \"Owner-1\", which does not qualify. (a) About 3.5 months remain until 11:59 PM ET on 2027-03-31, and that span includes the holidays. (b) Status quo is NO: DOJ has been probing Megaspeed since 2024, its comparable cases took 12+ months from probe to indictment, and it deliberately left her out of the Dec 8 filing. (c) NO path: the FARA/§951 and export-control probes run past March. Or charges are filed under seal because she is reportedly in Beijing, where there is no extradition, and stay sealed. Or DOJ avoids looking like it is following Lutnick's script. (d) YES path: SDNY adds her through a second superseding indictment or complaint to the Shao/Liaw/Chang conspiracy, under bipartisan pressure as Democrats take the House and congressional deadlines in Dec–Jan approach. DOJ did publicly charge fugitives Shao and Chang, so being abroad does not block a public charge. The market at 57.5% jumped about 37 points, almost entirely on Lutnick's \"very soon\" testimony. He admitted he had no DOJ or grand-jury information, and AG Blanche said he knew of no pending charges, although Blanche's denial was narrow. CNN's Dec 2 report that some prosecutors favor charging her, with the probe still early, and DOJ omitting her on Dec 8 temper that signal. I shade slightly below the market, to just under even odds.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9958",
+   "has_trace": true
+  },
+  {
    "id": 9403,
    "scanned_at": "2026-12-11T13:16:56.648263",
    "date": "2026-12-11",
@@ -53406,6 +53434,22 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.21, 0.20). (0) No source shows a qualifying strike since 27 Nov: the last UAE-confirmed incident was the 31 Aug drone over territorial waters, the Dec 4–6 tanker strikes were 9–18 nm offshore, and the Dec 17 'Fujairah port' drone strike is unattributed and unclaimed, with possible Houthi involvement. It counts only if Iran claims it or the UAE confirms Iranian origin and the port is treated as internal waters. (a) About 45 days remain to 31 Jan 2027 GST. (b) Status quo is NO: Iran hits Kuwait, Bahrain and shipping while sparing UAE soil, the UAE is de-escalating via Gargash's dual-track policy, and there has been no confirmed UAE-territory strike in about 108 days. (c) NO: the Hormuz anti-shipping campaign continues at sea and retaliation for US strikes keeps landing in Kuwait and Bahrain. (d) YES: the US or Israel escalates after next week's Trump–Netanyahu meeting and Iran strikes Al Dhafra, Al Minhad or Fujairah port with a claim or MoD-confirmed Iranian origin, as on Aug 31. The market mid is 23.5% (spread 15/32, last trade 15%); the Dec 31 sibling at 6.5% implies about 17% for January. That is consistent with rising tanker strikes near Fujairah and Iranian threats against blockade participants, balanced by the strict attribution and territory rules and the 91% Israel–Iran ceasefire market. I stay near the anchor, slightly below the mid.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9906",
+   "has_trace": true
+  }
+ ],
+ "Will Luigi Mangione be sentenced to life in federal prison?": [
+  {
+   "id": 9964,
+   "scanned_at": "2026-12-18T16:05:16.787322",
+   "date": "2026-12-18",
+   "agent": 26.5,
+   "market_price_t0": 28,
+   "edge": -0.015000000000000013,
+   "confidence": 0.5,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.27, 0.26). (0) Not yet resolved. The SDNY page shows only the plea release, and all coverage is from before or during the hearing; no source shows the sentence imposed. The live Polymarket mid of 28% (bid 25%, ask 31%) and the 25–40 year bracket at 52.5% also show the outcome is not yet known. (a) Sentencing is scheduled for today, 2026-12-18 at 11am ET, well before the 2027-06-30 deadline. Timing risk is minimal because no adjournment motion appears on the docket. (b) The status quo anchor is the advisory range of 292–365 months, about 24–30 years. Both probation and the government's own calculation give this range, and probation recommended the top of it, not life. (c) NO: Judge Garnett sentences within or near the range, for example 30 years. That is the appeal-safe choice, and it fits her strict-law approach on the death-penalty ruling, the defense mitigation, the apology letter, and the pending state case, which can add time. (d) YES: Garnett accepts the government's terrorism-like, deterrence and copycat arguments plus the family's statements, and varies upward about 20 years to life on either stalking count. The guideline commentary, which treats life as appropriate for premeditated murder, gives her a basis. I anchor on the market's 27–28% and find no specific unpriced information to move far from it. The market's 22-point drop likely reflects probation's recommendation stopping at 30 years.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9964",
    "has_trace": true
   }
  ]

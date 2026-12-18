@@ -8979,6 +8979,20 @@
  ],
  "Skin cancer vaccine BLA submitted by June 30, 2027?": [
   {
+   "id": 9941,
+   "scanned_at": "2026-12-18T06:22:37.190267",
+   "date": "2026-12-18",
+   "agent": 87,
+   "market_price_t0": 81,
+   "edge": 0.05999999999999994,
+   "confidence": 0.6799999999999999,
+   "category": "Health",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.87, 0.87). (0) Not yet resolved. Merck's newsroom (latest item Dec 17), Moderna's Q3 release and trade press (Endpoints Dec 17–18) show no announced BLA submission or acceptance, only a filing \"planned by year-end\". Yes still needs the companies to complete and announce the submission, or the FDA to accept the application, by June 30, 2027.\n(a) About 6.5 months remain.\n(b) Status quo: no filing has been made, but both companies are actively preparing. Moderna management said on Nov 12 that it was \"confident\" of submitting in 2026 and repeated the year-end target on Nov 18. Merck lists the filing as a next-12-month milestone and says it is \"actively engaged with the FDA.\" Work on the BLA has run since mid-August, and Breakthrough designation allows rolling submission.\n(c) No scenario: CMC or manufacturing work for the individualized product, or the FDA's new mRNA quality-standards review launched Dec 4, forces more than a six-month slip. Alternatively, a pre-BLA demand for mature overall survival data causes the companies to wait, or a submission is made but not explicitly disclosed in time.\n(d) Yes scenario: the companies file in late December or Q1 2027 and announce it by press release or in the Q4 earnings report in mid-February 2027. Moderna has a record of prompt disclosure, as with the mRNA-1010 flu BLA. FDA acceptance would follow within about 60 days, still inside the window.\nThe market sits at 81%, and the related March 31 market at 73.5%. I move slightly above the market because guidance from both partners is firm and the deadline leaves about six months of slack. I keep about 13% on slippage, regulatory or CMC friction, and disclosure technicalities.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9941",
+   "has_trace": true
+  },
+  {
    "id": 7199,
    "scanned_at": "2026-11-14T17:23:30.262747",
    "date": "2026-11-14",
@@ -13953,6 +13967,20 @@
  ],
  "Will the National Regeneration Movement (Morena) win the most seats in the 2027 Mexico legislative election?": [
   {
+   "id": 9924,
+   "scanned_at": "2026-12-18T02:37:35.300758",
+   "date": "2026-12-18",
+   "agent": 94.5,
+   "market_price_t0": 92.6,
+   "edge": 0.018999999999999906,
+   "confidence": 0.81,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.94, 0.95). (0) Not resolved. INE shows only the 2026-27 process calendar and a countdown to the 6 June 2027 vote. Morena must still finish first in seats, counted by party, after INE's proportional-representation allocation (around 23 August 2027) and before the 31 March 2028 'Other' cutoff. (a) The vote is about 5.5 months away, and the seat allocation about 8 months. (b) Status quo: every 2025–26 poll has Morena first. The latest (Mitofsky, Buendía & Márquez, Enkoll, El Financiero; late Nov 2026) have it at 35–40% raw and about 44–49% effective, against PAN at about 10–19%. Morena already holds 254 seats to PAN's 69. In its weakest recent midterm (2021) it still won 198 seats to PAN's 114. Published seat scenarios, including opposition-favourable ones, keep Morena about 85+ seats ahead of the next party. (c) NO path: the INE/Taddei scandal deepens and Morena's vote slides toward 30%. The PAN-PRI alliance, running joint candidates in about 200 districts, credits most joint wins to PAN, and Morena cedes many districts to PVEM and PT. PAN then edges out Morena alone. Litigation pushing results past March 2028 is a far smaller risk. (d) YES path: Morena holds 35–45% with the opposition split three ways and wins the plurality comfortably, as in 2018, 2021 and 2024. The market's 92.6% is already high, but recent opposition momentum (El Financiero shows PAN up 7 points) is small against a 20–30 point gap. I sit slightly above the market to reflect the structural margin while keeping tail risk for a six-month campaign and alliance seat-crediting.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9924",
+   "has_trace": true
+  },
+  {
    "id": 9517,
    "scanned_at": "2026-12-12T23:41:16.156368",
    "date": "2026-12-12",
@@ -14052,6 +14080,20 @@
   }
  ],
  "Will the highest score achieved by a SpaceXAI Grok model on Humanity’s Last Exam in 2026 be 45% or higher?": [
+  {
+   "id": 9930,
+   "scanned_at": "2026-12-18T04:07:41.208778",
+   "date": "2026-12-18",
+   "agent": 13.5,
+   "market_price_t0": 26.7,
+   "edge": -0.1315,
+   "confidence": 0.61,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.11, 0.16) after one crux research pass. (0) Not met: agi.safe.ai's static table shows only Grok 4 at 24.5%, and the rendered chart's best Grok marker is about 39.7%; nothing is at 45%+. (a) About 13 days remain, to Dec 31, 2026. (b) Status quo resolves No; the best third-party full-HLE figure is Grok 4.7 at 43.1% (Artificial Analysis), not the resolution source. (c) No: Grok 4.8 slips again (Musk's 'next week' is roughly the third or fourth soft date), or ships but scores under 45% on CAIS's no-tools evaluation (Musk calls it 'not yet a leading model'), or CAIS doesn't add it in time; it has not visibly added Grok 4.7. The 'published elsewhere' fallback applies only if agi.safe.ai is unavailable, and it is online, so vendor with-tools or Heavy claims shouldn't count. (d) Yes: Grok 4.8 ships Dec 22-28, CAIS posts 45%+ quickly, or a lenient resolver accepts a vendor or third-party figure. Release about 55% x CAIS score of 45%+ about 35% x listed in time about 40%, plus some resolver leniency, gives about 10-12%. The market mid is 26.65% on a very wide book (9/44) after a 37-point drop; sibling strikes (50%+ at 12%) suggest traders lean on third-party scores. I fade below the mid because the official-board evidence is worse than those scores imply.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9930",
+   "has_trace": true
+  },
   {
    "id": 5951,
    "scanned_at": "2026-10-30T05:36:40.440657",
@@ -23950,7 +23992,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-17T19:44:35.400Z",
+  "last_sync": "2026-12-18T09:34:39.897Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -24384,6 +24426,20 @@
   }
  ],
  "Will Clavicular wear a Yarmulke in 2026?": [
+  {
+   "id": 9918,
+   "scanned_at": "2026-12-18T01:05:53.735389",
+   "date": "2026-12-18",
+   "agent": 14,
+   "market_price_t0": 19.5,
+   "edge": -0.05499999999999999,
+   "confidence": 0.61,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.14, 0.14). (0) Not resolved. As of Dec 17–18, no credible outlet shows Peters in a kippah since the market opened on July 10. This rests on Polymarket's own summary plus the absence of mainstream reports. The July Israel trip, the best opportunity, produced only memes and AI fakes; the Forward, JPost, the Free Press and Ynet describe a cholent meal, a necklace and an early exit, with no kippah. (a) About 13 days remain, to Dec 31, 11:59 PM ET. (b) The status quo is No: he has surrendered his passport under bail after the rape indictment, and his recent itinerary is US streaming, crypto stunts and Las Vegas nightlife, with no Jewish event scheduled. (c) No path: he finishes December streaming in the US, keeps refusing the bit, and no credible outlet publishes kippah footage. (d) Yes path: a market-motivated person or a Chabad contact gets a kippah on him during a livestream, possibly a Hanukkah-adjacent stunt, and credible media pick it up. The Dec 16 Vegas footage of someone trying and failing to put one on him shows these attempts are actively happening. The market anchor is 19.5% (bid 18 / ask 21) and falling sharply, down 37 points over 30 days. The active stunt attempts keep a real tail, but he resisted, and a fleeting stream clip may not meet the 'credible reporting' bar. I shade slightly below the market, to 14%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9918",
+   "has_trace": true
+  },
   {
    "id": 9363,
    "scanned_at": "2026-12-11T01:00:04.308264",
@@ -37807,6 +37863,20 @@
  ],
  "Will the Iranian regime fall by June 30, 2027?": [
   {
+   "id": 9934,
+   "scanned_at": "2026-12-18T04:37:39.585747",
+   "date": "2026-12-18",
+   "agent": 7,
+   "market_price_t0": 8.5,
+   "edge": -0.015,
+   "confidence": 0.64,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.07). (0) Resolution check: the condition is not met. As of Dec 17, 2026, the resolution-source read and multiple outlets show the Islamic Republic still governing. Mojtaba Khamenei is Supreme Leader, the Supreme National Security Council under Rezaei is functioning, and the IRGC is running repression and maritime operations. There are no reports of defections, a provisional government, or loss of major cities.\n(a) About 6.4 months remain, to June 30, 2027.\n(b) Status quo: the regime persists under severe economic stress (inflation near 89–91%, oil exports near zero, the rial at a record low), which resolves No.\n(c) NO scenario: the IRGC stays cohesive and paid first while austerity falls on the population. The anniversary protests get crushed again, and any leader death or IRGC junta keeps the core structures, which the rules explicitly exclude. A Western intelligence estimate puts a regime-threatening crisis about a year out, near or past the deadline.\n(d) YES scenario: blockade-driven famine conditions spark a second nationwide uprising, possibly around the Dec/Jan anniversary or after renewed US/Israeli strikes on an already decapitated command. Security units then refuse to fire and major cities fall, producing a clear break in continuity.\nAnchor: Polymarket mid is 8.5%. The term structure is coherent: March 31 at 4.5%, end-2027 at 19.5%. Base rates of 2–5% a year for autocracies, multiplied for extreme stress, land around 4–8% for this window. The strict criteria and the long-shot bias in thin markets push me slightly below the market, to about 7%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9934",
+   "has_trace": true
+  },
+  {
    "id": 9534,
    "scanned_at": "2026-12-13T03:28:49.234884",
    "date": "2026-12-13",
@@ -42375,6 +42445,20 @@
  ],
  "Will Russia enter Druzkhivka by December 31, 2026?": [
   {
+   "id": 9915,
+   "scanned_at": "2026-12-18T00:35:50.599920",
+   "date": "2026-12-18",
+   "agent": 4,
+   "market_price_t0": 5.5,
+   "edge": -0.015,
+   "confidence": 0.77,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.04). (0) The condition has not been met. ISW's 13–16 Dec assessments list Druzhkivka only as a Russian objective, and the 15 Dec DeepState overlay reported by Ukrainska Pravda shows no Russian-held ground anywhere in the Druzhkivka hromada. Russian claims (Belousov 17 Dec, Pushilin 14 Dec, Gerasimov) of fighting inside the city are not in qualifying layers, and the Claimed Russian Territory layer does not count. (a) About 13 days remain until 31 Dec 11:59 PM ET, and the holiday period is ahead. (b) If nothing changes, the outcome is No: Russia has not finished taking Kostyantynivka, which lies south of Druzhkivka, and ISW says attempts to push through it toward Oleksiievo-Druzhkivka have failed. Ukraine is advancing in northwestern Kostyantynivka, and Russian attack tempo fell from 208 a day in October to 135 a day in December. (c) For No, the front stays stuck in Kostyantynivka, ISW continues to reject milblogger claims for this sector without geolocation, and the year ends with no shading inside the city polygon. (d) For Yes, Russian infiltration groups on the eastern or southeastern outskirts produce geolocated footage under year-end pressure to 'catch up with maps'. ISW would then add a small infiltration polygon touching the Druzhkivka boundary that survives one update cycle; SouthFront, a 3 Dec milblogger and Pohorilyi's 'first sightings' remark hint at this. The low bar set by the infiltration layer keeps this from being negligible. I anchor on the Polymarket mid of 5.5%, which has fallen steadily, and shade slightly lower given ISW's explicit reports of stalling and Ukrainian counter-advances.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9915",
+   "has_trace": true
+  },
+  {
    "id": 9465,
    "scanned_at": "2026-12-12T07:01:04.107611",
    "date": "2026-12-12",
@@ -43563,6 +43647,20 @@
  ],
  "Will Ari Weinstein leave OpenAI by December 31, 2026?": [
   {
+   "id": 9921,
+   "scanned_at": "2026-12-18T01:49:37.428339",
+   "date": "2026-12-18",
+   "agent": 3.3,
+   "market_price_t0": 7.3,
+   "edge": -0.040499999999999994,
+   "confidence": 0.81,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.03). (0) The condition has not been met. Coverage from December 14–16, 2026 (MacStories, VentureBeat, TechCrunch, CNBC, a16z) shows Weinstein still at OpenAI, leading the Frontier Interfaces team and fronting the Skydive launch. No source reports a departure, a suspension or a role change. (a) About 13 days remain until the December 31, 2026, 11:59 PM ET deadline, and most of that window falls over the holidays. (b) If nothing changes, the market resolves No. (c) In the No scenario he keeps running the Skydive rollout and holiday promotion into the new year, and nothing is reported. (d) In the Yes scenario, a founder who has already decided to go after shipping posts an \"I'm moving on\" note or the news leaks before December 31. Supporting structural points are that the one-year mark has passed, the Sky vision has now shipped and he has a founder's history. None of these is an actual signal. The market anchor is a 7.3% mid (bid 5.5%, ask 9.1%) on thin volume. A pro-rata base-rate hazard for 13 days is about 1%, so the market looks a little rich, probably from the bid-ask spread and long-shot bias. I put Yes at about 3.5%, leaving some weight for the broad \"formal contractual involvement\" wording and for a decision made but not yet public.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9921",
+   "has_trace": true
+  },
+  {
    "id": 6808,
    "scanned_at": "2026-11-10T00:06:30.763155",
    "date": "2026-11-10",
@@ -44129,6 +44227,20 @@
  ],
  "Will the 2026–27 El Niño be the strongest on record?": [
   {
+   "id": 9903,
+   "scanned_at": "2026-12-17T21:18:20.593137",
+   "date": "2026-12-17",
+   "agent": 13.5,
+   "market_price_t0": 16.5,
+   "edge": -0.03,
+   "confidence": 0.61,
+   "category": "Climate and Weather",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.11, 0.16). (0) Not resolved. CPC's RONI table shows ASO 2.0 and SON 2.2, both below 2.40. Because the table prints one decimal place, YES needs a first print of 2.5 or higher in OND, NDJ or DJF; a 2.4 only ties and resolves No. (a) About 3.5 months remain: OND publishes around Jan 5, NDJ around Feb 5, DJF around Mar 5, all before the Apr 1 close. (b) Status quo points to No. The weekly relative Niño-3.4 has plateaued near +2.4, November monthly relative is +2.09 to +2.3 (down from October), upper-ocean heat is draining, and CPC's December median NDJ peak is about +2.31. Simple arithmetic: NDJ at 2.5 needs December and January to average roughly 2.55–2.65 relative, well above recent weekly values. OND would need an implausible December spike, and DJF includes a decaying February. (c) NO: Niño-3.4 holds near 2.3–2.4 or eases, and NDJ prints 2.3–2.4. (d) YES: a renewed westerly wind burst and westward spread of the record eastern-Pacific warmth push relative Niño-3.4 to 2.7 or more in Dec–Jan, so NDJ prints 2.5. BoM still says the peak could approach or exceed the record. The anchors are the market at 17% (sister ≥2.5 market at 15.5%) and CPC's 25% for ≥2.5 in NDJ. CPC's historic-event odds have fallen with every update and its forecasts have run high all season, so I shade below the market to about 11%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9903",
+   "has_trace": true
+  },
+  {
    "id": 9210,
    "scanned_at": "2026-12-09T03:06:35.648381",
    "date": "2026-12-09",
@@ -44694,6 +44806,20 @@
   }
  ],
  "Howard Lutnick out as Secretary of Commerce by December 31?": [
+  {
+   "id": 9904,
+   "scanned_at": "2026-12-17T21:39:57.431812",
+   "date": "2026-12-17",
+   "agent": 7,
+   "market_price_t0": 8,
+   "edge": -0.009999999999999995,
+   "confidence": 0.72,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.07, 0.07). (0) The condition has not been met. December 17 reporting from CNBC, ABC, NBC and Yahoo shows Lutnick still serving as Commerce Secretary after three-plus hours of sworn Senate Banking testimony, and no resignation or removal has been announced. (a) Fourteen days remain until 11:59 PM ET on December 31, and they cover the holidays, which Trump is spending at Mar-a-Lago. (b) The status quo is No: he stays in office through year-end. Trump said after the hearing that Lutnick 'did very well' and answered 'I do' when asked about confidence, and the White House repeated its 'complete confidence' line. (c) The No path: the hearing is treated as survival, the Bessent feud is handled internally, and any reckoning waits for the Democratic-controlled investigations in January or for Trump's own slower deliberation, as with Bondi and Noem. (d) The Yes path: a Bessent/Greer counterattack, a Cantor Fitzgerald conflict story, or the dispute with AG Blanche over the indictment claim leads Trump to post an abrupt firing before New Year's. An announcement alone would resolve the market Yes. Kennedy and Tillis have shown Republicans would accept that. I anchor on the Polymarket price of 8% (bid 7, ask 9), which has fallen steadily since the hearing. The later strikes (42% by Feb 28, 52.5% by Mar 31) imply roughly 15% per month of departure risk concentrated in 2027, which fits a low figure for this window. Trump's fresh public support and the absence of any scheduled catalyst push me slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9904",
+   "has_trace": true
+  },
   {
    "id": 9350,
    "scanned_at": "2026-12-10T21:33:48.265007",
@@ -46907,6 +47033,20 @@
  ],
  "Will Solana dip to $40 by December 31, 2026?": [
   {
+   "id": 9935,
+   "scanned_at": "2026-12-18T04:54:11.489161",
+   "date": "2026-12-18",
+   "agent": 6.3,
+   "market_price_t0": 9.4,
+   "edge": -0.0315,
+   "confidence": 0.69,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.07). (0) Not met: Binance SOL/USDT monthly klines show the lowest Low since November 2025 is $52.00 (December 2026), and the Dec 18 daily low is $55.14 with spot near $55.5. A Binance 1m Low at or below $40 is still needed, about 28% below spot and 23% below the twice-tested $52–53 floor. (a) About 13 days remain, to Dec 31 23:59 ET. (b) Status quo is NO: the $52–53 floor has held since Dec 4, including a retest on Dec 16, and Dec 17–18 saw a short-squeeze bounce with BTC back above $46k. (c) NO: thin holiday trading keeps SOL in its $53–62 range, and with leverage already flushed (low open interest, near-flat funding) the year ends without a cascade. (d) YES: a hawkish macro or dollar shock pushes BTC below about $42.5k, triggering a Dec 4-style liquidation cascade through $52 into the thinly supported $40s, where a 1-minute wick prints $40. At 70–100% vol, $40 is roughly 2–2.7 sigma away for a touch probability of about 2–5%, and fat tails add some. The market's 9.4% (bid 8 / ask 11) looks somewhat rich given longshot bias and the absence of any forecast calling for $40, so I shade below it but stay above the pure model to respect the bearish trend and recent crash behaviour.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9935",
+   "has_trace": true
+  },
+  {
    "id": 9380,
    "scanned_at": "2026-12-11T04:45:38.080003",
    "date": "2026-12-11",
@@ -47084,6 +47224,20 @@
   }
  ],
  "Will Japan's core CPI increase by less than or equal to 1.9% in 2026?": [
+  {
+   "id": 9944,
+   "scanned_at": "2026-12-18T07:10:14.936197",
+   "date": "2026-12-18",
+   "agent": 85.5,
+   "market_price_t0": 66.5,
+   "edge": 0.1905,
+   "confidence": 0.64,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.84, 0.87) after one crux research pass. (0) Not resolved: the SBJ 2026 annual figure comes with December CPI on 2027-01-22, and the annual page lists only reports through 2025. (a) About 5 weeks remain, and only the December print is unknown. (b) Status quo: Jan–Nov 2026 core index levels (2025=100) average about 101.73. A December near November's 2.6% y/y gives an annual mean of about 101.88, which publishes as 1.9% and resolves Yes. Simple averages of the monthly y/y prints (about 1.81–1.84 through November) agree. (c) No requires December core at roughly 3.3–3.5% y/y or higher (+0.7% m/m after November's +0.8%), or adverse rounding in the unrounded index levels. December electricity and gas subsidies resuming, utility tariff cuts, rice down 33%, flat core-core and small recent consensus misses make that unlikely. (d) Yes: December prints at 2.6–3.0% and the annual figure is about 1.88–1.92%. The market's 66% mid has a wide 51/82 spread on thin volume, and its 28-point weekly drop seems driven by energy-momentum fear rather than new data. I stay well above it but keep about 16% for a December energy or food surprise, the pending Tokyo December lead, and possibly wrong index-level data.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9944",
+   "has_trace": true
+  },
   {
    "id": 8227,
    "scanned_at": "2026-11-27T04:00:58.907247",
@@ -48413,6 +48567,20 @@
  ],
  "Will an open-source model be ranked #1 on Arena by December 31, 2027?": [
   {
+   "id": 9928,
+   "scanned_at": "2026-12-18T03:36:59.779663",
+   "date": "2026-12-18",
+   "agent": 13.5,
+   "market_price_t0": 19.5,
+   "edge": -0.06,
+   "confidence": 0.565,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.14, 0.13). (0) The condition is not met. Arena's own Hugging Face dataset, dated 2026-12-15, has proprietary GPT-6.3 Astra (Max) at #1 with 1546 on the raw board. The best open model, MiMo-V2.6-Pro, is #15 at 1492, about 54 points back, and the top 14 are all proprietary. (a) About 12.5 months remain, to 11:59 PM ET on Dec 31, 2027. (b) If nothing changes, the answer is No: open models have trailed by 30–55 points all of 2026, and the gap is now at its widest. (c) NO scenario: Google, OpenAI and Anthropic keep rotating the crown with 10–20 point jumps. Chinese labs keep their flagships closed, as with Qwen4-Max and GLM-5.4 being hosted-only, and DeepSeek V5 and Kimi K4 slip or land short of the frontier. (d) YES scenario: DeepSeek V5 or Kimi K4 ships open weights under MIT in mid-2027 with a 55+ point step up while proprietary progress stalls. A low-vote debut could also briefly post a #1 score, and the market counts any moment at #1. The market anchor is 19.5%, and the same-market ladder prices 5% for March and 7% for June 2027. That implies most of the hazard sits in H2 2027, which fits the V5/K4 timelines. I shade below the market because the gap has widened, there is no precedent on this raw board, open labs are trending toward closed flagships, and the frontier keeps rising. The 4-month open lag and the high crown turnover keep a real tail alive.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9928",
+   "has_trace": true
+  },
+  {
    "id": 9375,
    "scanned_at": "2026-12-11T03:24:43.820635",
    "date": "2026-12-11",
@@ -48696,6 +48864,20 @@
   }
  ],
  "Will the average Ornn B200 rental price in January 2027 be above $9.00?": [
+  {
+   "id": 9927,
+   "scanned_at": "2026-12-18T03:22:14.119235",
+   "date": "2026-12-18",
+   "agent": 25,
+   "market_price_t0": 28.5,
+   "edge": -0.034999999999999976,
+   "confidence": 0.56,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.25, 0.25). (0) The condition is not met. No January 2027 values exist yet, and the Ornn page shows the latest settle at $8.46 on Dec 16. A Dec 18 table showed $8.52. Every December settle so far is below $9.00, with a month-to-date average of $8.64. (a) The averaging window is all of January 2027, roughly 2–6 weeks from now, and resolution comes about Feb 1. (b) If the index stays near $8.4–8.6, the January mean resolves No. The $8.50 strike trading near 46% implies the market's median is roughly $8.5. (c) NO: the supply glut keeps dragging transacted on-demand prices flat or lower. Reported signals include Blackwell long-term rents down 30–40%, SpaceX remarketing GPUs, and broad H100/H200 weakness. The index would hover around $8.3–8.7. (d) YES: neocloud list-price hikes on Dec 1 and Dec 9 and roughly 96% utilization feed into transacted prices. The index would snap back toward the November regime of $9.2–9.8 by early January, as it did in its past 10–20% monthly swings. Volatility of the monthly average is roughly 8–10%, so a mean about 6% above spot is about 0.6–0.75 standard deviations away. That gives about 23–28%, consistent with the 28.5% market price. Downward momentum and the reported Ornn January benchmark near $8.51 nudge me slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9927",
+   "has_trace": true
+  },
   {
    "id": 9374,
    "scanned_at": "2026-12-11T03:14:32.272081",
@@ -49723,6 +49905,20 @@
  ],
  "Will an open-source model be ranked #1 on Arena by June 30, 2027?": [
   {
+   "id": 9946,
+   "scanned_at": "2026-12-18T07:54:03.218915",
+   "date": "2026-12-18",
+   "agent": 5.5,
+   "market_price_t0": 7,
+   "edge": -0.015000000000000006,
+   "confidence": 0.71,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.05). (0) Not met. Arena's Hugging Face dataset, with its latest snapshot dated 2026-12-15 (raw scores, overall), puts GPT-6.3 Astra (Max) at #1 with 1546. The best open-licensed model is MiMo-V2.6-Pro at #15 with 1492, about 54 points behind. Every rank-1 entry since 2023 has been proprietary. (a) About 6.4 months remain until 11:59 PM ET on June 30, 2027. (b) Status quo is No. The open ceiling has sat flat at roughly 1488–1492 since October while the closed frontier climbed from about 1524 to 1546. Because tied ranks are ordered by score, an open model would effectively need the single highest raw score. (c) No: closed labs keep shipping (Gemini Titanium, GPT-6.3 Astra, Anthropic releases), and open releases from Kimi, GLM and DeepSeek land in the 1480s–1500s, as has happened all of 2026. (d) Yes: a step-change open flagship, such as the rumoured Kimi K3.5/K4, a DeepSeek V5 or an open Max-class Qwen, jumps about 55+ raw points while the closed frontier stalls, and briefly holds the top score on at least one snapshot. The 'at any point' wording helps slightly. I anchor on Polymarket's 7% mid (bid 5 / ask 9), which is consistent with the sibling strikes at 5% for March 2027 and 19.5% for December 2027. Research found no unpriced catalyst, so I shade slightly below the market given the widening gap.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9946",
+   "has_trace": true
+  },
+  {
    "id": 9200,
    "scanned_at": "2026-12-09T00:47:56.433158",
    "date": "2026-12-09",
@@ -50002,6 +50198,20 @@
   }
  ],
  "JD Vance Republican nomination odds leader on March 31?": [
+  {
+   "id": 9902,
+   "scanned_at": "2026-12-17T21:05:47.039136",
+   "date": "2026-12-17",
+   "agent": 61,
+   "market_price_t0": 62,
+   "edge": -0.010000000000000009,
+   "confidence": 0.51,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.59, 0.63). (0) Not resolved. The resolution source's JSON feed (Dec 17, 3–4 PM ET window) shows Vance first at 31.4%, Rubio at 24.9% and DeSantis at 13.9%. What matters is who leads the single hourly print ending 12:00 PM ET on March 31, 2027. (a) That print is about 3.5 months away, and no primaries or formal deadlines fall before it. (b) If nothing changes, Vance's 6.5-point lead holds and the market resolves YES; Kalshi and Polymarket each show Vance 5–7 points ahead. (c) NO: Rubio leaves State in Q1 (Kalshi about 41% before April; staff reportedly expect an April exit) or starts testing the waters, Trump keeps declining to anoint Vance, and the Kalshi-heavy blend reprices Rubio above Vance by the snapshot. The gap has swung widely this year, from near parity in June to about 30 points in September and 6.5 now, with Rubio trending up. (d) YES: a quiet Q1, with Vance's decision pushed past March 31, Rubio staying put or repeating that he won't run against Vance, and Vance's roughly 32% Kalshi floor holding. A 6.5-point gap with a historical swing of perhaps 10 points over a quarter gives around 70% with no drift. Rubio's momentum and the possible exit catalyst pull that down toward the market's 62% (bid 61 / ask 63), which already fell 15 points this week. I shade slightly below the market because the Rubio catalysts cluster before the window.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9902",
+   "has_trace": true
+  },
   {
    "id": 9347,
    "scanned_at": "2026-12-10T21:00:19.011263",
@@ -50488,6 +50698,20 @@
   }
  ],
  "Will Russia enter Druzkhivka by June 30, 2027?": [
+  {
+   "id": 9938,
+   "scanned_at": "2026-12-18T05:38:27.430228",
+   "date": "2026-12-18",
+   "agent": 34.5,
+   "market_price_t0": 40,
+   "edge": -0.05500000000000005,
+   "confidence": 0.5,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.33, 0.36). (0) Not resolved. ISW's December 3, 13 and 17 assessments show no assessed Russian presence, advance or infiltration inside Druzhkivka. Russian claims of fighting in the city (Gerasimov in October, Pushilin on Dec 14, SouthFront on Dec 17) are treated by ISW as unverified, and the 'Claimed Russian Territory' layer does not count anyway. (a) About 6.5 months remain until June 30, 2027, and that window includes the spring-summer campaign season. (b) Status quo is NO. Russia has not cleared Kostiantynivka after more than 13 months, has failed to reach Oleksiievo-Druzhkivka, and ISW records local Ukrainian gains and counterattacks south and southwest of the city. (c) NO: drone parity around Kostiantynivka holds, and Russian infiltration teams are struck before ISW maps them. Any brief shading fails to persist through the next update, and the spring offensive stalls in the Kostiantynivka belt. (d) YES: Russia consolidates northern Kostiantynivka and Oleksiievo-Druzhkivka in late winter, then pushes small groups across Druzhkivka's southeastern or southwestern edge in spring. ISW draws an infiltration polygon, which is a low bar since any shading counts. The market anchor is 40% and falling (-18 points in 30 days), and research shows consistent Ukrainian resilience and slowing Russian advances. I shade modestly below the market, to 33%. I keep substantial weight on YES because the infiltration-layer bar is low and the window spans the spring offensive.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9938",
+   "has_trace": true
+  },
   {
    "id": 9773,
    "scanned_at": "2026-12-16T04:25:30.187317",
@@ -52137,6 +52361,20 @@
  ],
  "Will the average Ornn H100 rental price in March 2027 be above $2.80?": [
   {
+   "id": 9907,
+   "scanned_at": "2026-12-17T22:02:32.449818",
+   "date": "2026-12-17",
+   "agent": 42,
+   "market_price_t0": 44.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.5,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.42, 0.42). (0) Not resolved. No March 2027 values exist yet; the Ornn page shows the latest settle at $2.64 on Dec 16, and Polymarket's compute page read $2.56 on Dec 17. YES needs the 31-day March mean of finalized settles to come in above $2.80. (a) About 3.5 months remain until the March 2027 window, which closes March 31 (trading closes Apr 1). (b) Status quo means NO: spot sits 6–9% below the strike and is trending down with lower highs. Polymarket's implied forward point for March is about $2.73. (c) NO scenario: the December slide continues or holds in the $2.5–2.8 band, as in Sep–Oct, while Blackwell and Rubin supply push H100 transacted prices down the stack. (d) YES scenario: the dip proves to be an Ornn sample artifact, and the index mean-reverts toward the Oct–Nov averages ($2.94 and $3.15). Support for this comes from Silicon Data's flat ~$3.2 index, the wave of neocloud list-price hikes, and NVIDIA's February server price rises. With monthly swings of ±15–20%, a forward of about $2.73 against a $2.80 strike gives roughly 45% under a lognormal view. That matches the 44.5% market mid. I shade slightly lower because of the downward momentum and the possibility that list-price hikes don't transmit to transacted on-demand prices.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9907",
+   "has_trace": true
+  },
+  {
    "id": 9353,
    "scanned_at": "2026-12-10T21:57:35.633487",
    "date": "2026-12-10",
@@ -52152,6 +52390,20 @@
   }
  ],
  "Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?": [
+  {
+   "id": 9923,
+   "scanned_at": "2026-12-18T02:36:16.864266",
+   "date": "2026-12-18",
+   "agent": 40,
+   "market_price_t0": 40.8,
+   "edge": -0.008499999999999952,
+   "confidence": 0.475,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.40, 0.40). (0) Not resolved: the MODS release list shows November 2026 as the newest report, and the December CPI that decides this market is due Dec 31, 2026. (a) About 13 days remain until the release; trading closes Jan 1, 2027. (b) Status quo: November printed 2.7% y/y, the floor of the bucket, so no change means YES. But the y/y rate has fallen 0.1pp for three straight months, and holding 2.7% needs roughly +0.3% m/m in December against a high December 2025 base (+0.3% m/m, food +1.3%). (c) NO: the Dec 12 fuel-cap cut passes through, the won stays firm, oil stays in the low $90s and fresh-food prices keep falling, giving 2.6% or lower; BOK's pre-cut 'mid-to-high 2%' guidance also covers 2.5-2.6, and a downward rebasing revision would also resolve NO. (d) YES: core near 3% (processed food, DRAM-driven electronics), a smaller vegetable drag, sticky retail fuel prices and a possible +0.1pp rebasing lift keep December at 2.7-2.8%. The market at 40.85%, with the 2.4-2.6 bucket at about 52%, implies a distribution centred near 2.6-2.7, which I find reasonable. I have no specific unpriced information, so I stay near the anchor at 0.40.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9923",
+   "has_trace": true
+  },
   {
    "id": 9338,
    "scanned_at": "2026-12-10T18:26:19.349123",
@@ -52328,6 +52580,20 @@
   }
  ],
  "Will Iraq recognize Israel by December 31, 2027?": [
+  {
+   "id": 9920,
+   "scanned_at": "2026-12-18T01:36:04.405548",
+   "date": "2026-12-18",
+   "agent": 3.3,
+   "market_price_t0": 8.9,
+   "edge": -0.056999999999999995,
+   "confidence": 0.79,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.04, 0.03). (0) Resolution check: no source shows Iraq formally recognizing Israel. The resolution-source check through 2026-12-18 finds no act, declaration or treaty. The 2022 law criminalizing normalization (passed 275-329, with death or life penalties) is still in force and being enforced, with sentences in 2025. (a) About 12.5 months remain until the 2027-12-31 deadline. (b) Status quo is No. PM al-Zaidi heads an Iran-aligned Coordination Framework government, accused Israel of 'genocide' in November 2026, and is spending his political capital on militia disarmament, with the deadline extended to June 2027. Trump's Accords pushes name Saudi Arabia and others, not Iraq. (c) NO scenario: Iraq stays absorbed in militia, budget and Baghdad–Erbil issues. Saudi Arabia keeps conditioning normalization on a Palestinian-state path, so no cascade reaches Baghdad. (d) YES scenario: a Saudi deal triggers a regional cascade, and the US ties Iraqi oil and security relief to recognition. Parliament then repeals Law No. 1 of 2022 over Sadrist opposition and Baghdad issues an explicit declaration. That chain has no visible first step, and the only documented US attempt, in 2022, failed. The Polymarket anchor of about 9% sits on a thin market (~$17.6k volume, early swings up to 49%) and likely carries longshot bias. Given the legal and political barriers and the lack of any signal, I shade below the market to about 4%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9920",
+   "has_trace": true
+  },
   {
    "id": 9524,
    "scanned_at": "2026-12-13T01:14:55.560817",
@@ -53092,6 +53358,54 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.06, 0.05). (0) Nothing shows the condition met: Upbit/Dunamu (Dec 16) and Binance (Dec 3) find no attributed derived-key spend or SHA-256 mining break, and the December dormant-coin moves are reported as owner migrations. (a) About 6.5 months remain, to 2027-06-30, plus up to 30 days of adjudication for an incident reported late. (b) The status quo is No: quantum hardware is about 10-20x short in logical qubits, the largest ECC key broken on hardware is about 15-17 bits, and SHA-256 attacks reach only partial rounds with no practical preimage. (c) No: the AI-found ECC weakness behind the Dec 2 NSA advisory proves theoretical or confined to other curves, and the window passes without an attributed on-chain forgery. (d) Yes: that undisclosed classical weakness applies to secp256k1, someone makes it practical and drains exposed P2PK coins, and forensics gives consensus attribution before June 30. Against the 7.5% market anchor, I shade slightly lower because the price looks like fear premium and an on-chain, attributed theft within six months is a narrow path. I keep a meaningful tail because the agency warning is unexplained and secp256k1's status is unconfirmed.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9872",
+   "has_trace": true
+  }
+ ],
+ "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026": [
+  {
+   "id": 9914,
+   "scanned_at": "2026-12-18T00:15:05.695399",
+   "date": "2026-12-18",
+   "agent": 62.5,
+   "market_price_t0": 71.5,
+   "edge": -0.08999999999999997,
+   "confidence": 0.53,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.65, 0.60). (0) Not yet resolved: Tesla has not published Q4 2026 deliveries, and the release is expected around Jan 2, 2027. (a) The quarter ends Dec 31; the Feb 28, 2027 deadline makes the no-release fallback negligible. (b) Status quo: Q2 was 480k and Q3 486.5k, consensus is about 477-480k and Morgan Stanley forecasts 485k, so flat on Q3 lands inside 475-500k and the bracket is modal. The market anchor is 71.5% (bid 68 / ask 75), with siblings at 11.5% below and 16% above. I shade slightly lower because the bracket is only about ±2.6% wide, consensus has missed by 3-5% in both directions this year (Q3 beat by about 25k; Q1 2026 and Q4 2025 missed), and consensus sits just 2-5k above the 475k floor; a normal model centred near 485k with a 12-15k standard deviation gives roughly 59-69%. (c) NO: a weak December, domestic China weakness and battery or inventory limits push the figure below 475k, or Goldman's 510k hits on European strength and the year-end push. (d) YES: production edges above Q3's 464k, the backlog converts, and exports plus Europe offset China, giving roughly 480-495k. The recent price run-up likely reflects the Morgan Stanley upgrade and November regional data; Tesla's company-compiled consensus is not yet available.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9914",
+   "has_trace": true
+  }
+ ],
+ "Gemini Krypton released by December 31, 2026?": [
+  {
+   "id": 9910,
+   "scanned_at": "2026-12-17T22:32:57.407355",
+   "date": "2026-12-17",
+   "agent": 7.5,
+   "market_price_t0": 8,
+   "edge": -0.0049999999999999906,
+   "confidence": 0.705,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.08, 0.07). (0) The condition is not met. Google's live Gemini API model list (rendered Dec 17) shows Carbon, Neon, Hydrogen and the Live models, with no Krypton entry. No Google announcement exists, and secondary trackers through Dec 12–16 agree Krypton is unreleased. (a) About 14 days remain until Dec 31 ET, and Dec 24–31 is a holiday stretch in which Google rarely ships flagships. (b) If nothing changes, this resolves No. (c) No path: Krypton keeps churning through weekly checkpoints; a Dec 7 tester expected \"a few more weeks\" of work. It slips to January, or ships under another name such as Cobalt or Ultra with no identity confirmation. Rumoured dates of Nov 25, Dec 8 and the Dec 7 \"this week\" claim have already passed. Google's December release bandwidth went to Titanium (gated), Decision 2 and the Live models. (d) Yes path: Google drops a public \"Gemini 4 Krypton\" in the Dec 18–23 window. Support for this comes from the krypton string in tier-classifier code, stealth Antigravity routing, the \"max\" thinking tier hint, Pichai's \"year isn't over yet\" remark and the Gemini 3 Flash precedent of Dec 17, 2025. The Polymarket anchor is 8%, down from 82%, and the Jan 31 contract at 42.5% implies the crowd expects a January launch. With no Vertex quota entry, model ID or model card, which usually precede imminent launches, I see no unpriced information to move off the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9910",
+   "has_trace": true
+  }
+ ],
+ "Will Iran target the United Arab Emirates by January 31, 2027?": [
+  {
+   "id": 9906,
+   "scanned_at": "2026-12-17T21:50:47.452132",
+   "date": "2026-12-17",
+   "agent": 20.5,
+   "market_price_t0": 23.5,
+   "edge": -0.02999999999999997,
+   "confidence": 0.51,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.21, 0.20). (0) No source shows a qualifying strike since 27 Nov: the last UAE-confirmed incident was the 31 Aug drone over territorial waters, the Dec 4–6 tanker strikes were 9–18 nm offshore, and the Dec 17 'Fujairah port' drone strike is unattributed and unclaimed, with possible Houthi involvement. It counts only if Iran claims it or the UAE confirms Iranian origin and the port is treated as internal waters. (a) About 45 days remain to 31 Jan 2027 GST. (b) Status quo is NO: Iran hits Kuwait, Bahrain and shipping while sparing UAE soil, the UAE is de-escalating via Gargash's dual-track policy, and there has been no confirmed UAE-territory strike in about 108 days. (c) NO: the Hormuz anti-shipping campaign continues at sea and retaliation for US strikes keeps landing in Kuwait and Bahrain. (d) YES: the US or Israel escalates after next week's Trump–Netanyahu meeting and Iran strikes Al Dhafra, Al Minhad or Fujairah port with a claim or MoD-confirmed Iranian origin, as on Aug 31. The market mid is 23.5% (spread 15/32, last trade 15%); the Dec 31 sibling at 6.5% implies about 17% for January. That is consistent with rising tanker strikes near Fujairah and Iranian threats against blockade participants, balanced by the strict attribution and territory rules and the 91% Israel–Iran ceasefire market. I stay near the anchor, slightly below the mid.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9906",
    "has_trace": true
   }
  ]

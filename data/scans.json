@@ -23992,7 +23992,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-18T19:45:07.922Z",
+  "last_sync": "2026-12-19T09:12:01.458Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -28707,6 +28707,20 @@
  ],
  "Anthropic lab leak by June 30, 2027?": [
   {
+   "id": 9987,
+   "scanned_at": "2026-12-19T01:41:46.590381",
+   "date": "2026-12-19",
+   "agent": 3,
+   "market_price_t0": 7.5,
+   "edge": -0.045,
+   "confidence": 0.6699999999999999,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.03, 0.03). (0) The condition is not met. The resolution-source sweep through Dec 14 and the research through Dec 18 found no reported pathogen escape from Anthropic's wet lab. The only Anthropic 'escape' stories are about AI agents breaking out of software sandboxes, which do not count under these rules. (a) About 6.4 months remain, until June 30, 2027 at 11:59 PM ET. (b) If nothing changes, the market resolves No. (c) The likely No path: a small BSL-1/2 lab that, by Anthropic's own account (TechCrunch, Sep 23), handles no human-infecting pathogens keeps working with phage and E. coli. At worst any minor spill stays internal or goes unreported. (d) A Yes would need a real containment failure, such as a release or contamination at the facility, followed by disclosure through a whistleblower, regulator or IPO-related filing. Credible outlets would then have to describe it as a confirmed escape before June 30. The market sits at 7.5% (bid 7%, ask 8%), but the base rates point much lower. Publicly reported pathogen escapes run about 0.7 a year worldwide, mostly from large high-volume labs. The infection rate in select-agent labs is about 0.2% per lab-year. That is the gap the market hasn't priced: long-dated tail contracts on Polymarket carry a premium for tying up capital on the No side. Even so, I keep some weight on lab expansion (the possible Mission District site), on the lab's opacity, and on a loose resolution that treats a phage release or BSL-2 exposure as an 'escape'. I land near 3%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9987",
+   "has_trace": true
+  },
+  {
    "id": 9663,
    "scanned_at": "2026-12-14T17:43:19.747006",
    "date": "2026-12-14",
@@ -33018,6 +33032,20 @@
   }
  ],
  "Will Texas enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 9993,
+   "scanned_at": "2026-12-19T03:42:45.386294",
+   "date": "2026-12-19",
+   "agent": 15.5,
+   "market_price_t0": 21.5,
+   "edge": -0.06,
+   "confidence": 0.56,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.16, 0.15). (0) Nothing has been enacted. Texas Legislature Online shows SB 296 only filed (11/09/2026), and HB 1273 is prefiled. Abbott's grid and permit pauses were executive and do not count. (a) About 12 months remain: the Jan 12 to May 31, 2027 regular session plus possible 30-day special sessions called by Gov.-elect Hinojosa. (b) Status quo is No. The bipartisan consensus is tax-exemption repeal (non-qualifying), and the other filed bills (SB 32 PUC permits, SB 34 county zoning, cost allocation) are conditions-based. ERCOT's Dec 10 audit cleared 344 projects, pointing to admission rather than prohibition. (c) No: the 19-12 Republican Senate, which gates the floor at exactly the 19-vote three-fifths threshold and is moving to curb Lt. Gov. Goodwin, blocks a Democratic-branded ban. Leaders settle for tax repeal and guardrails, or a pause conditioned on agency rulemaking, which fails the criteria. (d) Yes: the Democratic House passes SB 296 or HB 1273. Hinojosa uses vetoes, the budget and repeated special sessions to force Senate Republicans, already exposed to voter backlash, into a time-limited default pause for facilities of 100 MW or more, which she signs. Market anchor is 21.5%. The base rate (no state statutory moratorium yet enacted), no Senate GOP endorsement, and strict drafting rules justify shading down slightly. The Democratic House, a governor who will sign and the special-session option keep it well above token.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9993",
+   "has_trace": true
+  },
   {
    "id": 9449,
    "scanned_at": "2026-12-12T03:01:30.148299",
@@ -37589,6 +37617,20 @@
  ],
  "Zelenskyy out as Ukraine president by June 30, 2027?": [
   {
+   "id": 9990,
+   "scanned_at": "2026-12-19T02:49:15.365043",
+   "date": "2026-12-19",
+   "agent": 10,
+   "market_price_t0": 12.5,
+   "edge": -0.024999999999999994,
+   "confidence": 0.61,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.11, 0.09). (0) The condition has not been met. Reuters (Dec 18, 2026) and the presidential site still show Zelenskyy as President. His Dec 15 offer to step down depends on Russia ending the war and giving security guarantees, so it is not an announced resignation. (a) About 6.4 months remain, to June 30, 2027 at 11:59 PM ET. (b) If nothing changes, the answer is No. Martial law runs to Jan 29, 2027 and is likely to be extended to late April and then late July, which keeps elections legally barred; the Rada backs him and the Kremlin has not engaged with the offer. (c) No path: talks after New Year stall again, martial law keeps getting renewed, and Zelenskyy stays in office through June. (d) Yes path: a US-brokered framework deal or a long ceasefire in Q1–Q2 2027 that meets Putin's 'legitimacy' demand. Zelenskyy would then announce he is leaving, which counts immediately under this contract's wording. Trump's pressure and Zaluzhnyi's apparent move toward a run make this somewhat more plausible. Smaller tail risks are death, incapacity or a coup. Related markets put a ceasefire by June 30 at about 22% and an election called by then at about 22%. Even then, a ceasefire does not necessarily bring an announced exit, and he might run and win. That places Yes somewhere around 8–13%. I stay close to the 12.5% market anchor, which has been falling, and shade slightly lower given the stalled talks and the status quo's strength.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9990",
+   "has_trace": true
+  },
+  {
    "id": 9573,
    "scanned_at": "2026-12-13T15:01:22.389244",
    "date": "2026-12-13",
@@ -37704,6 +37746,20 @@
   }
  ],
  "Will the US economy be in a soft landing at the end of 2026?": [
+  {
+   "id": 9976,
+   "scanned_at": "2026-12-18T23:05:25.792368",
+   "date": "2026-12-18",
+   "agent": 84,
+   "market_price_t0": 86.6,
+   "edge": -0.025500000000000078,
+   "confidence": 0.64,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.84, 0.84). (0) Not resolved: the latest BLS data (Nov 2026) show U-3 at 4.0% and CPI-U at 3.7% year over year before seasonal adjustment, which is Overheating if it stood; the December prints are due Jan 8 and Jan 13, before the Jan 31 fallback. (a) About four weeks remain. (b) Unemployment is about 1 point below 5.0% with claims at 57-year lows, so the outcome hinges on December CPI below 3.5%, which needs the index below about 335.23, a decline of roughly 0.24% or more from November. (c) NO: oil rebounds after the Dec 17 tanker attacks or core CPI surprises high again, so December falls only 0.15-0.2% and prints 3.5%, resolving Overheating. (d) YES: gasoline averaging about $3.40 in December against about $3.80 in November plus the usual December seasonal drag gives a decline near 0.3% and a print of about 3.3-3.4%, matching the Cleveland Fed nowcast of 3.44%, Kalshi's 3.3% median (about 9-13% on 3.5%+), ISI's 3.3% and Kiplinger's 3.2%. I anchor on Polymarket's 86.5% and shade slightly down for the thin cushion, the autumn upside nowcast misses, and the conflicting Public.com ladder.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9976",
+   "has_trace": true
+  },
   {
    "id": 9433,
    "scanned_at": "2026-12-11T23:00:04.339277",
@@ -40333,6 +40389,20 @@
  ],
  "Houthis capture Taiz city by December 31?": [
   {
+   "id": 9989,
+   "scanned_at": "2026-12-19T02:41:49.084292",
+   "date": "2026-12-19",
+   "agent": 9.5,
+   "market_price_t0": 13.5,
+   "edge": -0.04000000000000001,
+   "confidence": 0.62,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.09, 0.10). (0) Not met. As of Dec 18–19, Arab News, Asharq Al-Awsat, Al Jazeera, Crisis Group and Wikipedia all describe Taiz city, including the Al-Qahira Castle area, as government-held and besieged. No credible report or video shows Houthi control of the castle. (a) About 12 days remain until Dec 31, 11:59 PM ET, plus a 3-day grace period that only applies to uncertain timing. (b) Status quo, besieged but government-held, resolves NO. The criteria explicitly exclude siege, encirclement, infiltration and capture claims. (c) NO scenario: the Houthi offensive that began Dec 10 keeps grinding on the outer Sabr villages (Al-Awat, al-Shaqab, Kahlan). Coalition air power (54 strikes in one day) and the cohesive Taiz defenders hold the old-city line under the castle through year-end, possibly helped by diplomatic pressure. (d) YES scenario: the Houthis consolidate the al-Arous heights on Jabal Sabr, and ammunition-starved defenders on the Sabr front break. Houthi fighters then descend the northern slope to the castle and film it in a sudden collapse, much like the fast coastal collapse in September. The market sits at 13.5%, and the January-31 market at 33% implies a meaningful near-term hazard. However, after nine days of assault the Houthis have taken only outlying villages, the castle sits behind the unbroken Sabr line, and the resolution bar requires clearly evidenced, uncontested control. I therefore shade modestly below market, to about 9%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9989",
+   "has_trace": true
+  },
+  {
    "id": 9714,
    "scanned_at": "2026-12-15T11:33:05.168225",
    "date": "2026-12-15",
@@ -41094,6 +41164,20 @@
   }
  ],
  "Will Russia capture all of Chasiv Yar by December 31?": [
+  {
+   "id": 10010,
+   "scanned_at": "2026-12-19T08:14:56.593069",
+   "date": "2026-12-19",
+   "agent": 26,
+   "market_price_t0": 34,
+   "edge": -0.08000000000000002,
+   "confidence": 0.4,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.25, 0.27). (0) Resolution check: no source shows the condition met. The ISW storymap would not render. ISW's December 8–18 texts mention only infiltration and repelled assaults west of Chasiv Yar, plus Ukrainian gains in the Chasiv Yar–Kostyantynivka pocket. None says ISW assesses the whole municipality as Russian-held. For YES, ISW would have to shade the remaining unshaded pocket as Assessed Russian Advances or Controlled Terrain, and the shading would have to survive the next daily update. (a) About 12 days remain, effectively 10–11 once the persistence rule and possible holiday skip days are counted. (b) Status quo is NO: ISW has not shaded the full town in about 32 months of fighting, and every earlier Polymarket Chasiv Yar capture market resolved NO. (c) NO scenario: Christmas-period tempo drops, Ukrainian local counterattacks west of the town continue (milbloggers concede villages retaken), and ISW leaves the southwestern remnant unshaded or marks it only as infiltration, which does not qualify. (d) YES scenario: the remnant is only a tiny southwestern sliver, ISW geolocates a Russian presence there or Ukraine withdraws, and the border-tolerance clause covers the rest. The market sits at 34% mid after a +20 point move in 7 days, which may reflect traders watching the live map. I cannot see the map to confirm or refute that. Given no corroborating text and the strong base rate, I shade below the market to about 25%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10010",
+   "has_trace": true
+  },
   {
    "id": 9830,
    "scanned_at": "2026-12-16T22:34:27.271209",
@@ -43547,6 +43631,20 @@
  ],
  "Will David Lisnard win the 2027 French presidential election?": [
   {
+   "id": 9998,
+   "scanned_at": "2026-12-19T04:42:36.893886",
+   "date": "2026-12-19",
+   "agent": 30,
+   "market_price_t0": 32,
+   "edge": -0.020500000000000018,
+   "confidence": 0.5349999999999999,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.29, 0.31). (0) Nothing is resolved. The first round is on 18 April 2027 and the runoff on 2 May, and the Interior Ministry has no results. Lisnard still has to reach the runoff and then win it.\n(a) About four months remain to the first round and about 4.5 months to the runoff.\n(b) The status quo is No. Lisnard averages about 15.8% in the first round against Mélenchon's 17.4% for the second slot in the 7-pollster average, and Le Pen leads at about 31%. A Lisnard runoff (Polymarket's qualifier market has it at about 54%) is roughly a coin flip.\n(c) NO: a right/centre field that stays split, plus the usual fade of a surging challenger (Philippe rose and collapsed the same way), lets Mélenchon take second place. Alternatively Lisnard qualifies but loses to Le Pen; her lead over him in runoff polls is about 51–49 on average, and Ifop has had it at 53–47.\n(d) YES: Retailleau and Attal drop out or the January primary consolidates behind him, he reaches about 20–22% and passes Mélenchon, and he wins the runoff on left-wing anti-RN transfers. Odoxa, Elabe and OpinionWay show him at 50.5–53%, and a Cour de cassation ruling against Le Pen in early April would help.\nChaining roughly 0.50–0.54 for qualifying with about 0.55 for winning the runoff gives about 0.28–0.30. That is close to the 32% market anchor; I shade slightly lower for the volatility of surging candidates and his support being soft (58% of his potential voters could change their mind).",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9998",
+   "has_trace": true
+  },
+  {
    "id": 9575,
    "scanned_at": "2026-12-13T15:46:15.689561",
    "date": "2026-12-13",
@@ -43960,6 +44058,20 @@
   }
  ],
  "Syrian troops enter Yemen by December 31, 2026?": [
+  {
+   "id": 9982,
+   "scanned_at": "2026-12-19T00:41:42.489354",
+   "date": "2026-12-19",
+   "agent": 6.5,
+   "market_price_t0": 9.5,
+   "edge": -0.03,
+   "confidence": 0.705,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.07). (0) Resolution check: no source shows the condition met. Syria's government, the primary resolution source, denied on Nov 9 (SANA) having any troops in Yemen or near-term plans to send them. The only confirmed Syrian casualties (Dec 3) were on Saudi soil. The claims of Syrian personnel inside Yemen come from anonymous Yemeni sources (AFP, Nov 7) and a partisan outlet (The Cradle, Dec 16), and another Yemeni defence ministry source contradicted them. (a) About 12 days remain until Dec 31, plus a possible 3-day grace period if the timing is unclear. (b) If nothing changes, the market resolves No: the Dec 14–16 signals are a reconnaissance visit by about 60 commanders and joint training in Saudi Arabia, with the destination 'yet to be decided.' (c) No scenario: Syrian units stay in Saudi Arabia for training and border roles, Damascus keeps denying, and the alleged Aden and Hadhramaut trainers are never confirmed by AP, Reuters or AFP as regular army. (d) Yes scenario: escalating Saudi–Houthi fighting and Saudi pressure prompt a rapid announced deployment, or a credible outlet confirms Syrian army drone teams operating in Aden before the deadline. I anchor on the Polymarket mid of 9.5%, which has fallen 14.5 points over 30 days. I shade slightly lower because the deadline is tight, a reconnaissance visit normally precedes any troop movement, and the 'established' standard is strict. I keep some mass for a sudden confirmation or a lenient reading of consensus reporting.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9982",
+   "has_trace": true
+  },
   {
    "id": 9677,
    "scanned_at": "2026-12-14T23:07:38.420870",
@@ -48041,6 +48153,20 @@
  ],
  "Will USD be between 3.0M and 3.5M Iranian rials on December 31?": [
   {
+   "id": 9994,
+   "scanned_at": "2026-12-19T03:44:02.450331",
+   "date": "2026-12-19",
+   "agent": 41.5,
+   "market_price_t0": 47.5,
+   "edge": -0.06,
+   "confidence": 0.525,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.41, 0.42). (0) Not resolved: Bonbast latest reads are 288,200 toman on 18 Dec (archive) and about 290,800 on today's homepage, i.e. about 2.88–2.91M rials, roughly 3% below the 3.0M floor. (a) 12 days remain until the 31 Dec Bonbast print, finalized when the 1 Jan figure is released. (b) Status quo resolves No into the 2.5–3.0M bracket: the rate has consolidated at 2.86–2.95M for two weeks, flat week on week. (c) No: central-bank intervention keeps capping moves (it pulled 303.9k back to 296.7k in early December and banned USDT–rial trading), and de-escalation headlines help the rate drift sideways. (d) Yes: a new sanctions or exchange-channel shock like late November (2.9M to 3.04M in 4 days), or the secular trend continuing (+7% over 30 days, +83% over 6 months), needing only about +3%; the blockade, halted oil exports and 88% inflation support it, and the 3.5M ceiling is remote. Daily volatility of about 1.3% gives roughly 4% over the window; with modest drift, a move of 3.1% or more on the specific day is about 35–45%. The anchor is the 47.5% market (sibling brackets imply about 49% for 3.0M+); I shade slightly below it for the flat tape and demonstrated central-bank capping.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9994",
+   "has_trace": true
+  },
+  {
    "id": 9825,
    "scanned_at": "2026-12-16T20:50:37.199445",
    "date": "2026-12-16",
@@ -49633,6 +49759,20 @@
  ],
  "Will the average Ornn H200 rental price in January 2027 be above $6.00?": [
   {
+   "id": 10000,
+   "scanned_at": "2026-12-19T05:03:11.026645",
+   "date": "2026-12-19",
+   "agent": 21,
+   "market_price_t0": 24.5,
+   "edge": -0.034999999999999976,
+   "confidence": 0.53,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.20, 0.22). (0) Not resolved: no January 2027 settles yet; the latest settle is $4.95 on Dec 17, a 3-month low after a 24% weekly fall. (a) About 13 days until January begins; resolution averages all 31 January daily settles. (b) Status quo near $5 gives a January mean about $1 below the strike, so NO. (c) NO: Hopper softness persists (parallel H100 slide, neocloud discounting, market medians $4.6–5.0) and even a partial rebound leaves the mean under $6. (d) YES: the volatile index reverts toward its $6.14 median, as in the +23% late-November swing, and January averages $6–7. Anchor is Polymarket at 24.5%, with the forward curve at about $5.28 and the sibling ladder at 39.5% (>$5.50) and 14.5% (>$6.50). A spread of roughly ±$0.75 around $5.3 gives about 18–22%. I shade slightly below the market given the broad downtrend and no smoothing in the index.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10000",
+   "has_trace": true
+  },
+  {
    "id": 9453,
    "scanned_at": "2026-12-12T03:57:26.911505",
    "date": "2026-12-12",
@@ -51135,6 +51275,20 @@
  ],
  "Cloudflare warning revealed as an elliptic-curve weakness by March 31?": [
   {
+   "id": 9981,
+   "scanned_at": "2026-12-19T00:37:17.428648",
+   "date": "2026-12-19",
+   "agent": 61.5,
+   "market_price_t0": 66.5,
+   "edge": -0.050000000000000044,
+   "confidence": 0.485,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.60, 0.63). (0) No qualifying confirmation exists yet: the NYT's ECC report is a single anonymous-source report, and the labs and Cloudflare have named no algorithm. (a) About 3.5 months remain, to Mar 31, 2027. (b) The status quo is No, because the labs are coordinating secrecy with the NSA and Prince has been silent on the briefing's content. (c) No if secrecy holds, the six-month-plus demonstration timeline pushes disclosure past the deadline, or the confirmed weakness covers only nonstandard curves. (d) Yes if the Chrome P-256 cutoff, Cloudflare's reissue deadline or public pressure forces a lab or Cloudflare statement naming ECC, or if independent outlets confirm the NYT report. The circumstantial case for ECC is strong (NSA curve exclusions, P-256 distrust, classical framing, Mozilla and Huang), so I stay near the 66.5% anchor but shade down for disclosure-timing and qualification risk.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9981",
+   "has_trace": true
+  },
+  {
    "id": 9438,
    "scanned_at": "2026-12-12T00:30:51.101333",
    "date": "2026-12-12",
@@ -51982,6 +52136,20 @@
   }
  ],
  "US-Iran Nuclear Deal by December 31, 2027?": [
+  {
+   "id": 10003,
+   "scanned_at": "2026-12-19T06:10:43.974452",
+   "date": "2026-12-19",
+   "agent": 22.5,
+   "market_price_t0": 30,
+   "edge": -0.07499999999999998,
+   "confidence": 0.5,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.22, 0.23). (0) Resolution check: no source shows a qualifying instrument. The June 17 Islamabad MOU was signed but deferred its nuclear terms to a \"mechanism to be mutually agreed,\" which these rules exclude under clauses (i)–(iii). It also predates market creation and reportedly expired on Aug 17. (a) About 12.5 months remain until 11:59 PM ET on Dec 31, 2027. (b) The status quo is No. The US blockade continues and Hormuz is closed. Araghchi said on Dec 17–18 that there is \"no serious negotiation process.\" Eslami said Mojtaba Khamenei has not authorized nuclear talks, Trump says the US \"does not need a deal,\" and Rubio restated zero enrichment on Dec 9. (c) No scenario: talks stay frozen over Iran's 7+ preconditions, or war resumes. Alternatively, mediators produce another Hormuz-for-blockade interim memorandum whose nuclear clauses again defer to follow-on talks and so fail the strict test. (d) Yes scenario: oil exports at zero force Tehran's hand, and Qatar and Pakistan broker a two-stage deal in 2027. Trump accepts a fixed-term moratorium instead of zero enrichment, as in the spring drafts with 12–20 year moratoria and stockpile transfer abroad. The final text, signed by both presidents as in June, includes a firm down-blend or export obligation. Anchor: Polymarket is at 30%, down from 50% a month ago. Kalshi's comparable markets imply roughly 10–15%, though their definitions differ. 2026 showed markets repeatedly over-pricing near-misses, and the 2013–15 precedent took about 20 months. I shade below the market to about 22%, keeping real weight on the long window and Trump's deal-seeking.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10003",
+   "has_trace": true
+  },
   {
    "id": 9694,
    "scanned_at": "2026-12-15T04:19:55.915988",
@@ -53450,6 +53618,22 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.27, 0.26). (0) Not yet resolved. The SDNY page shows only the plea release, and all coverage is from before or during the hearing; no source shows the sentence imposed. The live Polymarket mid of 28% (bid 25%, ask 31%) and the 25–40 year bracket at 52.5% also show the outcome is not yet known. (a) Sentencing is scheduled for today, 2026-12-18 at 11am ET, well before the 2027-06-30 deadline. Timing risk is minimal because no adjournment motion appears on the docket. (b) The status quo anchor is the advisory range of 292–365 months, about 24–30 years. Both probation and the government's own calculation give this range, and probation recommended the top of it, not life. (c) NO: Judge Garnett sentences within or near the range, for example 30 years. That is the appeal-safe choice, and it fits her strict-law approach on the death-penalty ruling, the defense mitigation, the apology letter, and the pending state case, which can add time. (d) YES: Garnett accepts the government's terrorism-like, deterrence and copycat arguments plus the family's statements, and varies upward about 20 years to life on either stalking count. The guideline commentary, which treats life as appropriate for premeditated murder, gives her a basis. I anchor on the market's 27–28% and find no specific unpriced information to move far from it. The market's 22-point drop likely reflects probation's recommendation stopping at 30 years.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/9964",
+   "has_trace": true
+  }
+ ],
+ "Serbia blames Russia for arms factory explosion by June 30, 2027?": [
+  {
+   "id": 9997,
+   "scanned_at": "2026-12-19T04:23:38.291083",
+   "date": "2026-12-19",
+   "agent": 13,
+   "market_price_t0": 22,
+   "edge": -0.09,
+   "confidence": 0.575,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.13, 0.13). (0) Nothing qualifies yet. The resolution-source read of srbija.gov.rs (Dec 17–18) and media through Dec 19 show only 'sabotage not ruled out' language from Gašić and Čupić, which the rules explicitly exclude. The military intelligence agency (VBA) director told MPs his agency has no information pointing to sabotage or outside actors. (a) About 6.5 months remain, to June 30, 2027. (b) If nothing changes, the market resolves NO. The organised-crime prosecutors' investigation only began on-site work on Dec 17, and accident and negligence explanations are well documented: storage overcapacity, prior warnings, and the ministry and director blaming each other. (c) NO path: forensics are inconclusive or point to negligence, charges are brought under general-safety offences, and the caretaker or Student List government, which says it won't sanction Russia and wants gas ties, avoids naming Moscow. (d) YES path: camera servers or forensics identify a perpetrator, arrests link to a Russian handler such as the GRU-trained attaché Krasiy, and prosecutors file charges alleging Russian-service direction or a new government states it flatly. The market sits at 22% (bid 20 / ask 24), down from 50% on thin volume of about $15k. I shade below it. The reference class is unfavourable: firm attributions in Europe came from Russia-hostile governments after arrests, and most incidents never received one. Serbia also has a record of avoiding blaming Russia, as in the April 2026 pipeline case. The bar requires unhedged language or charges, and the cause may never be established.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/9997",
    "has_trace": true
   }
  ]

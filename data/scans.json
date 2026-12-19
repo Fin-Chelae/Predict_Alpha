@@ -9711,6 +9711,20 @@
  ],
  "Will Bola Tinubu win the 2027 Nigerian Presidential Election?": [
   {
+   "id": 10013,
+   "scanned_at": "2026-12-19T10:06:33.983098",
+   "date": "2026-12-19",
+   "agent": 85,
+   "market_price_t0": 84,
+   "edge": 0.010000000000000009,
+   "confidence": 0.62,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.85, 0.85). (0) Not resolved. INEC shows no results, and the presidential vote is still set for 16 Jan 2027. Tinubu must be declared winner, with any runoff included, by 31 Oct 2027. (a) That leaves about four weeks to the vote. A first-round declaration should follow within days, and the rules allow until Oct 2027, so the 17 Jan trading close is not binding. (b) Status quo: a split opposition stays on the ballot, because the withdrawal deadline passed on 18 Oct; Obi, Atiku and Makinde all remain listed. Tinubu also has 31–33 governors behind him, including endorsements from Soludo, Adeleke and the defected Kano governor. That points to a plurality win clearing 25% in 24+ units, in line with the 774 Elections poll (Tinubu ahead, 28 of 37 units) and the 2023 pattern. (c) NO path: he falls short of 25% in a few swing units such as Kano, Anambra, Plateau and Lagos-area margins, forcing a runoff. A consolidated opposition then wins the runoff, or a late 4 Jan consensus endorsement transfers enough votes to Obi. SBM's Obi-led polls are a weaker, unweighted version of this risk. (d) YES path: the vote goes ahead with the opposition still split, INEC declares Tinubu within days, and the Supreme Court upholds the result, as it has never overturned a presidential result. I anchor on the Polymarket mid of 84%. The 30-day rise of 13.5 points reflects the confirmed failure of consolidation and the legal trouble around Atiku's ADC nomination. I find nothing new that the market has missed, so I stay close at 85%, with residual risk from a runoff, postponement turmoil, or the Oct-2027 'Other' clause.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10013",
+   "has_trace": true
+  },
+  {
    "id": 9474,
    "scanned_at": "2026-12-12T10:01:13.375322",
    "date": "2026-12-12",
@@ -23992,7 +24006,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-19T09:12:01.458Z",
+  "last_sync": "2026-12-19T19:06:36.456Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -42441,6 +42455,20 @@
  ],
  "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?": [
   {
+   "id": 10027,
+   "scanned_at": "2026-12-19T14:51:19.804100",
+   "date": "2026-12-19",
+   "agent": 61.5,
+   "market_price_t0": 58.5,
+   "edge": 0.030000000000000027,
+   "confidence": 0.525,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.61, 0.62). (0) Not resolved: the Fed's Open Market page and FRED show the upper bound at 4.25% after the Dec 9 hike, and the March 16-17, 2027 statement has not been issued. (a) About three months remain, with the Dec 30 minutes, the Jan 8 jobs report, Jan 13 CPI, the Jan 26-27 FOMC and February data still to come. (b) Status quo is no change, which resolves NO, but the Fed is mid-hiking cycle: the median dot implies two more 2027 hikes, 8 of 18 see three, and speakers are hawkish. Polymarket prices 58.5% for a 25 bp hike against 36.5% no change; Kalshi's same question was about 57%. Decomposing the Dec 18 FedWatch figures (85% Jan hike, 95.5% any hike by March, 59% at least 50bp by March) implies roughly 68-70% for a March hike, but futures carry a hawkish term premium and data can shift over three months, so I move only modestly above the market. (c) NO: a January hike followed by an 'every other meeting' March pause, or softening inflation that ends the cycle early; a 50bp March move (about 1%) or a cut (about 5%) also resolves NO. (d) YES: sticky inflation (core PCE 3.3%, Brent above $90) leads to back-to-back January and March hikes as JPM, BofA and Deutsche expect, or a January skip followed by a March hike as in the Bloomberg survey base case.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10027",
+   "has_trace": true
+  },
+  {
    "id": 9487,
    "scanned_at": "2026-12-12T14:46:36.165649",
    "date": "2026-12-12",
@@ -49291,6 +49319,20 @@
  ],
  "Will the average Ornn B300 rental price in March 2027 be above $12.00?": [
   {
+   "id": 10018,
+   "scanned_at": "2026-12-19T12:25:26.415969",
+   "date": "2026-12-19",
+   "agent": 19.5,
+   "market_price_t0": 23.5,
+   "edge": -0.03999999999999998,
+   "confidence": 0.555,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.19, 0.20). (0) Not resolved. No March 2027 settles exist yet. Ornn's page shows the OCPI-B300 at $10.21 on Dec 18, with December averaging $10.61 so far, after $11.46 in November and $12.29 in October. (a) About 3.5 months remain before the March 1–31 averaging window closes, and resolution is due in early April 2027. (b) If nothing changes, the March average lands near $10.2, well below $12, so the status quo is NO. The Polymarket-implied curve puts March near $10.23, with an interquartile range of $8.86–$11.88, so $12 sits above the 75th percentile. (c) NO path: resold capacity linked to Chinese buyers, freed H200 leases arriving in early 2027, Rubin supply, and buyers shifting to short-term deals keep executed on-demand B300 trades at $9.5–11. (d) YES path: list-price increases at CoreWeave, Crusoe and Modal, tight CoWoS supply, and Q1 short-term demand blocks pull executed trades back toward October's $12–14 range, holding above $12 for most of March. That needs roughly a 17.5% rise, sustained for the month. The market sits at 23.5% and has fallen 27 points in 30 days, which matches a downward-revised curve. Given the index's momentum and the supply-side headwinds, I shade slightly below the market. I keep a fat tail because the index is volatile (a $9.70–$14.23 range in three months) and other trackers such as Silicon Data and list prices diverge upward.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10018",
+   "has_trace": true
+  },
+  {
    "id": 9480,
    "scanned_at": "2026-12-12T12:22:31.565485",
    "date": "2026-12-12",
@@ -52541,6 +52583,20 @@
  ],
  "Will the average Ornn H100 rental price in January 2027 be above $2.90?": [
   {
+   "id": 10021,
+   "scanned_at": "2026-12-19T12:54:50.003637",
+   "date": "2026-12-19",
+   "agent": 18,
+   "market_price_t0": 19.5,
+   "edge": -0.015000000000000013,
+   "confidence": 0.6,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.17, 0.19). (0) Not resolved. Ornn's page (data.ornn.com, read Dec 18) has no January 2027 values yet. The latest settle is $2.52, December to date averages $2.84, November averaged $3.15 and October $2.94. (a) About 13 days remain until January starts, and the resolution window is all 31 January settles, ending Jan 31. (b) Status quo: if the index stays near $2.52–2.65, the January mean lands well below $2.90 and the market resolves No. Polymarket's implied curve puts January at about $2.62–2.64, and the sibling ladder ($2.80 at 32.5%, $3.00 at 14.5%) implies a median near $2.65. (c) NO scenario: the oversupply narrative (unsold servers, Blackwell spot cuts) keeps executed H100 trades in the $2.4–2.8 range through January, matching the Akash bids near $2.73. (d) YES scenario: Ornn snaps back toward Silicon Data's flat $3.19 reading, as it did after October's $2.46 low and the $2.78 print in November. It would need to regain about $3.0+ by early January and hold, perhaps helped by a post-holiday demand pickup. The index's high volatility and those quick past rebounds make this a real tail, but no catalyst has been identified. I anchor on the 19.5% market and shade slightly lower, because the trend is down and the market's curve has repeatedly over-forecast this index.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10021",
+   "has_trace": true
+  },
+  {
    "id": 9356,
    "scanned_at": "2026-12-10T23:30:11.255602",
    "date": "2026-12-10",
@@ -52648,6 +52704,20 @@
   }
  ],
  "Will Anthropic (ANT) Q4 revenue be above $23B?": [
+  {
+   "id": 10024,
+   "scanned_at": "2026-12-19T13:40:10.824276",
+   "date": "2026-12-19",
+   "agent": 14.5,
+   "market_price_t0": 18,
+   "edge": -0.034999999999999976,
+   "confidence": 0.6,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.16, 0.13). (0) Not resolved: Q4 ends Dec 31, 2026, no earnings date is set, and the latest reported figure is Q3 revenue of $16.956B (S-1/A). (a) Results likely come Feb–Mar 2027, with an Apr 30, 2027 outer cutoff for earnings materials. (b) Status quo: consensus is ~$20.7–21.8B (TIKR full-year implied ~$20.7B Dec 17; Bloomberg ~$21.8B; S&P ~$21.46B), all below $23B; the Oct 31 $81B run-rate implies only ~$20.3B per quarter, so $23B needs ~$92B average annualized pace and ~36% QoQ growth after Q3 slowed to 47% and the filing warned growth will slow. (c) NO: run-rate grows ~10%/month as GF Securities' $89.1B suggests, SemiAnalysis's ~5% holiday drag holds, and Q4 prints ~$21–22B in line with consensus. (d) YES: the unverified $89–91B end-November run rate, $110B year-end target, and cloud-credit pull-forward lead to a December spike and a 5–7% beat over consensus. The Polymarket ladder (>22B 46.5%, >22.5B 24.5%, >23B 18%) is coherent, and I shade slightly below 18% for the small technicality risk that Anthropic reports only an annual 10-K without a stated Q4 figure, which resolves No; a quarterly press release is standard, so that risk is small.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10024",
+   "has_trace": true
+  },
   {
    "id": 9456,
    "scanned_at": "2026-12-12T04:43:54.514087",

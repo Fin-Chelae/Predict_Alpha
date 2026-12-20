@@ -24048,7 +24048,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-20T09:21:28.988Z",
+  "last_sync": "2026-12-20T19:19:20.151Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -43771,6 +43771,20 @@
  ],
  "Will David Lisnard win the 2027 French presidential election?": [
   {
+   "id": 10095,
+   "scanned_at": "2026-12-20T15:51:29.674143",
+   "date": "2026-12-20",
+   "agent": 25.5,
+   "market_price_t0": 31.1,
+   "edge": -0.056499999999999995,
+   "confidence": 0.515,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.24, 0.27). (0) Not resolved: the first round is 18 Apr 2027 and the runoff 2 May; no Interior Ministry results exist. (a) About 4 months to round one, about 4.5 months to the runoff. (b) Status quo: Lisnard third at about 15-16% (Le Pen about 31%, Mélenchon about 18%), top two in only about 10% of recent hypotheses, so a NO. (c) NO: the centre-right stays split and Mélenchon, helped by Tondelier's endorsement, holds second; or the surge fades like Zemmour/Pécresse in 2021-22 and he is eliminated in round one. (d) YES: centre-right consolidation (he already leads Macron-2022 and LR-leaning voters) lifts him to about 20%+, past Mélenchon, then he wins a runoff polled at 45-53% vs Le Pen; Le Pen's ineligibility is an extra route. P(runoff) about 35-40% times P(win|runoff) about 55-60% gives about 20-25%; the Polymarket anchor of 31% seems to price momentum generously, so I shade down to 24%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10095",
+   "has_trace": true
+  },
+  {
    "id": 9998,
    "scanned_at": "2026-12-19T04:42:36.893886",
    "date": "2026-12-19",
@@ -43960,6 +43974,20 @@
   }
  ],
  "GPT-7 released by June 30, 2027?": [
+  {
+   "id": 10084,
+   "scanned_at": "2026-12-20T11:52:38.086076",
+   "date": "2026-12-20",
+   "agent": 55.5,
+   "market_price_t0": 62.5,
+   "edge": -0.06999999999999995,
+   "confidence": 0.42,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.55, 0.56). (0) Not resolved. OpenAI's news page and API models page, both read 2026-12-18, show no GPT-7. The flagship is still GPT-6.3 Astra (gpt-6.3-astra). (a) There are about 6.3 months left, to 2027-06-30 at 11:59 PM ET. (b) If the status quo holds, OpenAI keeps shipping GPT-6.x point releases every 3–6 weeks, and none of those count, so the default is NO. (c) NO path: 6.4 and 6.5 ship through spring. Any stronger internal model gets a 6.x label, or launches in stages that do not reach the general public in time. Or GPT-7 repeats the roughly 13-month GPT-5→GPT-6 gap and lands around September–October 2027. The cutoff is only 300 days after GPT-6 Astra. (d) YES path: the unnamed next-generation model, in training since August 28 and described as 'significantly more capable than GPT-6 Astra', finishes post-training and ships as GPT-7 in Q2 2027. Altman's 12-11 'actual GPT-7' remark suggests the name is being held for that model, and OpenAI has gone from 'upcoming' to launch in about 16 days before. The Polymarket anchor is 62.5% and rose 22 points in 30 days, possibly reflecting recent signals. Volume is thin, though, at about $26K. Every tracker I found centres on H2 2027, and Pluralsight calls Q2 an optimistic floor. The sibling Dec-31 market at 88.5% is consistent with a fairly late modal date. I shade below the market to about 55%, because the 'shortest prior gap' base rate and the naming risk are not obviously priced into a thin, momentum-driven move.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10084",
+   "has_trace": true
+  },
   {
    "id": 9564,
    "scanned_at": "2026-12-13T11:49:52.381944",
@@ -47669,6 +47697,20 @@
  ],
  "Will South African inflation be greater than 5.0% in 2026?": [
   {
+   "id": 10088,
+   "scanned_at": "2026-12-20T12:44:54.831620",
+   "date": "2026-12-20",
+   "agent": 9.5,
+   "market_price_t0": 7.6,
+   "edge": 0.019000000000000003,
+   "confidence": 0.64,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.10, 0.09). (0) Not yet met: Stats SA's latest print is November at 5.4%, which is not the resolving month. December 2026 CPI is due 20 Jan 2027. (a) About one month remains, and the December price-collection window is essentially complete. (b) A flat index (109.0 vs the 103.6 base) would give about 5.2% (YES), but the record R3.52/l petrol cut on 2 Dec falls fully in the December window. At about 3.8% weight and an 11.6% fall, petrol subtracts roughly 0.4-0.45pp from the index. NO needs only about -0.2% m/m (index 108.8 or lower), and non-fuel prices typically rise 0.1-0.2% in December, so the expected m/m is about -0.3% and the print near 4.9%. (c) NO: full pass-through, seasonal hotel and bus spikes ease, and producer prices (-0.2% m/m in November) stay soft, giving 4.7-5.0% as Investec (4.7%), Anchor's Ntuli (4.9%) and the SARB (5.0%) expect. (d) YES: firm core and services plus municipal tariff hikes, with November's 109.0 rounded up from near 109.05, leave m/m at only about -0.1% and a 5.1% print, matching PSG's Els. Weighing a market anchor of 7.6% against forecasts that straddle the line but mostly sit on the NO side, I land slightly above the market at about 10% YES. Index levels come from secondary aggregators, so I keep modest weight on YES.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10088",
+   "has_trace": true
+  },
+  {
    "id": 9567,
    "scanned_at": "2026-12-13T12:39:35.228617",
    "date": "2026-12-13",
@@ -49865,6 +49907,20 @@
  ],
  "Will the average Ornn H200 rental price in June 2027 be above $6.00?": [
   {
+   "id": 10080,
+   "scanned_at": "2026-12-20T09:37:42.233942",
+   "date": "2026-12-20",
+   "agent": 25,
+   "market_price_t0": 27,
+   "edge": -0.020000000000000018,
+   "confidence": 0.525,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.25, 0.25). (0) Not resolved. No June 2027 values exist on data.ornn.com, and the latest settle is $5.00 on Dec 19, 2026, below the $6.00 strike. (a) About 5.5 months remain before June 2027. The outcome is the mean of the 30 June daily settles, and resolution comes in early July 2027. (b) Status quo: if the index stays near today's $5.00, or drifts down with Hopper depreciation and the Blackwell/Rubin ramp, the June average lands well under $6 and the market resolves NO. (c) NO scenario: the December fall toward the neocloud median of about $5.00 (per Thunder Compute and GetDeploying) holds. Rubin and Blackwell supply plus discounted sublets keep H200 on-demand prices at $4–5.5 through mid-2027. (d) YES scenario: the index mean-reverts to its October–November level (averages $5.92 and $6.70), driven by list-price increases (Crusoe +26%), tight HBM supply and rising server costs. That would need a sustained rebound of about 20% throughout June. The Polymarket anchor is 27%, a mid with a tight bid/ask of 26–28%, and it has fallen sharply with spot. That level is consistent with the sibling June ladder (above $4 at about 68%, above $8 at about 15%) and with the index's high volatility, about ±$0.8 per month in the monthly average. I shade slightly below the market for the backwardated forward curve, the downward momentum, and a fallback that would lean NO because alternative trackers sit below $6.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10080",
+   "has_trace": true
+  },
+  {
    "id": 9557,
    "scanned_at": "2026-12-13T09:31:15.871566",
    "date": "2026-12-13",
@@ -50042,6 +50098,20 @@
   }
  ],
  "Will the average Ornn H100 rental price in June 2027 be above $3.80?": [
+  {
+   "id": 10104,
+   "scanned_at": "2026-12-20T19:03:31.920242",
+   "date": "2026-12-20",
+   "agent": 15.5,
+   "market_price_t0": 20.5,
+   "edge": -0.04999999999999999,
+   "confidence": 0.575,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.15, 0.16). (0) Not resolved: Ornn's page shows the OCPI-H100 at $2.62 on Dec 19, 2026, and no June 2027 values exist. (a) About six months until the June 1–30, 2027 averaging window. (b) Status quo is NO: spot is about $2.6, the Polymarket forward curve implies about $2.74 for June 2027, the highest monthly average in the public window is $3.15, and the highest daily print since September is $3.53. (c) NO: 2027 capacity additions and a Blackwell glut keep H100 on-demand rents at $2.5–3.2, consistent with the reported supply overhang and flat-to-down forecasts. (d) YES: an HBM and server price squeeze plus sold-out fleets re-tighten the market, executed prices follow the rising list prices, and the index repeats its 2026 near-doubling to hold above $3.80 for all of June. Given the index's very high realized volatility, a tail of roughly 15–25% is plausible, so the 20.5% market price is defensible. I shade it down to 15% because of the downward momentum (the market is down 30 points in 30 days), the absence of any forecast above $3.2, and the need for a sustained new all-time-high regime.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10104",
+   "has_trace": true
+  },
   {
    "id": 9586,
    "scanned_at": "2026-12-13T19:00:28.529384",
@@ -53904,6 +53974,22 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.06, 0.06). (0) Not resolved. Credible reporting through Dec 18–19 shows Eisenkot sworn in on Dec 10 and still in office, with no resignation statement, no no-confidence motion filed and no alternative-government deal. (a) About 3.4 months remain until Mar 31, 2027. (b) If nothing changes, he stays PM and the market resolves No. The budget deadlines (table by Mar 6, pass by May 8) mostly fall after the close. Even a failure would only trigger automatic dissolution, which the rules exclude, and he would continue as caretaker. (c) No path: the coalition survives the winter on early wins and UTJ's slow penalty ladder, while Netanyahu's rallies and recruiting of defectors fail to produce 61 MKs for a named alternative government. Netanyahu's bloc without UTJ is roughly 46 seats. (d) Yes path: UTJ plus several Yashar rebels defect and back a constructive no-confidence vote for a Netanyahu-led or Likud-led government by March. Alternatively, a Likud rebellion (Barkat) produces a unity or rotation deal in which Eisenkot announces a handover within 18 months. A resignation or a removal by operation of law would also count, but both are very unlikely. Even an early dissolution leads to an election after the window, so only a fast constructive vote or a voluntary deal works. I anchor on Polymarket's 7.5% mid, which is consistent with the June/Sept/Dec 2027 ladder at 13.5%, 23% and 30.5%. I shade slightly lower because the research shows the main pressure points fall after March 31 or lead only to dissolution, which does not count.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10041",
+   "has_trace": true
+  }
+ ],
+ "Will Anthropic (ANT) Q1 revenue be above $23B?": [
+  {
+   "id": 10091,
+   "scanned_at": "2026-12-20T13:30:09.425996",
+   "date": "2026-12-20",
+   "agent": 83.5,
+   "market_price_t0": 86.5,
+   "edge": -0.030000000000000027,
+   "confidence": 0.61,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.82, 0.85). (0) Not resolved. The quarter ending March 31, 2027 has not begun, and Anthropic has reported nothing beyond Q3 2026 revenue of $16.96B (S-1/A and prospectus). (a) About 3.3 months remain in the quarter. The first 10-Q is due around May 17, 2027, and the rules allow reporting until June 30, 2027, so a late filing is a small tail risk. (b) Status quo: the $81B run-rate at end-October is about $20B a quarter. The sibling Q4 markets imply a Q4 median of about $22B, and the sibling Q1 strikes ($25B at 66%) imply a Q1 median around $26B. Clearing $23B needs only about 5–10% sequential growth from a Q4 that should land at $21–22B, consistent with FY2027 consensus of about $130B. (c) NO scenario: compute is gated, revenue is usage-based, and the model-pretraining delay removes the usual release spikes. Policy-violator customers (5–7% of revenue) get cut off and pricing pressure rises. Q4 comes in near $19–20B, as in the unconfirmed $19.3B report, and Q1 stays flat at $20–22.5B. A Q1 release missing a 'Revenue' line or filed after June 30 would also resolve NO. (d) YES scenario: run-rate keeps growing 4–6% a month through Q1 as new TPU capacity arrives. Q1 average run-rate of about $95–100B gives roughly $24–25B of GAAP revenue. I anchor on the 86.5% market price and shade a few points lower. Growth has decelerated sharply (47% QoQ, with shrinking dollar adds), Q1 is two days shorter than Q4, and the delay plus the customer cutoffs make a near-flat quarter plausible. That outcome would land close to the threshold.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10091",
    "has_trace": true
   }
  ]

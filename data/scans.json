@@ -505,6 +505,20 @@
  ],
  "Will Javier Milei win the 2027 Argentina presidential election?": [
   {
+   "id": 10132,
+   "scanned_at": "2026-12-21T06:59:34.671640",
+   "date": "2026-12-21",
+   "agent": 51.5,
+   "market_price_t0": 54.5,
+   "edge": -0.030000000000000027,
+   "confidence": 0.44,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.52, 0.51). (0) Not resolved. The CNE and DINE pages show no 2027 results. The general election is on 24 Oct 2027, with a likely runoff on 21 Nov 2027.\n(a) About 10 months remain to the first round and 11 to the runoff. Candidate lists close in mid-August 2027.\n(b) Status quo: Milei is the declared incumbent. He leads most first-round polls at 32–41%, which falls short of the 45% (or 40% plus a 10-point lead) needed to win outright, so a runoff is likely. December runoff polls against Kicillof are essentially tied: Proyección 41.5–41.3, Explanans 44.4–43.5, Haime 44.9–40.2.\n(c) NO scenario: the recession continues (negative Q1 and Q2 GDP, 7.9% unemployment), approval stays near 35% with about 60% disapproval, and Peronism unites behind Kicillof. Left and Massa voters then consolidate in the runoff and beat Milei narrowly.\n(d) YES scenario: disinflation continues (1.5% in November, the lowest of 2026) and growth recovers in 2027. LLA–PRO, possibly with Bullrich on the ticket, unifies the right. Peronism splits because there is no PASO to settle its internal fight, with Cristina Kirchner holding veto power. Milei then wins the runoff, consistent with his history of beating the polls in 2023 and 2025.\nAnchor: Polymarket is at 54.5%, up 11 points in 30 days after the PASO suspension. Kalshi's same question reportedly sits at about 54–57%, though that snapshot is undated. Incumbents who sought re-election won 2 of 3, but the economic fundamentals are weak. I shade slightly below the market because the runoff polls lean toward a tie or a slight opposition lead and the recent price momentum may be overreacting.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10132",
+   "has_trace": true
+  },
+  {
    "id": 10061,
    "scanned_at": "2026-12-20T03:48:02.726752",
    "date": "2026-12-20",
@@ -1276,6 +1290,20 @@
   }
  ],
  "Will CATL be removed from Chinese Military Companies list by June 30, 2027?": [
+  {
+   "id": 10121,
+   "scanned_at": "2026-12-21T02:53:18.574753",
+   "date": "2026-12-21",
+   "agent": 14.5,
+   "market_price_t0": 12.5,
+   "edge": 0.020000000000000018,
+   "confidence": 0.55,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.15, 0.14). (0) Not resolved. The June 10, 2026 Federal Register list includes CATL. The only removal notices since then are for WuXi AppTec (Nov 10) and Novogene (Dec 16), and neither mentions CATL. CATL sued DoD in D.D.C. on Dec 17, 2026 (1:26-cv-04456); no injunction or delisting has followed.\n(a) About 6.3 months remain until June 30, 2027.\n(b) If nothing changes, CATL stays listed and the market resolves No.\n(c) No path: DoD defends a high-profile listing based on MIIT/SASAC affiliation, as it did with DJI and Hesai. Alternatively it re-papers the record with notice, or the case simply runs past June 2027 without a PI. Congressional pressure (Moolenaar's bill, the battery Section 232 probe) also makes a voluntary concession on the world's largest battery maker costly.\n(d) Yes path: DoD decides the Hesai due-process defect taints CATL's June 2026 re-designation and issues a Novogene-style \"without prejudice\" removal within weeks to months. Other routes are a fast PI that DoD complies with by delisting, as with WuXi, or a Trump–Xi trade concession.\nAnchor: the market sits at 12.5% and barely moved on news of the lawsuit. The Novogene precedent and the June 2027 procurement deadline add modest upside. CATL's political salience and the lack of any court action keep me only slightly above the market, at about 15%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10121",
+   "has_trace": true
+  },
   {
    "id": 9609,
    "scanned_at": "2026-12-14T02:13:05.692460",
@@ -24048,7 +24076,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-20T19:19:20.151Z",
+  "last_sync": "2026-12-21T10:32:29.120Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -31211,6 +31239,20 @@
  ],
  "Will David Lisnard advance to the second round of the next French presidential election?": [
   {
+   "id": 10130,
+   "scanned_at": "2026-12-21T06:17:40.803540",
+   "date": "2026-12-21",
+   "agent": 46,
+   "market_price_t0": 45.8,
+   "edge": 0.0025000000000000022,
+   "confidence": 0.46499999999999997,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.46, 0.46). (0) Nothing is resolved. The first round is on 18 April 2027 and the Interior Ministry has published no results. Lisnard still has to win 500 valid sponsorships by about 12 March and then finish in the top two. (a) That leaves about four months. (b) On today's status quo, with the right and centre still split, Lisnard is a close third. His poll average is about 15.5–16% against Mélenchon's 17.7%, while Le Pen is near-certain to take first place. In Ifop's broad-field scenario Mélenchon qualifies 19 to 17. (c) NO path: Philippe, Retailleau and Attal stay in the race. The left keeps consolidating behind Mélenchon after the withdrawals of Tondelier and Pigasse. Lisnard's surge then fades as Zemmour's did in 2021, when he peaked near 17% in the autumn and finished around 7%. (d) YES path: the right and centre consolidate around him through Larcher's push or Retailleau's \"one candidate\" line, and Philippe keeps sliding. Lisnard is the only right/centre candidate who looks competitive against Le Pen, which gives voters a reason to rally to him. Ifop and Elabe both show him beating Mélenchon at 21–23% when he is the single right/centre candidate. CEVIPOF shows he is still pulling voters from Philippe and Retailleau, whose combined pool is about 10–15 points. I anchor on Polymarket's 45.75%. Lisnard's momentum and runoff appeal are roughly offset by the fragility of late surges, the left's consolidation, and a small risk on sponsorships. I therefore stay very close to the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10130",
+   "has_trace": true
+  },
+  {
    "id": 10057,
    "scanned_at": "2026-12-20T02:47:44.367519",
    "date": "2026-12-20",
@@ -32548,6 +32590,20 @@
   }
  ],
  "Will Louisiana enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 10119,
+   "scanned_at": "2026-12-21T01:52:34.009715",
+   "date": "2026-12-21",
+   "agent": 5,
+   "market_price_t0": 9.5,
+   "edge": -0.045,
+   "confidence": 0.665,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.06, 0.04). (0) Not met: official and tracker sources show no statewide statutory moratorium enacted, filed or prefiled as of Dec 21, 2026. The only moratoria are local (New Orleans, Ascension Parish), and Landry's EO 26-058 is an executive order; neither qualifies. (a) About 12 months remain, but the only scheduled legislative window is the Apr 12–Jun 10, 2027 regular session, plus a possible Jul 20 veto session and any special session the governor chooses to call. (b) Status quo is No: Louisiana's governor, PSC and Republican leadership are firmly pro-buildout. The PSC approved seven gas plants for Meta's Hyperion campus on Dec 16, and Landry said 'we don't need a moratorium.' (c) No path: 2027 is an odd-year fiscal session. Under the Senate bulletin, a non-fiscal moratorium needs a two-thirds vote just to be considered. Ratepayer complaints from Republicans like Johnson and Hensgens point toward conditional or regulatory bills, which the 'prohibited by default' criterion excludes. Even in states that tried in 2026, roughly 0 of 16+ enacted a statutory statewide moratorium. (d) Yes path: a post-Hyperion bipartisan backlash ahead of the fall 2027 elections produces a grandfathered pause on new data centers of 100 MW or more, with a fiscal hook or a two-thirds suspension, and the governor signs it or a veto is overridden. Nothing currently supports this. The market's 9.5% (trending down) looks somewhat rich given the procedural barriers, so I shade below it to about 6%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10119",
+   "has_trace": true
+  },
   {
    "id": 9785,
    "scanned_at": "2026-12-16T07:31:40.873192",
@@ -45595,6 +45651,20 @@
  ],
  "Will Teddy Riner be on the ballot for the 2027 French presidential election?": [
   {
+   "id": 10135,
+   "scanned_at": "2026-12-21T07:50:37.142768",
+   "date": "2026-12-21",
+   "agent": 11.5,
+   "market_price_t0": 12.8,
+   "edge": -0.013000000000000012,
+   "confidence": 0.585,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.12, 0.11). (0) Not resolved. The Conseil constitutionnel homepage shows no candidate list as of 21 Dec 2026. Sponsorship collection has not opened, and Riner has 0 validated sponsorships.\n(a) About four months remain. Collection runs from late January or early February to 12 Mar 2027, the list is due by about 26 Mar, and the first round is 18 Apr.\n(b) If nothing changes, the answer is No. Riner has only about 100 claimed, unverified promises (late November) against 500 filed forms from at least 30 départements.\n(c) NO path: polls stay near 1% and approval keeps falling (Odoxa 20%, down 7 points). Mayors fear a public, irrevocable signature. Fresh defections or the drop-out rumours (the sibling Polymarket market prices a drop-out by Feb 28 at about 44%) leave him short or out of the race.\n(d) YES path: the Macron/Horizons-linked operators around his campaign activate centrist mayors. Overseas officials from Guadeloupe and Martinique contribute up to the 50-per-territory cap. The new online FranceConnect filing eases signing, and his name recognition carries him over 500 in the roughly five-week window.\nThe rebuild after the early-December crisis (new director, HQ, trips to Toulouse and Épernay) keeps YES alive. Still, independent outsiders without an elected-official network usually fail this filter, and his trajectory is negative.\nI anchor on the Polymarket mid of 12.8% and see no unpriced information strong enough to move far from it, so I hold at about 12%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10135",
+   "has_trace": true
+  },
+  {
    "id": 9633,
    "scanned_at": "2026-12-14T07:48:13.898813",
    "date": "2026-12-14",
@@ -51421,6 +51491,20 @@
  ],
  "P vs BQP not solved by end of 2027?": [
   {
+   "id": 10116,
+   "scanned_at": "2026-12-21T00:54:24.782511",
+   "date": "2026-12-21",
+   "agent": 85,
+   "market_price_t0": 81.5,
+   "edge": 0.03500000000000003,
+   "confidence": 0.61,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.86, 0.84). Anchor: Polymarket 81.5% Not solved, with a related 'solved by end of 2027' market at 21.5%. (0) No resolution has occurred. Quanta and the Complexity Zoo show nothing, and the 4 December OpenAI P=BQP rumor was denied by OpenAI staff and discounted by Aaronson. (a) About 12.4 months remain until 31 December 2027. (b) The status quo is 'Not solved': there is no credible preprint or named claimant, and journal timelines (SICOMP/JACM median 6–18 months) make route 1 nearly impossible for a new 2027 proof. (c) For 'Not solved', AI progress continues on relativized, structural and cryptanalytic results, which the rules explicitly exclude. P≠BQP still requires P≠PSPACE-level lower bounds, and P=BQP requires both P=BPP and BPP=BQP; Aaronson is betting against the AI-driven PromiseBPP=PromiseBQP route. (d) For 'Solved', an AI-generated proof is posted, verified quickly (possibly with Lean), and called solved by Quanta plus another listed source before year-end. The environment's rapid AI math progress (VP≠VNP claims, Millennium-problem announcements, P≠NP market at 40%) widens this tail. I go slightly above market because the rumor that drove the price spike is debunked and route 3 demands that sources themselves say 'solved'.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10116",
+   "has_trace": true
+  },
+  {
    "id": 9602,
    "scanned_at": "2026-12-14T00:12:48.113768",
    "date": "2026-12-14",
@@ -52648,6 +52732,20 @@
   }
  ],
  "EU country blames Russia for new sabotage attack by December 31, 2026?": [
+  {
+   "id": 10124,
+   "scanned_at": "2026-12-21T03:53:52.249663",
+   "date": "2026-12-21",
+   "agent": 19,
+   "market_price_t0": 22.5,
+   "edge": -0.035,
+   "confidence": 0.53,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.18, 0.20). (0) No source shows a clearly qualifying attribution yet. Romania's Carfil fire was attributed in October, before the market opened on 19 Nov, so repeating it is a re-attribution. Romania's December items are foiled plots and Black Sea drone strikes, both excluded. Estonia's Threod attribution came around 15–16 Nov, also before market creation. Serbia's blast is outside the EU and rests only on anonymous US sources. (a) About 10 days remain, through 31 Dec, and they include the Christmas and New Year holidays. (b) If nothing changes, this resolves No. (c) NO: no new post-1-Sep attack gets an unhedged, named-official attribution or charges before year-end, and the resolver treats the Polish monument graffiti as vandalism, or as an older attribution, rather than a qualifying attack. (d) YES: there are three routes. The resolver could count Siemoniak's on-record claim that GRU intermediaries directed the November memorial graffiti as a physical attack on property, first attributed about 30 Nov. Estonia could charge someone over the 30 Nov Threod attempt with explicit GRU language. Or a new arson or IED in Poland, the Baltics or Romania could be attributed within days. The market anchor is 22.5% on a wide 15/30 spread, down sharply from 79%. That suggests traders have already weighed the graffiti route and largely discounted it. The sibling January market at 63.5% reflects a meaningful monthly hazard rate, but it carries over only partly to 10 holiday days. I shade slightly below the mid, to 0.18.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10124",
+   "has_trace": true
+  },
   {
    "id": 9835,
    "scanned_at": "2026-12-16T23:41:01.539653",
@@ -53990,6 +54088,22 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.82, 0.85). (0) Not resolved. The quarter ending March 31, 2027 has not begun, and Anthropic has reported nothing beyond Q3 2026 revenue of $16.96B (S-1/A and prospectus). (a) About 3.3 months remain in the quarter. The first 10-Q is due around May 17, 2027, and the rules allow reporting until June 30, 2027, so a late filing is a small tail risk. (b) Status quo: the $81B run-rate at end-October is about $20B a quarter. The sibling Q4 markets imply a Q4 median of about $22B, and the sibling Q1 strikes ($25B at 66%) imply a Q1 median around $26B. Clearing $23B needs only about 5–10% sequential growth from a Q4 that should land at $21–22B, consistent with FY2027 consensus of about $130B. (c) NO scenario: compute is gated, revenue is usage-based, and the model-pretraining delay removes the usual release spikes. Policy-violator customers (5–7% of revenue) get cut off and pricing pressure rises. Q4 comes in near $19–20B, as in the unconfirmed $19.3B report, and Q1 stays flat at $20–22.5B. A Q1 release missing a 'Revenue' line or filed after June 30 would also resolve NO. (d) YES scenario: run-rate keeps growing 4–6% a month through Q1 as new TPU capacity arrives. Q1 average run-rate of about $95–100B gives roughly $24–25B of GAAP revenue. I anchor on the 86.5% market price and shade a few points lower. Growth has decelerated sharply (47% QoQ, with shrinking dollar adds), Q1 is two days shorter than Q4, and the delay plus the customer cutoffs make a near-flat quarter plausible. That outcome would land close to the threshold.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10091",
+   "has_trace": true
+  }
+ ],
+ "Will NVIDIA announce bankruptcy by December 31, 2028?": [
+  {
+   "id": 10138,
+   "scanned_at": "2026-12-21T08:20:32.861654",
+   "date": "2026-12-21",
+   "agent": 2.5,
+   "market_price_t0": 7,
+   "edge": -0.045000000000000005,
+   "confidence": 0.84,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 2 draws (0.03, 0.03). (0) Nothing has resolved yet. NVIDIA's newsroom shows normal operations, and no source reports any bankruptcy statement, restructuring-adviser hire, going-concern language or creditor action. (a) About 24 months remain until the Dec 31, 2028 deadline. (b) If nothing changes, this resolves No. The 10-Q shows about $97.7B of liquid assets against about $33B of unsecured notes with only non-financial covenants, $4.75B of maturities inside the window, Q4 revenue guided at about $130B, AA/Aa1 ratings, and management stating sufficient liquidity for the foreseeable future. (c) The likely path to No: the governance and regulatory turmoil (CEO resignation and return, material weaknesses, SEC/DOJ/Commerce probes, a 50% drawdown) damages the equity but not solvency. Even a sharp AI-capex bust leaves NVIDIA with large cash flow and net cash. (d) A Yes path would need an AI-lab or neocloud default cascade that triggers the $105B SB Energy guarantee and other backstops, plus huge export fines, plus revenue collapsing within 2027-28. The guarantees are capped, mostly phase in from fiscal 2029 or later, and OpenAI is obligated to reimburse NVIDIA, so this is an extreme tail. The market's 7% (bid 6/ask 8, falling from 50%) mostly reflects longshot bias and the cost of locking up capital for two years: holding No earns roughly 7.5% over the period. The same market for 2027 trades at 3.85%. I see no unpriced information pointing to real insolvency risk, so I price well below the market, while keeping a small tail for unknown unknowns such as fraud revelations or a guarantee cascade.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10138",
    "has_trace": true
   }
  ]

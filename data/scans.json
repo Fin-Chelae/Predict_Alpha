@@ -24090,7 +24090,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-22T10:11:45.626Z",
+  "last_sync": "2026-12-22T20:51:09.252Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -38625,6 +38625,20 @@
  ],
  "SpaceX becomes a US mobile carrier by June 30, 2027?": [
   {
+   "id": 10223,
+   "scanned_at": "2026-12-22T13:21:03.968330",
+   "date": "2026-12-22",
+   "agent": 8,
+   "market_price_t0": 17.5,
+   "edge": -0.09499999999999999,
+   "confidence": 0.71,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.08) after one crux research pass. (0) The condition is not met: starlink.com, rendered Dec 22, 2026, shows no consumer plan, price or sign-up, lists T-Mobile as the US partner, and describes native calling as a future service. A Yes needs SpaceX, or a carrier it controls, to be publicly selling an activatable plan with a US number, native voice, SMS and data by June 30, 2027. (a) About 190 days remain. (b) The status quo resolves No: SpaceX's own target, given by Shotwell on Oct 20, is early 2028, V2 Mobile satellites only begin launching in 2027, the ground build starts in 2027, and the EchoStar spectrum transfer is assumed for Nov 30, 2027. (c) NO scenario: Boost talks stall or produce only a minority or branding deal, or a purchase is signed but not closed by June 30, while AT&T, Verizon and T-Mobile keep refusing wholesale access. (d) YES scenario: SpaceX signs for Boost or all of EchoStar in early 2027, clears review quickly and closes by June with Boost plans still on sale, or one host carrier breaks ranks and grants an MVNO. The acquired-carrier clause makes the first route real, and the Kalshi market on SpaceX announcing a major US telecom acquisition before 2028 trades near 48%, but that market has a longer window and appears to turn on announcement rather than closing. The Polymarket mid is 17.5% on a thin, wide 10/25 book and has been falling; I go below it because an 8-K search found no Boost deal, no December progress on the talks was found, and signing, clearing and closing within six months is demanding.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10223",
+   "has_trace": true
+  },
+  {
    "id": 7305,
    "scanned_at": "2026-11-16T00:53:17.337271",
    "date": "2026-11-16",
@@ -45389,6 +45403,20 @@
  ],
  "Will François Hollande be on the ballot for the 2027 French presidential election?": [
   {
+   "id": 10228,
+   "scanned_at": "2026-12-22T14:35:12.735543",
+   "date": "2026-12-22",
+   "agent": 25,
+   "market_price_t0": 31,
+   "edge": -0.06,
+   "confidence": 0.56,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.25). (0) The question is not resolved: the Constitutional Council has published no candidate list, and on 16 December Hollande said he is not a candidate today, with late January as his next checkpoint. For YES he must declare, file 500 sponsorships by about 12 March, and stay in until the list is published around 26 March. (a) About three months remain until the list and under four until the 18 April first round, which may move to 11 April. (b) The status quo resolves NO, since he is undeclared and Glucksmann is the PS-backed primary winner. (c) NO scenario: Glucksmann holds at 11-13% or edges up and keeps collecting endorsements (Cazeneuve on 18 December, plus Faure, Vallaud and Ayrault). Hollande, polling around 8% and at risk of being called a saboteur, then backs him or stays out. (d) YES scenario: Glucksmann stalls far below the 20%+ bar Hollande set, and Hollande declares in late January or February as a broad centre-left candidate with centrist or MoDem goodwill. As a former president and longtime party leader he could probably find 500 signatures. The market anchor is 31%, and thin related markets put an announcement by 28 February at about 45%, which implies meaningful dropout risk after declaring. I shade below the anchor because Glucksmann's polling and endorsements have recently improved, he vows to go 'jusqu'au bout', and 'last resort' candidacies such as Delors's have tended not to materialise. I stay fairly close to the price because Hollande is visibly running a pre-campaign and has deliberately set a condition Glucksmann is unlikely to meet.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10228",
+   "has_trace": true
+  },
+  {
    "id": 7026,
    "scanned_at": "2026-11-12T14:51:19.372690",
    "date": "2026-11-12",
@@ -49967,6 +49995,20 @@
  ],
  "Will the average Ornn B300 rental price in January 2027 be above $12.00?": [
   {
+   "id": 10226,
+   "scanned_at": "2026-12-22T14:06:54.429169",
+   "date": "2026-12-22",
+   "agent": 8.5,
+   "market_price_t0": 12.5,
+   "edge": -0.039999999999999994,
+   "confidence": 0.69,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) The condition is neither met nor impossible: no January 2027 values exist yet, and YES needs the mean of the finalized January daily settles to exceed $12.00. (a) About 10 days remain before the averaging window opens and about 40 days until it ends on January 31. (b) The status quo is NO: Ornn's December 21 settle was $10.09, a 30-day low, December to date averages $10.55, and monthly averages have fallen from $12.29 in October to $11.46 in November. (c) NO scenario: the index stays around $9.50-$11.50 as new supply reaches the short-term market, consistent with SemiAnalysis's reported 10% contract decline and Jefferies' reported December dip. (d) YES scenario: on-demand supply tightens or the transaction mix shifts to pricier providers, lifting the index above $12 by early January and holding it there; the October high of $14.23 and the rebound from $9.70 in November show such moves are possible. A straight-line climb from $10.09 on January 1 would need to end near $13.9, so a late spike would not be enough. Assuming roughly 2.5% daily volatility and an effective horizon of about 20 days, the required 19% rise is about a 1.5-sigma move, or roughly 6-7%, with some added for fat tails and rising list prices. The market anchor is 12.5% (bid 12%, ask 13%) and has been falling; I shade modestly below it because of the latest low, weak momentum and no identified catalyst.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10226",
+   "has_trace": true
+  },
+  {
    "id": 9722,
    "scanned_at": "2026-12-15T14:04:19.217400",
    "date": "2026-12-15",
@@ -51314,6 +51356,20 @@
   }
  ],
  "Will Russia enter Druzkhivka by June 30, 2027?": [
+  {
+   "id": 10221,
+   "scanned_at": "2026-12-22T12:21:04.333603",
+   "date": "2026-12-22",
+   "agent": 39,
+   "market_price_t0": 45.5,
+   "edge": -0.065,
+   "confidence": 0.56,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.39). (0) The condition is not met. ISW's Dec 18 text puts Russian forces at least 10.7 km from Druzhkivka, and the ISW layers queried show no control or advance shading within 9 km of the reference point, only one tiny infiltration polygon of unchecked location. YES still needs qualifying shading inside the municipal boundary that persists through the next update, or actual control under a settlement, by June 30, 2027. (a) About 190 days remain, including the spring 2027 campaigning period that ISW ties to Putin's Donetsk deadline. (b) If nothing changes, the outcome is NO: Kostiantynivka is still contested after about 14 months, ISW says attempts to reach Oleksiievo-Druzhkivka through it have failed, and ISW's net count of 2026 Russian gains is very small. (c) NO scenario: Russia keeps grinding in Kostiantynivka and levelling the line to its west, Ukrainian drones and counterattacks hold Oleksiievo-Druzhkivka, and no shading reaches the city. (d) YES scenario: a spring push gains a foothold in Oleksiievo-Druzhkivka or via Mykolaipillya, and a small infiltration group is geolocated at the city's southern edge; ISW already cited infiltrators on the southeastern side of Oleksiievo-Druzhkivka on Dec 3. The market anchor is 45.5% (bid 44%, ask 47%). I shade below it because the Pokrovsk and Kostiantynivka analogs took 11-12 months from a similar distance during faster advances, the earlier December 2026 contract was heavily overpriced, and the related Kostiantynivka full-capture market is at only 32% for June 30. The low infiltration bar and the chance that the boundary lies well closer than the city centre keep me from going much lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10221",
+   "has_trace": true
+  },
   {
    "id": 9938,
    "scanned_at": "2026-12-18T05:38:27.430228",
@@ -53667,6 +53723,20 @@
  ],
  "Will Google be the best AI lab on January 15, 2027?": [
   {
+   "id": 10244,
+   "scanned_at": "2026-12-22T20:38:47.066476",
+   "date": "2026-12-22",
+   "agent": 18,
+   "market_price_t0": 24,
+   "edge": -0.06,
+   "confidence": 0.6,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.18). (0) Not resolved: the check is at noon ET on January 15, 2027. Arena's own raw (style control off) dataset, published 2026-12-20, has OpenAI's GPT-6.3 Astra (Max) first at 1547.46 and Google's Gemini 4 Carbon second at 1538.69. For YES, Google needs a stronger model released and scored on Arena, or a roughly 9-point relative shift, before the check. (a) About 24 days remain, including the holiday period. (b) If nothing changes, the outcome is NO: Astra has held 1545-1547 over three snapshots, and Carbon has stayed within 1537-1540 since late October, so passive drift is a weak route even though the confidence intervals overlap. (c) NO scenario: Google ships nothing above Carbon's tier by mid-January, or only a lighter model like Helium (1503.9), and OpenAI stays first or Anthropic's newly launched Opus 5.6 takes over. (d) YES scenario: Google announces a Pro-tier model such as the rumoured Krypton in early to mid January, Arena lists it the same day as it did with Carbon and Argon, and it repeats the roughly 9-point Argon-to-Carbon step. The market anchor is 24% (bid 20%, ask 28%) and falling. A sibling market gives 43% for any general-purpose Gemini release by January 15, but an aggregator put Krypton at only about 30% by January 31, and the model would still have to beat Astra and any new Anthropic entry. I estimate about 11-13% from a new flagship plus 5-7% from score drift or re-estimation, which puts me modestly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10244",
+   "has_trace": true
+  },
+  {
    "id": 9741,
    "scanned_at": "2026-12-15T20:33:42.126401",
    "date": "2026-12-15",
@@ -54488,6 +54558,22 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.39) after one crux research pass. (0) The resolving condition is not yet met: the NCHS births page lists no 2026 provisional report. NCHS must still publish it, probably in April 2027, with a total from 3.56M up to but not including 3.59M. (a) About four months remain to the expected release, and just over six to the June 30, 2027 fallback date. (b) On the status quo, ViSER's 12-month general fertility rate fell from 53.2 (Dec 2025) to 52.6 (June 2026) and 52.0 (Oct 2026). Applying 52.0 to the final 2025 base of 3,612,012, with roughly 0.6-0.8% growth in women aged 15-44, gives about 3.55-3.56M. The Census figure of 3.583M births for July 2025-June 2026 fits this denominator growth, but it predates the steeper third-quarter declines. (c) NO scenario: November-December births keep running below 2025, and the provisional report comes in slightly under the eventual final count as it did for 2025, leaving the total around 3.54-3.558M. A result of 3.59M or more looks unlikely. (d) YES scenario: late records lift recent months, denominator growth is near 0.8-0.9%, and November's extra weekday steadies the year-end, putting the total at 3.56-3.57M. The market anchor is 44.5%, with 33.5% on the 3.53-3.56M bracket. I shade below it because the rate arithmetic centres slightly under the 3.56M edge, but only modestly, since traders may be using CDC WONDER counts that this research did not retrieve.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10182",
+   "has_trace": true
+  }
+ ],
+ "Will Pete Hegseth visit Cuba by December 31, 2027?": [
+  {
+   "id": 10219,
+   "scanned_at": "2026-12-22T11:23:54.080685",
+   "date": "2026-12-22",
+   "agent": 7,
+   "market_price_t0": 11,
+   "edge": -0.039999999999999994,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.07). (0) The condition is not met: no source shows Hegseth on Cuban soil outside Guantanamo since the market opened, and his June and August 2026 base visits are excluded. YES still needs a physical visit to Cuba proper by Dec 31, 2027. (a) About 374 days remain. (b) The status quo resolves NO: relations are hostile, Havana says no specific dialogue is under way, and no trip or invitation has been reported. (c) NO scenario: pressure, sanctions or even a limited strike continue without a cooperative government in Havana, or Hegseth leaves office first. Markets put his exit at about 45% by June 30, 2027 and 65% before October 2027. (d) YES scenario: a US operation or negotiated transition succeeds in early 2027, and Hegseth makes an unannounced trip to meet troops or new partners, as he did in Caracas 319 days after Maduro's capture. The market anchor is 11% (bid 10%, ask 12%), on thin volume and after a sharp fall from its opening price. Combining a roughly 39% chance that the regime falls by end-2027 with his tenure risk and the chance he personally visits in time gives about 5-8%. I therefore shade below the market, while allowing for active Pentagon planning, his record of surprise trips and the precedent of CIA Director Ratcliffe's Havana visit.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10219",
    "has_trace": true
   }
  ]

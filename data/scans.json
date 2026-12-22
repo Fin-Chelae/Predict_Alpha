@@ -24090,7 +24090,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-21T22:37:53.867Z",
+  "last_sync": "2026-12-22T10:11:45.626Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -32327,6 +32327,20 @@
  ],
  "Will Oklahoma enact a data center moratorium by December 31, 2027?": [
   {
+   "id": 10193,
+   "scanned_at": "2026-12-22T02:59:53.732595",
+   "date": "2026-12-22",
+   "agent": 5,
+   "market_price_t0": 10.5,
+   "edge": -0.05499999999999999,
+   "confidence": 0.77,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.05). (0) The condition is not met: the Oklahoma Legislature's page shows SB 1488 (the 2026 moratorium bill) never got a committee report or vote, and a tracker dated 17 December 2026 shows no statewide moratorium. YES still needs a qualifying bill to be filed, clear both chambers and become law, or a statewide ballot measure to pass, by 31 December 2027. (a) About 12 months remain, but the only regular session in the window runs from 1 February to 28 May 2027, and no special session call or initiative petition was found. (b) The status quo is NO: Oklahoma has enacted only conditions (HB 2992 cost allocation, SB 259 cooling rules), alongside local pauses that do not count. (c) NO scenario: the Goodwin bill (minority Democrat) and any Sacchieri refile stall in committee, given Senate Pro Tem Paxton's public opposition on property-rights grounds, while leadership passes guardrails, noise rules or a tax-break repeal. (d) YES scenario: strong local backlash and growing Republican cover, such as Hawley's federal bill, push the caucus to pass a one-year pause for large facilities, and Governor-elect Mazzei signs it or lets it become law, despite his stated preference for conditions. The base rate is also poor: no state was found to have enacted a statutory moratorium as of late November, Maine's was vetoed, and New York's was still awaiting action. The market anchor is 10.5% (bid 8%, ask 13%, last trade 9%) and falling; I go below it because of the Senate leader's explicit opposition, the governor-elect's stance and the strict rules that exclude conditional or discretionary measures, while leaving some room for the issue's fast-moving populist politics.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10193",
+   "has_trace": true
+  },
+  {
    "id": 9688,
    "scanned_at": "2026-12-15T02:18:50.416217",
    "date": "2026-12-15",
@@ -32458,6 +32472,20 @@
   }
  ],
  "Will Missouri enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 10189,
+   "scanned_at": "2026-12-22T01:59:51.694411",
+   "date": "2026-12-22",
+   "agent": 9,
+   "market_price_t0": 17.5,
+   "edge": -0.08499999999999999,
+   "confidence": 0.66,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) The condition is not met: the only qualifying vehicle found is SB 73 (Sen. Rook, R), which the Missouri Senate lists as prefiled with no committee, hearing or reported co-sponsor. YES still needs passage by both chambers and enactment by Dec 31, 2027. (a) About 12 months remain, but the practical window is the regular session from early January to May 14, 2027, plus the signing period; a special session is a remote backup and an initiative would normally be voted on in November 2028. (b) If nothing changes the result is NO, since no Missouri data center bill passed in 2026 and trackers show no statewide moratorium statute enacted from 32 bills in 17 states, with Maine's vetoed and New York's pending. (c) NO scenario: lawmakers answer public anger with Gov. Kehoe's guardrails package (water, cooling, noise, NDA and ratepayer rules), which would not qualify, while SB 73 stalls over its 10 MW threshold, its halt to work already under way and the $25B in announced Google and Amazon projects. (d) YES scenario: a narrower pause on new facilities above 100 MW is folded into the data center package, driven by 55% opposition in polling, Rook's primary upset, Hawley's advocacy and Republican midterm losses, and Kehoe accepts it. The market anchor is 17.5%, close to Indiana (18.5%) and Virginia (20.5%) but above Oklahoma (10.5%). I go below it because the governor prefers regulation, prominent House Republicans (Patterson, Byrnes) rejected a statewide pause, and there is effectively one legislative window, but I keep meaningful probability for the unusually strong political momentum.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10189",
+   "has_trace": true
+  },
   {
    "id": 9685,
    "scanned_at": "2026-12-15T01:18:30.008893",
@@ -34496,6 +34524,20 @@
   }
  ],
  "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?": [
+  {
+   "id": 10179,
+   "scanned_at": "2026-12-21T22:57:50.967678",
+   "date": "2026-12-21",
+   "agent": 75,
+   "market_price_t0": 82.5,
+   "edge": -0.07499999999999996,
+   "confidence": 0.62,
+   "category": "Climate and Weather",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.75). (0) Not resolved: CPC's file shows ASO 2.01 and SON 2.15, both below 2.25. Yes still needs OND, NDJ or DJF to first print at 2.25 or higher, with none at 2.5 or higher. (a) The remaining prints are due around Jan 5, Feb 5 and Mar 5, all before the Apr 1, 2027 close. (b) If December and January hold near the current weekly relative Niño 3.4 readings (2.4, 2.5, 2.6), less the recent 0.16-0.24 gap to ERSSTv6, monthly values land near 2.3-2.45. That puts OND and NDJ around 2.23-2.32, modestly favouring the bracket, and CPC's NDJ median of 2.31 agrees. (c) NO scenario: the OISST-ERSST gap persists or widens, falling subsurface heat stops further warming, and December-January averages below about 2.33, leaving the peak at 2.20-2.24. A less likely NO is a surge averaging about 2.7 that takes NDJ to 2.5. (d) YES scenario: December ERSSTv6 comes in near 2.4 and January holds, so OND or NDJ prints at 2.27-2.40. The market anchor is 82.5%, with siblings at about 6% for 2.0-2.25 and 12.5% for 2.5 or above. I shade below it because the 6% for a sub-2.25 stall looks too low: CPC's 25th percentile for NDJ is 2.17, its forecasts have run high this year, and November ERSSTv6 was only 2.09. The latest weekly rise to 2.6 and the market's upward move limit how far I go below the price, and one-decimal versus two-decimal rounding adds some edge risk.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10179",
+   "has_trace": true
+  },
   {
    "id": 9645,
    "scanned_at": "2026-12-14T12:23:56.349629",
@@ -37784,6 +37826,20 @@
   }
  ],
  "Zelenskyy out as Ukraine president by June 30, 2027?": [
+  {
+   "id": 10199,
+   "scanned_at": "2026-12-22T05:02:33.778857",
+   "date": "2026-12-22",
+   "agent": 10,
+   "market_price_t0": 14.5,
+   "edge": -0.044999999999999984,
+   "confidence": 0.68,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.10). (0) The resolving condition is not met: Anadolu's 22 December 2026 report has Zelenskyy acting in office, and his 15 December Reuters offer to quit is conditional on Putin ending the war with security guarantees, so it is not an announced resignation. A Yes still needs an actual departure, or an announced resignation or removal, by June 30, 2027. (a) About 190 days remain. (b) If nothing changes he stays: martial law runs to 29 January 2027 and has been repeatedly extended, elections are barred under it, and he serves until a successor is sworn in. (c) NO scenario: talks after the holidays drag on, Russia keeps pressing for the rest of Donbas (ISW sees serious negotiation as very unlikely before spring 2027), martial law is extended again, and even a spring ceasefire leaves too little time for the roughly six months of preparation plus a 90-day campaign. (d) YES scenario: a US-brokered settlement in the first half of 2027 includes his publicly announced resignation, which counts immediately, or he dies, is incapacitated or leaves in a sudden political crisis. The market anchor is 14.5%, with related markets at about 21% for a ceasefire by June 30 and 25% for an election being called by then. A ceasefire or election call alone would not resolve this Yes, so I estimate about 5-6% for a deal-linked or pressured resignation, 2-3% for death, incapacity or a security shock, and 1-2% for other routes. I shade modestly below the market because the electoral route barely fits the window, removal needs 338 votes with no visible move toward it, and earlier 'Zelenskyy out' windows resolved No, while respecting the unusually strong Trump pressure and his explicit willingness to leave.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10199",
+   "has_trace": true
+  },
   {
    "id": 9990,
    "scanned_at": "2026-12-19T02:49:15.365043",
@@ -48461,6 +48517,20 @@
  ],
  "Will USD be between 3.0M and 3.5M Iranian rials on December 31?": [
   {
+   "id": 10202,
+   "scanned_at": "2026-12-22T06:01:10.626597",
+   "date": "2026-12-22",
+   "agent": 23,
+   "market_price_t0": 31.5,
+   "edge": -0.08499999999999999,
+   "confidence": 0.62,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.23). (0) The condition is neither met nor impossible. Bonbast shows 289,900 toman (2.899M rials) live on Dec 22 and 290,800 on Dec 21, so the Dec 31 print must reach at least 300,000 toman, a rise of about 3.2-3.5%. (a) About nine days remain, with fewer full trading sessions. (b) If nothing changes, the rate stays near 2.90M and this resolves No. (c) No scenario: the dollar stays in the 285,000-295,000 range that has held since about Dec 8, resistance at 295,000 and central bank or police measures cap rallies as they did after the Dec 3 peak of 303,200, and Trump defers any strike decision until the new year. (d) Yes scenario: hawkish signals from the Dec 22 Trump-Eisenkot meeting, further Gulf shipping attacks or an actual strike set off precautionary dollar buying like the +9.8% three-day surge in late November, and the rate holds above 300,000 on Dec 31. Recent daily moves have mostly been under 1%, which implies a nine-day standard deviation of roughly 3-4%. With slight upward drift and a fat right tail from war risk, that gives about a 17-25% chance of finishing above 3.0M, and the 3.5M ceiling is a negligible constraint. The market mid of 31.5% comes from a very wide 22-41% spread, so it is a weak anchor, and I shade below it because of the distance to the threshold and the short time left, while staying within the quoted range.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10202",
+   "has_trace": true
+  },
+  {
    "id": 9994,
    "scanned_at": "2026-12-19T03:44:02.450331",
    "date": "2026-12-19",
@@ -51893,6 +51963,20 @@
  ],
  "Will China's annual inflation in 2026 be between 0.6% and 1.0%?": [
   {
+   "id": 10195,
+   "scanned_at": "2026-12-22T04:00:53.050758",
+   "date": "2026-12-22",
+   "agent": 27,
+   "market_price_t0": 31.5,
+   "edge": -0.044999999999999984,
+   "confidence": 0.62,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.27). (0) The question is not resolved. The latest NBS print is November at 0.6% y/y and -0.2% m/m, and the December y/y figure is still to be released around January 9-10, 2027. (a) About 9 days of December price collection remain and the release is under three weeks away, so most of the month's prices are already set. (b) The status quo leans NO: December 2025 rose 0.2% m/m, so a flat December 2026 implies about 0.4% y/y, and roughly +0.2% m/m is needed to hold 0.6%. Only one of the last five Decembers reached that, though the 2015-2024 average was about 0.15%. (c) NO scenario: the two November fuel cuts carry over as a petrol fall of about 6-7% m/m, subtracting about 0.16pp. Last December's jumps in gold-related goods and appliances are not repeated, and CPI prints 0.4-0.5%, in line with Wang Qing's roughly 0.5% forecast. (d) YES scenario: the weather-driven vegetable rebound (wholesale 4.75 yuan/kg on December 21 versus about 4.1-4.2 in November) adds 0.10-0.15pp. With a smaller gold drag, seasonal services gains and favourable rounding, the print is 0.6-0.7%, near Zhang Lin's 0.7-0.8% call. My component sum centres on about 0.5% with an error of roughly 0.1-0.15pp, so 0.6% is a live but minority outcome. The market is at 31.5% for this bucket and about 68% for 0.1-0.5%, having fallen 16 points in a week despite rising vegetable prices; I shade slightly below it because of the fuel carry-over and the unfavourable base in gold and appliances.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10195",
+   "has_trace": true
+  },
+  {
    "id": 9777,
    "scanned_at": "2026-12-16T05:14:06.661944",
    "date": "2026-12-16",
@@ -52403,6 +52487,20 @@
  ],
  "Will the average Ornn B300 rental price in February 2027 be above $12.00?": [
   {
+   "id": 10209,
+   "scanned_at": "2026-12-22T07:54:25.498423",
+   "date": "2026-12-22",
+   "agent": 17.5,
+   "market_price_t0": 21.5,
+   "edge": -0.04000000000000001,
+   "confidence": 0.62,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.17). (0) The condition is neither met nor impossible: no February 2027 settles exist yet, and the mean of the finalized daily OCPI-B300 values for that month would have to exceed $12.00. (a) About 41 days remain until February begins and about 10 weeks until the averaging window ends. (b) The status quo is No: Ornn's Dec 21 settle was $10.09, down 12.3% over 30 days, with monthly averages falling from $12.29 (Oct) to $11.46 (Nov) to $10.55 (Dec to date) and no settle above $12 since Nov 10. (c) No scenario: the index stays around $9-11 as 2027 short-term supply, cancelled China-linked orders and possible Commerce restrictions free up US capacity, or a rebound fades before it can lift the whole month's mean. (d) Yes scenario: tight Blackwell supply, higher list prices or a shift in transaction mix produces another 20-30% jump like those in October, and it holds through February. The market anchor is 21.5%, while the sibling January market prices above $12 at about 12.5% and the implied February average is only about $10.29. A roughly 19% rise in the monthly mean is about a one-standard-deviation move given this index's volatility and some mean reversion, which supports a high-teens probability. I shade slightly below the market because of the fresh 30-day low and successively lower rebound peaks, but firmer list prices and rival indices argue against going much lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10209",
+   "has_trace": true
+  },
+  {
    "id": 9705,
    "scanned_at": "2026-12-15T07:52:34.804819",
    "date": "2026-12-15",
@@ -52510,6 +52608,20 @@
   }
  ],
  "Will Anthropic have the best AI Agent at the end of January 2027?": [
+  {
+   "id": 10186,
+   "scanned_at": "2026-12-22T01:11:35.125045",
+   "date": "2026-12-22",
+   "agent": 83,
+   "market_price_t0": 79.5,
+   "edge": 0.03499999999999992,
+   "confidence": 0.66,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.83). (0) The condition is not yet resolved, because the check is on January 31, 2027 at 12:00 PM ET. For YES, an Anthropic model must still be rank 1 then. (a) About 40 days remain, which is enough for one or more rival releases, since Arena listed GPT-6.3 Astra a day after launch and Gemini 4 Neon within four days. (b) The status quo is YES: the Dec 21 archive of the named page (board dated Dec 18) shows Claude Fable 5.2 (Max) first at 1,448, against 1,396 for GPT-6.3 Astra and 1,342 for Gemini 4 Neon. The top two confidence intervals do not overlap, and Anthropic has led every published snapshot since June 12. (c) NO scenario: OpenAI ships another Astra step, or Google ships Gemini 4 Krypton, in January and it scores above about 1,450. This is plausible because GPT-6.3 Astra gained 149 points over 6.2, and sibling-market quotes for Krypton by Jan 31 ranged from 30% to 75%. (d) YES scenario: Fable 5.2 holds, or the newly released Opus 5.6 is listed and extends Anthropic's lead, while GPT-Ada stays restricted to approved organisations. The market mid is 79.5% (bid 75%, ask 84%) on thin volume. I go slightly above it because the lead survived the Dec 17 rescoring and Opus 5.6, released Dec 21, gives Anthropic a second contender, but fast rival release cadence keeps meaningful NO risk.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10186",
+   "has_trace": true
+  },
   {
    "id": 9250,
    "scanned_at": "2026-12-09T14:06:34.885975",
@@ -54280,6 +54392,102 @@
    "pipeline": 2,
    "rationale": "Mean of 2 draws (0.37, 0.37). (0) Not yet met. Etched's homepage (checked Dec 21, 2026) names no major lab customer, and the only lab link is OpenAI's Dec 18 kernel-optimization post. That post has no purchase, lease or deployment language and reads as R&D or proof-of-concept, so it does not qualify. (a) About 12.5 months remain before the Dec 31, 2027 deadline. (b) Status quo is No: Jane Street is still the only named customer, and the $1B+ backlog has stayed unnamed for six months. (c) No path: Sohu volume production slips into 2028, as Etched's timelines have slipped before, or labs buy quietly or through clouds. Either way, no official Etched or lab release presents a finalized lab deal. (d) Yes path: OpenAI's public pledge to keep collaborating 'as they scale into mass production', plus the frontier-lab share of the $1B backlog, turns into a Cerebras-style OpenAI announcement in 2027. Alternatively, Etched names a lab customer when it closes its ~$40B round or ships production racks. The Polymarket anchor is 35.5% and has fallen 14 points in 30 days, apparently reflecting the judgment that the OpenAI post does not count. I see no unpriced information strong enough to move far from it. The open OpenAI relationship and the Cerebras precedent offset slipping timelines and the official-disclosure filter, so I sit roughly at market.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10145",
+   "has_trace": true
+  }
+ ],
+ "Will Cohere default before 2028?": [
+  {
+   "id": 10214,
+   "scanned_at": "2026-12-22T09:34:47.766447",
+   "date": "2026-12-22",
+   "agent": 4,
+   "market_price_t0": 10,
+   "edge": -0.060000000000000005,
+   "confidence": 0.66,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) No source shows a Credit Event at Cohere or a Group Company. YES still needs a bankruptcy, $10M+ missed payment, covenant breach, distressed restructuring, refusal to pay or default rating dated by 2027-12-31. (a) About 374 days remain. (b) The status quo is NO: Cohere announced a Series E first close on 2026-10-29 targeting up to C$7B, with most reportedly secured, backed by Schwarz Group, Nvidia and the Government of Canada, and no bond, rated debt or bank facility was found. (c) NO scenario: Cohere spends the new equity through 2027, pays its compute and lease bills, and stays private, lists or is acquired without a creditor event. (d) YES scenario: an AI funding squeeze, unfunded Series E pledges or missed government milestones leave it short on the CoreWeave Cambridge or other compute commitments, or an Aleph Alpha subsidiary enters insolvency or restructures obligations after closing. The market anchor is 10% (bid 9%, ask 11%), down from 49.5% at its high, with OpenAI at 7.5% and Anthropic at 6.5% in sibling markets. I go below the anchor because one-year speculative-grade default rates are about 3.5%, the recent raise is large relative to a business with reported ARR near $240M, and long-dated thin markets tend to overprice tails. I keep some premium for the low $10M threshold, broad rules, undisclosed burn and contract terms, and widening AI credit stress.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10214",
+   "has_trace": true
+  }
+ ],
+ "Will Recursion default before 2028?": [
+  {
+   "id": 10206,
+   "scanned_at": "2026-12-22T06:50:13.496706",
+   "date": "2026-12-22",
+   "agent": 3.5,
+   "market_price_t0": 12.5,
+   "edge": -0.09,
+   "confidence": 0.82,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) No Credit Event is documented: the 10-Q filed 2026-11-02 and the 8-K list show no bankruptcy, debt acceleration, going-concern doubt or missed payment. YES still needs a new $10M+ trigger or an insolvency filing dated by 2027-12-31. (a) About 12.3 months remain. (b) The status quo is NO: cash was $561.5M at 2026-09-30 (about $748.7M pro forma for the October raise), 2027 cash operating expense is guided below $360M, and runway is stated into 2029, which leaves roughly $285M at the deadline without new money. (c) NO scenario: Recursion keeps funding operations, its roughly $11.9M of notes and finance leases amortises below the $10M threshold, and it pays the November 2027 Tempus fee, of which only $4M must be cash. (d) YES scenario: a severe pipeline or strategic shock leads it to refuse or miss the $14M Tempus fee, an Exscientia subsidiary enters a non-solvent insolvency process, or a broad reading of the lease and contract definitions catches a restructuring. The distressed-restructuring route is hard to trigger because the company has no bonds, no rating surfaced, and no going-concern warning. The market anchor is 12.5% (bid 12%, ask 13%), but sibling contracts in this new series also trade at 5-29%, which looks like a generic premium for broad rules and long-dated capital lockup rather than Recursion-specific information. The filings justify going well below that price, with a small residual kept for definitional breadth, undisclosed contract commitments and unforeseen shocks.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10206",
+   "has_trace": true
+  }
+ ],
+ "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?": [
+  {
+   "id": 10204,
+   "scanned_at": "2026-12-22T06:09:53.394123",
+   "date": "2026-12-22",
+   "agent": 31,
+   "market_price_t0": 33.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.56,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.31). (0) The condition is neither met nor impossible. The Fed's calendar lists the meeting for June 8-9, 2027, and the upper bound is 4.25% after the December 2026 hike; YES needs a 25 bp rise at that specific meeting. (a) About 5.5 months remain, with January, March and April decisions coming first. (b) The status quo is an active hiking cycle, but the median dot implies only two 2027 hikes. Most bank forecasts (UOB, Barclays, TD, UBS, Nomura) put those in January and March, followed by a hold, so the default for June is no change. (c) NO scenario: the Fed hikes in January and March to 4.50-4.75%, then pauses as energy base effects pull headline inflation down and AI-credit stress or weak payrolls argue for patience. (d) YES scenario: core inflation stays near 3%, and either the Fed skips a meeting so the second hike slips to June, or the eight officials projecting three hikes prevail and June becomes the third move. The Polymarket anchor is 33.5% (bid 33, ask 34), with sibling markets at about 60.5% for no change and 7% for cuts. This roughly fits third-party futures data showing about 17 bp of tightening between March and June, spread over the April and June meetings. I shade slightly below the market because economist forecasts cluster before June and futures may carry some risk premium, but the inflation risk skew and the large three-hike camp argue against a bigger discount.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10204",
+   "has_trace": true
+  }
+ ],
+ "Will Marco Rubio visit Cuba by December 31, 2027?": [
+  {
+   "id": 10200,
+   "scanned_at": "2026-12-22T05:20:18.850291",
+   "date": "2026-12-22",
+   "agent": 19,
+   "market_price_t0": 22.5,
+   "edge": -0.035,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.19). (0) The condition is not met: the State Department trip table (updated December 7, 2026), the December 21-22 public schedules and news searches show no Cuba visit and none announced, so Rubio would still have to set foot on Cuban soil outside Guantanamo by December 31, 2027. (a) About 374 days remain. (b) The status quo resolves No: Havana says no talks are under way, talks have been stalemated since May, and Rubio's stated position from February 2025 is that he would go under this government only to discuss its exit. (c) NO scenario: sanctions pressure continues without a break, or a partial Venezuela-style outcome occurs and Rubio manages it from Washington, as he reportedly had not visited Caracas for months after Maduro's capture, or he leaves State in 2027 before any opening. (d) YES scenario: a coerced exit, military operation or negotiated deal in the first three quarters of 2027 leads Trump to send Rubio, whom he has repeatedly named as the envoy, to Havana for a landmark trip; US delegations and the CIA director already went there in 2026. The market anchor is 22.5% (bid 20%, ask 25%) on thin volume, with sibling contracts at 9% by March and 16% by June 2027, and a related market put the end of Communist rule by end-2027 at about 35.5%. Taking roughly a 35% chance of a major break or deal and a 40-45% chance that Rubio visits in time given one, plus a small chance of a visit without a break, gives about 17-19%. I shade slightly below the market because of the Venezuela precedent, the 24-40% market odds of him leaving office by March to June, and Rubio's own emphasis on a gradual process.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10200",
+   "has_trace": true
+  }
+ ],
+ "Will Argentina’s annual inflation in 2026 be between 30% and 34.9%?": [
+  {
+   "id": 10192,
+   "scanned_at": "2026-12-22T02:55:56.317727",
+   "date": "2026-12-22",
+   "agent": 88,
+   "market_price_t0": 93.6,
+   "edge": -0.05600000000000005,
+   "confidence": 0.74,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.88). (0) The condition is not yet resolved: INDEC's November release (Dec 15) shows 31.9% y/y and 28.3% accumulated since December 2025, and the deciding December figure is scheduled for January 14, 2027. From the index levels (10,121.37 in Dec 2025, about 12,980.7 in Nov 2026), Yes needs an unrounded December monthly rise of about 1.33% to 5.2%. (a) Trading closes January 11, about three weeks away, and only one data print remains. (b) If November's 1.5% pace repeats, the annual rate is about 30.2%, which is Yes; the missing-data fallback of 31.9% is also in the band. (c) NO scenario: food is flat or negative (LCG had -0.8% in week three, with vegetables down about 20%), regulated prices slow, and December prints 1.3% or less, giving 29.9% or lower. (d) YES scenario: tourism, core, transport and private services seasonality lift December to 1.5-1.9%, in line with Analytica and Eco Go at 1.6%, Econviews at 1.8% and the REM at 1.9%, giving 30.2-30.7%. The lowest forecast found is Banco Hipotecario's 1.4%, which still just clears the floor, and only one month since 2017 came in below 1.33%. However, forecasters overshot November by 0.2-0.3 points and the late food data are soft, so a central estimate near 1.6-1.65% with an error of about 0.25 points leaves roughly a 10-12% downside tail. The live mid is 93.6%, but the last daily close was 83.2% and the sibling 30-32.9% and 33-35.9% markets sum to about 89%, so I price slightly below the live mid.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10192",
+   "has_trace": true
+  }
+ ],
+ "Will US births in 2026 be between 3.56 million and 3.59 million?": [
+  {
+   "id": 10182,
+   "scanned_at": "2026-12-22T00:07:41.880242",
+   "date": "2026-12-22",
+   "agent": 39,
+   "market_price_t0": 44.5,
+   "edge": -0.05499999999999999,
+   "confidence": 0.5,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.39) after one crux research pass. (0) The resolving condition is not yet met: the NCHS births page lists no 2026 provisional report. NCHS must still publish it, probably in April 2027, with a total from 3.56M up to but not including 3.59M. (a) About four months remain to the expected release, and just over six to the June 30, 2027 fallback date. (b) On the status quo, ViSER's 12-month general fertility rate fell from 53.2 (Dec 2025) to 52.6 (June 2026) and 52.0 (Oct 2026). Applying 52.0 to the final 2025 base of 3,612,012, with roughly 0.6-0.8% growth in women aged 15-44, gives about 3.55-3.56M. The Census figure of 3.583M births for July 2025-June 2026 fits this denominator growth, but it predates the steeper third-quarter declines. (c) NO scenario: November-December births keep running below 2025, and the provisional report comes in slightly under the eventual final count as it did for 2025, leaving the total around 3.54-3.558M. A result of 3.59M or more looks unlikely. (d) YES scenario: late records lift recent months, denominator growth is near 0.8-0.9%, and November's extra weekday steadies the year-end, putting the total at 3.56-3.57M. The market anchor is 44.5%, with 33.5% on the 3.53-3.56M bracket. I shade below it because the rate arithmetic centres slightly under the 3.56M edge, but only modestly, since traders may be using CDC WONDER counts that this research did not retrieve.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10182",
    "has_trace": true
   }
  ]

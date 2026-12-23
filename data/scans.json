@@ -24090,7 +24090,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-23T09:57:42.518Z",
+  "last_sync": "2026-12-23T20:40:54.796Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -47063,6 +47063,20 @@
  ],
  "Will the Fed increase interest rates by 25 bps after the April 2027 meeting?": [
   {
+   "id": 10295,
+   "scanned_at": "2026-12-23T13:02:56.344996",
+   "date": "2026-12-23",
+   "agent": 26.5,
+   "market_price_t0": 24.5,
+   "edge": 0.020000000000000018,
+   "confidence": 0.6,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.27). (0) The condition is neither met nor impossible: the Fed's calendar lists the April 27-28, 2027 meeting as a future one, and the upper bound is 4.25% after 25 bp hikes in September and December 2026. YES needs a 25 bp hike at that specific meeting, whatever happens in January and March. (a) About four months remain, with two FOMC meetings and several inflation and jobs reports before the decision. (b) The status quo is an active hiking cycle, but Polymarket prices a January hike near 84.5% and no change in March at only 34.5%, so the two hikes in the median 2027 dot could be used up before April. (c) NO scenario: the Fed hikes in January and March to 4.75%, then pauses as energy and tariff effects fade from annual inflation; UBS, Barclays, UOB, Nomura and Wells Fargo all have hikes in January and March only. (d) YES scenario: core PCE stays above 3% and the Fed hikes three times in a row (Morgan Stanley), or it hikes in January, skips March and hikes in April (BMO). The anchor is Polymarket at 24.5%, up 6 points in a week. Fed funds futures are somewhat higher: the April contract at 95.46 versus May at 95.375 implies roughly 9 bp for the April meeting, or about 33-36%, in line with the third-party 33% calculation. I shade only slightly above the market because futures may carry a hawkish risk premium, most bank forecasts stop at March, and 10 of 18 dots show no more than two 2027 hikes.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10295",
+   "has_trace": true
+  },
+  {
    "id": 9780,
    "scanned_at": "2026-12-16T05:55:16.486236",
    "date": "2026-12-16",
@@ -50141,6 +50155,20 @@
  ],
  "Will NVIDIA resume China AI chip shipments by June 30, 2027?": [
   {
+   "id": 10301,
+   "scanned_at": "2026-12-23T15:39:26.857933",
+   "date": "2026-12-23",
+   "agent": 17,
+   "market_price_t0": 26.5,
+   "edge": -0.095,
+   "confidence": 0.6,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.17). (0) The condition is not met. NVIDIA's 10-Q filed 2026-12-09 says H200 shipments stopped in November and no successor licences are being sought, and no source reports a qualifying shipment since the market opened on Nov 24. YES still needs NVIDIA to reverse its halt, a licensed buyer, Beijing's tolerance, and a new, confirmed shipment by June 30, 2027. (a) About 189 days remain, while after the December 2025 H200 approval the first reported meaningful deliveries took roughly eight months. (b) The status quo resolves NO: Kress said all licensed Hopper data center shipments to China had ended, guidance assumes zero China data center compute revenue, and in December the pullback reportedly widened to other legal chips. (c) NO scenario: open SEC, DOJ and Commerce inquiries, senators' pressure to revoke licences, and thin or Beijing-restricted demand keep NVIDIA out. Any thaw might first draw on the roughly 600,000 H200s reportedly sitting in Hong Kong, which the rules exclude. (d) YES scenario: scrutiny fades, Trump and Xi include lower-tier chips in a truce extension, and the reinstated Huang, who favours limited China sales, restarts small H200 shipments under a policy that still permits them, with press confirmation in Q2 2027. The market is at 26.5%. I go lower because of the Hong Kong stock exclusion, the confirmation deadline and Kress's remark that H200 is no longer shipping at all, but I stay well above the floor because one shipment suffices and policy has reversed quickly before.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10301",
+   "has_trace": true
+  },
+  {
    "id": 9807,
    "scanned_at": "2026-12-16T15:30:50.108839",
    "date": "2026-12-16",
@@ -51203,6 +51231,20 @@
  ],
  "Will the average Ornn B200 rental price in June 2027 be above $11.00?": [
   {
+   "id": 10314,
+   "scanned_at": "2026-12-23T20:34:33.355397",
+   "date": "2026-12-23",
+   "agent": 14.5,
+   "market_price_t0": 17.5,
+   "edge": -0.03,
+   "confidence": 0.58,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.14). (0) The market is not resolved: no June 2027 values exist, and Ornn's own page shows OCPI-B200 at $7.86 on Dec 22, 2026. YES needs the full June 2027 mean to exceed $11.00, about 40% above the latest settle and above the $9.94 high in the public window since Sep 24. (a) About five months remain until the June averaging window opens and just over six until it closes, long enough for a large move in an index that doubled in six weeks in spring 2026 and rose from $6.58 to $9.76 between July and October. (b) The status quo is NO: a flat index, or even a rebound to November's $9.51 average, falls short, and the index is down 13% over 30 days. (c) NO scenario: sublet capacity, displaced Chinese tenants, 2027 data-centre additions and early Vera Rubin availability keep B200 around $6-9.50. (d) YES scenario: the slide bottoms in Q1, then a model-launch or agent demand shock hits a thin on-demand market during a 1H27 capacity trough, taking B200 to $11+ through June; AWS's January price increase and B300 at $10.57 show this is plausible. The anchor is the 17.5% Polymarket mid, which fits the sibling March >$11 price of 10.5% and a roughly lognormal spread with 35-40% six-month volatility around a median of $7.5-8. I shade slightly below it because of negative momentum, the sustained-average requirement, the lack of any forecast above $11, and likely overpricing of upside tails in this strip.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10314",
+   "has_trace": true
+  },
+  {
    "id": 9823,
    "scanned_at": "2026-12-16T20:31:37.955468",
    "date": "2026-12-16",
@@ -52042,6 +52084,20 @@
   }
  ],
  "Strait of Hormuz traffic returns to normal by March 31, 2027?": [
+  {
+   "id": 10289,
+   "scanned_at": "2026-12-23T11:26:21.838207",
+   "date": "2026-12-23",
+   "agent": 3.5,
+   "market_price_t0": 7,
+   "edge": -0.035,
+   "confidence": 0.83,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met: PortWatch daily data through Dec 20, 2026 give a 7-day average of about 3.7 against a threshold of 60, and no single day since March 1 has exceeded 51. YES would need a roughly 16-fold rise in AIS-visible transits. (a) About 14 weeks remain until March 31, 2027, with data accepted up to 14 days afterwards. (b) If nothing changes the outcome is NO: the average has stayed near 4 since market creation, even as oil volumes partly recovered through AIS-off shuttles. (c) NO scenario: the blockade and attacks continue, or a deal arrives in February or March but insurance, mines, permit rules and dark sailing keep PortWatch well under 60, as in June when the memorandum produced a peak 7-day average of only about 32. (d) YES scenario: a narrow US-Iran deal by about mid-February ends the blockade and attacks, ships switch AIS back on, and queued vessels surge for one qualifying week. The market anchor is 7% (bid 6%, ask 8%), with Kalshi's similar contract reported near 6%, while related markets put a Hormuz agreement by March 31 at about 20% and an end to the blockade at about 29.5%. Given a deal in that window, I put the chance of reaching 60 in time at perhaps 10-20%, since the threshold is about 72% of the pre-war mean and slightly above the December 2025 and January 2026 averages. That implies roughly 2-5%, and with record attacks, no serious talks, Kpler and IMF timelines pointing later, and a record of over-optimistic markets, I price modestly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10289",
+   "has_trace": true
+  },
   {
    "id": 9797,
    "scanned_at": "2026-12-16T11:16:06.143112",
@@ -54251,6 +54307,20 @@
  ],
  "Will Google be the best AI lab at the end of January 2027?": [
   {
+   "id": 10298,
+   "scanned_at": "2026-12-23T14:45:43.546467",
+   "date": "2026-12-23",
+   "agent": 29,
+   "market_price_t0": 32.5,
+   "edge": -0.03500000000000003,
+   "confidence": 0.56,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.29). (0) The condition is neither met nor impossible. Arena's own style-control-off dataset, published 2026-12-20, has OpenAI's GPT-6.3 Astra first at 1547.5 and Google's Gemini 4 Carbon second at 1538.7, so Google must gain about 9 points net by the check on January 31, 2027 at noon ET. (a) About 39 days remain, enough for at least one more frontier release given recent cadence. (b) If nothing changes, OpenAI stays first and this resolves No; Astra's score has held steady across three readings (1546.0, 1545.3, 1547.5) as votes rose from about 2,100 to 5,000, which weakens the drift route. (c) No scenario: Google ships only efficiency models like Helium, or a stronger Pro model slips, launches too late to lose its AutoEval label, or is passed by a new OpenAI or Anthropic model such as the still-unscored Opus 5.6. (d) Yes scenario: Google releases a Pro-tier Gemini 4 (the rumoured Krypton or Cobalt) in early to mid January and it scores 10 or more points above Carbon, or Astra slips below Carbon, with Google's #2 to #4 positions giving it depth. The related market on a Krypton release by January 31 is reported at about 39%, and discounting for beating Astra, label timing and rival releases, then adding a modest drift path, gives a high-20s estimate. The market anchor is 32.5% on a wide 25-40% spread with thin volume and a falling trend, so I shade slightly below it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10298",
+   "has_trace": true
+  },
+  {
    "id": 9805,
    "scanned_at": "2026-12-16T14:40:34.783985",
    "date": "2026-12-16",
@@ -54806,6 +54876,38 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.44). (0) The condition is not met: the Executive Yuan's own news list shows Cho acting as premier on 2026-12-22, and no resignation, removal or no-confidence vote was found. YES still needs a definitive official announcement by March 31, 2027. (a) About 99 days remain, covering the 2027 budget's expected third reading, Lunar New Year in early February and the start of the new legislative session. (b) If nothing changes, Cho stays and the market resolves NO. (c) NO scenario: Lai keeps Cho for policy continuity ahead of 2028, places Chen Chi-mai elsewhere, or the budget slips and the change moves to around May 20. Lai refused Cho's 2025 resignation offers, backed him publicly on Dec 9, and the DPP's local-election gains remove the usual defeat trigger; the 2026 budget also took until August to pass. (d) YES scenario: the budget clears in January, the session having been extended to Jan 31, and Lai names Chen, whose mayoral term ends Dec 25, in a reshuffle around Lunar New Year. Unconfirmed reports say Chen was sounded out, and 7 of 17 premierships since 1997 ended in January or February. The market sits at 43.5%, with related contracts at 54% by June 30 and 73.5% by December 31, which fits real succession momentum with uncertain timing. The reshuffle rumours and the budget gate are widely reported and probably priced in, and expert and party-source views are split, so I stay close to the market.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10248",
+   "has_trace": true
+  }
+ ],
+ "Will Waymo launch in Minneapolis, MN by December 31, 2027?": [
+  {
+   "id": 10310,
+   "scanned_at": "2026-12-23T19:36:30.639968",
+   "date": "2026-12-23",
+   "agent": 11,
+   "market_price_t0": 16.5,
+   "edge": -0.05500000000000001,
+   "confidence": 0.66,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.11). (0) The condition is not met. Waymo's homepage lists Minneapolis under \"Up Next\", not \"Serving Riders In\", and no source reports driverless testing or employee-only rides there. YES still needs legal clarity, driverless validation and a paid public opening inside city limits by December 31, 2027. (a) About 12 months remain, but the legislature opens January 12 and must finish by May 17, and a law with no date of its own would take effect August 1, leaving roughly five months. (b) The status quo is NO: Waymo has said it wants legal clarity before deploying, the 2026 session ended without a law, and House transportation co-chair Tabke says driverless cars are not currently permitted. (c) NO scenario: the DFL trifecta, facing labor and rideshare-driver pressure, either stalls or passes a law with human-operator, study or permitting requirements, or a workable law passes but authorization, driverless testing and winter push the opening into 2028. (d) YES scenario: Tabke's near-deal from May 2026 is revived and passes in spring with a prompt effective date, Waymo goes driverless in summer, and it opens a small paid service or public waitlist in the autumn. Mayor Frey's sustained veto and Detroit's progress as a cold-weather market help this path. The market anchor is 16.5%, down sharply from its early 64.5% high on thin volume, and similar legally blocked cities such as DC and Seattle trade around 15-16%. I go somewhat lower because the required steps are sequential, Axios reported that full launch elsewhere followed the legal green light by half a year or more, and markets waiting on legislation have repeatedly slipped.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10310",
+   "has_trace": true
+  }
+ ],
+ "Will the next Claude Opus model (5.6+) debut at a score of at least 1520 by June 30, 2027?": [
+  {
+   "id": 10292,
+   "scanned_at": "2026-12-23T12:31:30.238946",
+   "date": "2026-12-23",
+   "agent": 45,
+   "market_price_t0": 52.5,
+   "edge": -0.07500000000000001,
+   "confidence": 0.5,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.45). (0) Not resolved: the 2026-12-20 no-style-control snapshot has no Opus 5.6+ row, and Arena's changelog as of Dec 22 shows no text entry for Opus 5.6, which was released Dec 21. What remains is its first non-AutoEval listing and the score shown at noon ET the next day. (a) About six months remain until June 30, 2027, but Opus 5 and 5.5 were listed about three days after release and 5.6 is reportedly already in Battle mode, so timing risk is small and the first listing probably settles the market soon. (b) If 5.6 simply matches 5.5, the result is probably No: Opus 5.5 High sits at 1510.48 and debuted at 1517.79, while Opus 5 High debuted at 1506. (c) NO scenario: 5.6's gains are mostly in coding and agent work, while terser prose (a handicap with style control off), slightly higher refusals and mixed writing reviews leave it debuting around 1505-1518. (d) YES scenario: a modest real gain over 5.5, helped by a noisy first-day reading (about ±12) or by the higher of several variants listed the same day, puts it at 1520-1535; large benchmark gains at Medium effort support this. The market anchor is about 52% on a wide 46/59 spread with thin volume, and adjacent strikes imply a median near 1520. I shade slightly below it because the settled gain needed is about 10 points, recent Opus steps have been uneven (4.7 and 4.8 declined, 5.5 gained only modestly), and no Opus debut found in the research reached 1520.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10292",
    "has_trace": true
   }
  ]

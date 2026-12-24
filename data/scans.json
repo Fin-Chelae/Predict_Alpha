@@ -21711,6 +21711,20 @@
  ],
  "Unit FDV above $200M one day after launch?": [
   {
+   "id": 10361,
+   "scanned_at": "2026-12-24T14:14:11.359015",
+   "date": "2026-12-24",
+   "agent": 20,
+   "market_price_t0": 25,
+   "edge": -0.04999999999999999,
+   "confidence": 0.52,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.20). (0) The condition is neither met nor impossible: hyperunit.xyz, its docs and DefiLlama show no Unit token as of 2026-12-24. For YES, Unit must launch a publicly tradable governance token by 2027-12-31 and hold an FDV above $200M at 4 PM ET the next day. (a) About 372 days remain. (b) The status quo is No: Unit has run for roughly 22 months with no token, points programme or date, and a launch is required. (c) NO scenario: Unit Labs stays self-funded or raises equity (ICE and Druckenmiller backed trade[XYZ]), issues no token or attaches one to TradeXYZ, or delays because of the weak market (BTC down about 42% in 90 days). (d) YES scenario: the team uses the $UNIT ticker it reportedly bought for about $350k, launches in 2027 with an airdrop, and traders price in the trade[XYZ] franchise, clearing $200M. The anchor is the market at 25% (bid 21 / ask 29), down 18 points in 30 days, with the thin launch-by-2027 sibling near 40%. I put launch odds at about 28-30% given no announcement and the shift of attention to TradeXYZ, and the chance of clearing $200M if launched at about 70%, based on 2025 launch data, Kinetiq trading near $200M FDV, and Unit's $879M TVL. That gives about 20%, slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10361",
+   "has_trace": true
+  },
+  {
    "id": 5351,
    "scanned_at": "2026-10-22T10:26:20.789543",
    "date": "2026-10-22",
@@ -24104,7 +24118,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-24T10:21:15.867Z",
+  "last_sync": "2026-12-24T20:38:39.196Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -48091,6 +48105,20 @@
  ],
  "Will Israel be top 5 in the World Happiness Report 2027?": [
   {
+   "id": 10370,
+   "scanned_at": "2026-12-24T18:03:17.657049",
+   "date": "2026-12-24",
+   "agent": 60,
+   "market_price_t0": 55.5,
+   "edge": 0.04499999999999993,
+   "confidence": 0.5,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.60). (0) Not resolved: the WHR homepage archived on 23 Dec 2026 still shows the 2026 edition, so the 2027 ranking must still be published (planned for about 20 March 2027) with Israel 5th or better. (a) About three months remain until publication, with a June 30, 2027 backstop, so non-publication risk is very small. (b) On the last published ranking the status quo is NO: Israel is 8th at 7.187, 0.068 behind Sweden in 5th. However, the window rolls to 2024-26 and drops Israel's 2023 reading of about 6.8. The published three-year averages and Gallup's 7.5 for 2025 imply 2024+2025 sums to about 14.76-14.78. A 2026 reading near 7.2 would therefore give about 7.32-7.33, and break-even with last year's 5th-place score is about 7.0. (c) NO scenario: the 2025 reading was a post-ceasefire high, the May 31-July 10, 2026 fieldwork caught the mood slump shown by IDI and INSS, and Israel comes in near 7.0 while Sweden, Norway or the Netherlands bounces to about 7.3. (d) YES scenario: Israel's 2026 reading holds at 7.2 or higher and its European rivals, whose averages all fell in the latest edition, stay around 7.2-7.28, so Israel takes 5th behind Finland, Iceland, Denmark and Costa Rica; a Costa Rica slip would open a second slot. The anchor is Polymarket at 55.5%, with Kalshi close at about 51%. I go modestly above because the window arithmetic favours Israel over three flat or declining rivals, but the market has probably priced much of this and the 2026 ladder reading is unknown.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10370",
+   "has_trace": true
+  },
+  {
    "id": 9624,
    "scanned_at": "2026-12-14T05:26:41.071620",
    "date": "2026-12-14",
@@ -49714,6 +49742,20 @@
   }
  ],
  "Will the average Ornn B200 rental price in March 2027 be above $8.00?": [
+  {
+   "id": 10366,
+   "scanned_at": "2026-12-24T17:34:55.729906",
+   "date": "2026-12-24",
+   "agent": 43,
+   "market_price_t0": 46.5,
+   "edge": -0.03500000000000003,
+   "confidence": 0.5,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.43). (0) Not resolved: no March 2027 settles exist yet. For YES, the mean of the 31 daily OCPI-B200 settles in March must reach at least $8.01. (a) About 14 weeks remain until the averaging window closes on March 31, and the window itself opens in just under 10 weeks. (b) If nothing changes, the outcome is a narrow NO: the Dec 23 settle was $7.87, down 7.0% over 7 days and 13.1% over 30 days, with a tentative flattening at $7.84-$7.87. (c) NO scenario: new short-term neocloud supply, capacity released by Chinese customers around the Feb 17 licence deadline, the Rubin ramp and falling B300 and H200 prices keep B200 in the $6.50-$7.90 range. (d) YES scenario: the December slide proves temporary, as the October sub-$8 spell did before the index rose to $9.76, and list-price increases, high utilization and limited Rubin access lift the index back to $8.25-$9.50 through March. The Polymarket price is 46.5%, with sibling strikes at 34.5% for above $8.50 and 25.5% for above $9.00, which implies a median just under $8 and a wide distribution. I shade slightly below the market because momentum across Ornn's GPU indices is negative and the known early-2027 catalysts lean towards more supply. The adjustment is small because the gap to the strike is under 2%, the index is very volatile, and past forward curves have often undershot realised prices.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10366",
+   "has_trace": true
+  },
   {
    "id": 9887,
    "scanned_at": "2026-12-17T17:32:16.508274",
@@ -53083,6 +53125,20 @@
  ],
  "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?": [
   {
+   "id": 10371,
+   "scanned_at": "2026-12-24T18:15:35.160880",
+   "date": "2026-12-24",
+   "agent": 55,
+   "market_price_t0": 57.5,
+   "edge": -0.02499999999999991,
+   "confidence": 0.62,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.55). (0) The question is not resolved. The Fed's own statement and rate table confirm the December 9 hike (upper bound 4.00% to 4.25%), so YES still needs hikes at both the January 26-27 and March 16-17, 2027 meetings. (a) About 12 weeks remain, with the December minutes, two or more jobs reports and the December, January and February CPI prints still to come. (b) There is no passive status quo: holding at 4.25% at either meeting resolves NO, but the current policy path and market pricing lean toward continued hikes. (c) NO scenario: the Fed hikes in January, then pauses in March on softer headline inflation, weak payrolls (-6k in November), equity or credit stress, or a gradualist preference like the October skip; Goldman and Citi expect a stop after January, and BMO has January and April. (d) YES scenario: core PCE stays near 3.4%, start-of-year price resets keep monthly core around 0.3%, and the Fed delivers 25bp at each meeting, as UBS, JPMorgan, BofA, Deutsche Bank, Barclays, Nomura, Wells Fargo and TD forecast. The anchor is 57.5% (bid 56, ask 59). It is consistent with sibling Polymarket prices of about 88% for a January hike and 63% for March, and with FedWatch showing about 58-61% for a 4.50-4.75% range after March, which approximates the joint outcome. I shade slightly below the market because the price has risen 34 points in 30 days, March depends on unreleased data, and the sibling prices imply a joint probability in the mid-50s unless the two hikes are strongly correlated.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10371",
+   "has_trace": true
+  },
+  {
    "id": 9891,
    "scanned_at": "2026-12-17T18:08:15.367487",
    "date": "2026-12-17",
@@ -54143,6 +54199,20 @@
  ],
  "Will the average Ornn H200 rental price in September 2027 be above $6.00?": [
   {
+   "id": 10374,
+   "scanned_at": "2026-12-24T19:51:28.958521",
+   "date": "2026-12-24",
+   "agent": 34,
+   "market_price_t0": 39.5,
+   "edge": -0.05499999999999999,
+   "confidence": 0.46,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.34). (0) Resolution check: the condition is neither met nor impossible, because no September 2027 values exist yet. YES needs the full-month mean of finalized OCPI-H200 settles to be above $6.00. (a) About nine months remain, with the averaging window running Sept 1-30, 2027. (b) The status quo is NO: the Dec 23 settle was $4.99, December averages $5.69 to date, and settles have held around $5 since mid-December, so YES needs a gain of about 20% sustained for a month. (c) NO scenario: the roughly 50,000 H200s Anthropic reportedly dropped, China-linked capacity, expiring contracts and GB300/Rubin supply keep on-demand H200 rents at $3.50-$5.75. (d) YES scenario: the December slide proves temporary, as after late September, when the index went from about $4.80 to a $6.70 November average, and inference demand meets delayed Rubin, HBM and power supply. The market anchor is about 39.5%, and sibling ladders imply medians near $5.03 for June and $5.41 for December 2027 with very wide dispersion. A driftless lognormal from about $5 with 40-45% nine-month volatility gives roughly 32-35% above $6. I shade modestly below the market because of ageing hardware, reported supply additions and only one confirmed month averaging above $6, but the index's volatility and past under-prediction of rents argue against going much lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10374",
+   "has_trace": true
+  },
+  {
    "id": 9700,
    "scanned_at": "2026-12-15T06:42:54.192533",
    "date": "2026-12-15",
@@ -55052,6 +55122,22 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.15). (0) The condition is not already met: Wikipedia's trip list and the State Department's Dec 23 schedule show no Cuba visit, and none is announced. Rubio would still have to set foot on Cuban soil outside Guantanamo by June 30, 2027. (a) About 189 days remain, and his time in office may be shorter given reports of an early-2027 departure, though a private visit after leaving would still count. (b) The status quo resolves No: talks are described as stalled, Rubio calls change a lengthy process, and his stated 2025 position rules out visiting under this regime except to discuss its exit. (c) NO scenario: economic pressure continues, or limited strikes hit drones and air defences, without opening Havana. Even after a leadership change he may not go quickly, since he had reportedly still not visited Venezuela almost a year after Maduro's capture. (d) YES scenario: a raid, exile deal or insider transition in January-April installs a compliant interim government, and Rubio makes a short symbolic trip to Havana to seal it, consistent with Trump's talk of sending him to 'finish' the deal and his own 2028 incentives. The market anchor is 24% (bid 23, ask 25), but volume is only about $17K and the price has swung between 11% and 50.5%. Related pricing puts regime fall by June 2027 at about 26% (as of Dec 11) and Diaz-Canel in US custody at 30%. Even allowing for higher odds after the late-December military planning reports, a visit conditional on regime change is perhaps 35-45%, plus a small chance of a coercive negotiating trip, which implies roughly 12-16%, so I shade below the market.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10318",
+   "has_trace": true
+  }
+ ],
+ "Will Trump veto the chip export bill?": [
+  {
+   "id": 10367,
+   "scanned_at": "2026-12-24T17:47:08.797938",
+   "date": "2026-12-24",
+   "agent": 27,
+   "market_price_t0": 24,
+   "edge": 0.030000000000000027,
+   "confidence": 0.5,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.27). (0) The condition is not yet met: the Congress.gov API and govinfo show 'Presented to President' on 2026-12-21 as the latest action, with no signature, veto message or public law number. YES needs Trump to return the bill with objections, realistically by about January 1, 2027. (a) The market runs to March 31, 2027, but the constitutional 10-day window (excluding Sundays) leaves only about eight days for the real decision. (b) If nothing changes, the bill becomes law unsigned, because the deadline falls before the January 3 sine die and pro forma sessions make a pocket veto unlikely; that resolves NO once a law number is assigned. (c) NO scenario: Trump keeps complaining but signs with a signing statement, as with CAATSA, or lets it become law unsigned, as with the 2026 housing bill, to avoid another override after the 331-0 House vote and the Epstein-files override. (d) YES scenario: he returns the bill around December 31 to January 1, citing the newly extended China truce, farm purchases and allied objections, knowing this Congress is unlikely to come back in time to override. His December 23 'large-scale trade war, and worse' comments, his record of vetoing near-unanimous bills and the truce extension make this a serious risk, though he has issued no formal veto threat and says he is undecided. The anchor is the 24% Polymarket mid, down from a high of 63.5%, and the related signing markets imply roughly a 50% chance of signature by January 8, with the rest split between veto and unsigned enactment. I go slightly above the market because of his public hostility and the favorable timing for a late veto, but most of that news is already public and priced.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10367",
    "has_trace": true
   }
  ]

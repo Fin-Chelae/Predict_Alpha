@@ -1191,6 +1191,20 @@
  ],
  "Will Alibaba be removed from Chinese Military Companies list by June 30, 2027?": [
   {
+   "id": 10327,
+   "scanned_at": "2026-12-24T01:12:17.212286",
+   "date": "2026-12-24",
+   "agent": 12,
+   "market_price_t0": 12,
+   "edge": 0,
+   "confidence": 0.66,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.12). (0) The condition is not met: the June 2026 Section 1260H list names Alibaba, and the only later removal notices in the Federal Register cover WuXi AppTec (Nov 10) and Novogene (Dec 16). A Yes still needs a published DoD delisting notice or an updated list without Alibaba by June 30, 2027. (a) About six months remain, and the summary judgment hearing is set for March 10, 2027, which leaves roughly 16 weeks for both a ruling and DoD compliance. (b) If nothing changes, Alibaba stays listed and the market resolves No; DoD is defending the case, having cross-moved on Dec 14 and appealed the lobbying injunction on Dec 23. (c) NO scenario: Judge Lee rules in late spring or summer, or remands without vacatur as in Hesai, or DoD appeals or seeks a stay, and the deadline passes; WuXi's delisting took about 90 days even after a favourable order. (d) YES scenario: DoD delists Alibaba without prejudice to cure a Hesai-type notice defect, as it did for Novogene about 38 days after that company sued, or Judge Lee vacates the designation by April or May and DoD complies quickly. The Novogene precedent and Alibaba's challenges to both the SASAC and MIIT grounds make this a real path, but Hesai does not bind a California court, DoD has shown no sign of retreat, and Alibaba is a far more politically prominent target with recent adverse security coverage. The market sits at 12% (bid 11%, ask 13%) and has barely moved after the Novogene notice; the legal upside and the timing and political obstacles roughly offset, so I stay at the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10327",
+   "has_trace": true
+  },
+  {
    "id": 9839,
    "scanned_at": "2026-12-17T00:30:06.682541",
    "date": "2026-12-17",
@@ -24090,7 +24104,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-23T20:40:54.796Z",
+  "last_sync": "2026-12-24T10:21:15.867Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -26256,6 +26270,20 @@
   }
  ],
  "US x Cuba military clash in 2026?": [
+  {
+   "id": 10331,
+   "scanned_at": "2026-12-24T02:10:49.552695",
+   "date": "2026-12-24",
+   "agent": 7,
+   "market_price_t0": 9.3,
+   "edge": -0.022499999999999992,
+   "confidence": 0.7,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.07). (0) Not resolved: the resolution-source read and coverage through 23 Dec (Al Jazeera, CBS, The Hill) show no US-Cuba use of force since the market opened. The 25 Feb speedboat shootout predates the market and involved civilians, so a Yes still needs a US strike on Cuban forces or a real firefight or serious ramming by 31 Dec 11:59 PM ET. (a) About 8 days remain. (b) If nothing changes, the outcome is No. (c) NO scenario: the Guantanamo exercises, planning and coercive signalling continue into 2027. This fits Trump's 'no immediate situation' remark, reports that no order has been given, The Intercept's officials pointing to the first half of 2027 or 'February or after', and special operations units and Marines still arriving over the coming weeks. (d) YES scenario: Trump orders a limited surprise strike on alleged drones or air defences from Florida over the holidays. Supporting this are the NYT-reported target planning, the reported year-end ultimatum, the January handover of Congress and the precedents of the Nigeria strikes and the Maduro raid; an accidental clash near Guantanamo is a smaller path. The market anchor is 9.25%, with the related US-strike market at 10.6% and the invasion market at about 5%. I shade slightly below the anchor because the timing reports point past the deadline and months of close US activity have produced no clash, but the active planning and Trump's record of surprise holiday operations keep the tail meaningful.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10331",
+   "has_trace": true
+  },
   {
    "id": 9843,
    "scanned_at": "2026-12-17T01:30:10.850854",
@@ -31451,6 +31479,20 @@
  ],
  "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?": [
   {
+   "id": 10325,
+   "scanned_at": "2026-12-24T00:25:33.476036",
+   "date": "2026-12-24",
+   "agent": 87,
+   "market_price_t0": 87.5,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.74,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.87). (0) Not resolved: the Fed's own pages show the upper bound at 4.25% after the December 9 hike, and the January 26-27, 2027 meeting has not happened. YES still needs an FOMC statement on January 27 raising the bound to 4.50%. (a) About five weeks remain, with the FOMC minutes (Dec 30), jobs report (Jan 8), CPI (Jan 13) and PPI (Jan 14) due before the decision. (b) If nothing changes, a 25 bp hike is the likely result: Polymarket is at 87.5%, Kalshi at 87-88% and FedWatch near 85%, core PCE rose to 3.4%, and most large banks, now including Goldman, forecast January. Waller also framed December plus January as equivalent to one 50 bp move. (c) NO scenario: weak payrolls after November's -6K, a soft CPI (headline nowcast is only +0.02% m/m) or an AI/credit selloff leads Williams or Warsh to signal patience and a March move, repeating the October case where roughly 70% pricing collapsed within a week; a 50 bp hike is a further tail of about 1%. (d) YES scenario: core CPI prints near the 0.24% nowcast, unemployment stays near 4%, leadership does not push back, and the Committee delivers the priced hike. The October reversal, Bowman's caution, a slightly less hawkish voter rotation and Warsh's lack of guidance are all public and appear to be reflected in the price, so I stay essentially at the market anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10325",
+   "has_trace": true
+  },
+  {
    "id": 9838,
    "scanned_at": "2026-12-17T00:23:35.309516",
    "date": "2026-12-17",
@@ -31890,6 +31932,20 @@
   }
  ],
  "Will Indiana enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 10334,
+   "scanned_at": "2026-12-24T03:12:05.013927",
+   "date": "2026-12-24",
+   "agent": 7,
+   "market_price_t0": 18.5,
+   "edge": -0.11499999999999999,
+   "confidence": 0.7,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.07) after one crux research pass. (0) The condition is not met. The Indiana General Assembly's 2027 bill list shows no moratorium title, and SB 20 (decommissioning) and SB 67 (working group and reporting) are not described as pauses. A YES still needs a mandatory statewide halt to be filed or amended in, pass both chambers and become law. (a) About 12 months remain, but the practical window is the regular session, from Jan 11/19 to no later than April 29, 2027. The next regular session falls in 2028, and no special session is reported as planned. (b) The status quo is NO: local moratoria spread while the state works on cost, transparency, tax and decommissioning bills, none of which qualify. (c) NO scenario: January brings many data center bills, but Republican majorities (54-46 House, 35-15 Senate) and Gov. Braun's local-control stance steer them to disclosure and ratepayer protections, and the session ends without a pause. (d) YES scenario: 69% opposition to new data centers, election losses such as Soliday's and a wave of January bills lead some Republicans to join Democrats on a temporary pause until rules are written, and Braun acquiesces. The market anchor is 18.5%, with the June 30, 2027 contract at 9%. The gap between them looks hard to justify when the session ends in April, since later enactment would need a special session. I go well below the market because there is no known bill, majority sponsor or leadership support, and the research found no state with a confirmed qualifying statutory moratorium. I keep some probability for unread bill texts, January filings, fast-moving national politics and the information in a liquid market price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10334",
+   "has_trace": true
+  },
   {
    "id": 9845,
    "scanned_at": "2026-12-17T02:31:21.681665",
@@ -39359,6 +39415,20 @@
  ],
  "Jair Bolsonaro released from custody by March 31, 2027?": [
   {
+   "id": 10316,
+   "scanned_at": "2026-12-23T21:09:15.290823",
+   "date": "2026-12-23",
+   "agent": 4.5,
+   "market_price_t0": 8.5,
+   "edge": -0.04000000000000001,
+   "confidence": 0.8,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met. Reports dated 23 Dec 2026 show Bolsonaro still in humanitarian house arrest, which the rules expressly exclude, so YES still needs a court order, annulment, pardon or amnesty that is actually implemented by 31 March 2027. (a) About 14 weeks remain, but STF procedural deadlines are frozen until 31 January and the new Congress only sits from early February. (b) The status quo is NO: house arrest has been open-ended since July, Lula's Christmas pardon reportedly excludes him, and Flávio's runoff loss removes the January pardon route. The pending sentence cut only brings forward the semi-open regime to roughly late 2027 to 2029, and that regime is itself custodial. (c) NO scenario: Moraes trims the sentence, the criminal review is heard late or rejected, any amnesty stalls in Congress, at a veto or at the STF (five justices have signalled it would be unconstitutional), and house arrest continues. (d) YES scenario: rapporteur Nunes Marques grants a solo injunction suspending the sentence and it is carried out before being stayed, or the plenary takes up the review in February or March and a 5-5 tie favours the defence. The injunction reports date from October, and later reporting has him deferring to the full court and agreeing to hold the review until 2027. The market anchor is 8.5% (bid 8%, ask 9%) and has been falling; I go somewhat lower because every route faces several barriers and none has a scheduled date, while keeping a tail for a surprise STF ruling, since even a brief release counts.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10316",
+   "has_trace": true
+  },
+  {
    "id": 10263,
    "scanned_at": "2026-12-23T02:05:50.687828",
    "date": "2026-12-23",
@@ -41472,6 +41542,20 @@
   }
  ],
  "Will Russia capture all of Chasiv Yar by December 31?": [
+  {
+   "id": 10322,
+   "scanned_at": "2026-12-24T00:14:15.783050",
+   "date": "2026-12-24",
+   "agent": 4.5,
+   "market_price_t0": 7.5,
+   "edge": -0.03,
+   "confidence": 0.7,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) Resolution check: no source shows the condition met. The ISW StoryMap was finalized for Dec 23, but its shading could not be read. ISW's control layer returned no polygon at the reference point or about 1.1 km west-southwest of it, though that copy may date from late September and the qualifying Advances layer was not queried. A YES still needs ISW to shade the whole municipality by Dec 31 and the shading to persist through the next update. (a) About eight days remain, and announced holiday truces (Dec 23-25 and Dec 30-Jan 1) cover part of them. (b) The status quo is NO: the market has run seven months without qualifying, earlier contracts reportedly all failed, and ISW has not filled in the town despite withdrawal reports in August and November. (c) NO scenario: the front stays static, as on Dec 11 when a Russian mechanized assault failed and on Dec 21-22 when attacks near Virolyubivka gained nothing, while Ukraine advances in Kostyantynivka and ISW leaves the western or southwestern edge unshaded. (d) YES scenario: the unshaded remainder is small and ISW fills it in after new geolocated footage or a map reassessment. The market anchor is 7.5% (bid 6%, ask 9%), down about 30 points in 30 days. I shade below it because of time decay, the persistence requirement, and the lack of any reported Russian advance inside the town in December. I keep some probability for a map revision, since the price sits above most comparable year-end capture markets and may reflect a small remaining gap.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10322",
+   "has_trace": true
+  },
   {
    "id": 10010,
    "scanned_at": "2026-12-19T08:14:56.593069",
@@ -51587,6 +51671,20 @@
  ],
  "US recession by end of 2027?": [
   {
+   "id": 10337,
+   "scanned_at": "2026-12-24T04:12:38.465784",
+   "date": "2026-12-24",
+   "agent": 23.5,
+   "market_price_t0": 30.5,
+   "edge": -0.07,
+   "confidence": 0.62,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.23). (0) Neither condition is met. BEA/FRED data show every quarter from Q2 2025 to Q3 2026 positive (Q3 2026 at +4.3%, Q2 at +2.2%), and the NBER page still lists 2020 as the latest peak and trough. Yes needs two consecutive negative quarters within Q4 2026-Q4 2027, or an NBER announcement before the Q4 2027 advance estimate, around late January 2028. (a) About 12 months of economic activity remain, plus roughly one month for the final release. NBER's 4-12 month lag means a recession would generally have to start by early to mid-2027 to count by that route. (b) The status quo resolves No: unemployment is 4.0%, the Sahm reading is about zero, claims are near 181K, and Q4 nowcasts are positive (GDPNow 0.8%, NY Fed 3.0%). (c) No scenario: growth slows to 1-2.5% under Fed hikes and softer AI spending, perhaps with one negative quarter, or a downturn starts too late in 2027 to qualify. (d) Yes scenario: the AI credit squeeze becomes capex cuts and a deep equity bear market, while oil and Fed tightening add pressure, giving negative prints in two consecutive quarters by Q3 or Q4 2027. The market anchor is 30.5%, and a reported 28% on Kalshi's GDP-only contract broadly supports it. I shade lower because the historical two-negative-quarter frequency is about 8-14% per five-quarter window, SPF single-quarter negative odds are only 11-23%, and Goldman's reported 12-month recession odds are 20%. I stay well above the pure base rate because of Fed hikes, a falling LEI, weak payrolls, AI financing stress, Hormuz risk, and the rule that counts advance prints.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10337",
+   "has_trace": true
+  },
+  {
    "id": 9852,
    "scanned_at": "2026-12-17T03:31:29.580865",
    "date": "2026-12-17",
@@ -53062,6 +53160,20 @@
   }
  ],
  "Will the average Ornn H100 rental price in September 2027 be above $3.40?": [
+  {
+   "id": 10335,
+   "scanned_at": "2026-12-24T03:30:18.590478",
+   "date": "2026-12-24",
+   "agent": 27.5,
+   "market_price_t0": 31.5,
+   "edge": -0.03999999999999998,
+   "confidence": 0.52,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.28). (0) The condition is neither met nor impossible: no September 2027 values exist, and YES needs the mean of that month's finalized daily settles to exceed $3.40. (a) About nine months remain until the averaging window opens, and trading closes 2027-10-01. (b) The status quo resolves NO: Ornn's latest settle is $2.79 and December to date averages $2.81, after $3.15 in November and $2.94 in October, so YES needs a rise of about 22% sustained for a month. (c) NO scenario: Rubin and Blackwell supply ramps, older GPU contracts expire and AI buyers' funding stays tight, leaving H100 in the $2.00-3.20 range; sibling markets imply medians of roughly $2.65-2.75 for mid and late 2027. (d) YES scenario: agent-driven inference demand and memory shortages cause another squeeze like 2026's, when the index rose from about $1.72 in March to above $3 in November, and forward curves repeatedly undershot. Assuming a median near $2.70 and nine-month log volatility of roughly 35-45%, the chance of exceeding $3.40 is about 25-30%. The Polymarket mid is 31.5% (bid 31%, ask 32%) on thin volume, and I shade slightly below it because of the December decline, the weak January 2027 pricing and the 2027 supply ramp.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10335",
+   "has_trace": true
+  },
   {
    "id": 9849,
    "scanned_at": "2026-12-17T03:22:49.036167",
@@ -54908,6 +55020,38 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.45). (0) Not resolved: the 2026-12-20 no-style-control snapshot has no Opus 5.6+ row, and Arena's changelog as of Dec 22 shows no text entry for Opus 5.6, which was released Dec 21. What remains is its first non-AutoEval listing and the score shown at noon ET the next day. (a) About six months remain until June 30, 2027, but Opus 5 and 5.5 were listed about three days after release and 5.6 is reportedly already in Battle mode, so timing risk is small and the first listing probably settles the market soon. (b) If 5.6 simply matches 5.5, the result is probably No: Opus 5.5 High sits at 1510.48 and debuted at 1517.79, while Opus 5 High debuted at 1506. (c) NO scenario: 5.6's gains are mostly in coding and agent work, while terser prose (a handicap with style control off), slightly higher refusals and mixed writing reviews leave it debuting around 1505-1518. (d) YES scenario: a modest real gain over 5.5, helped by a noisy first-day reading (about ±12) or by the higher of several variants listed the same day, puts it at 1520-1535; large benchmark gains at Medium effort support this. The market anchor is about 52% on a wide 46/59 spread with thin volume, and adjacent strikes imply a median near 1520. I shade slightly below it because the settled gain needed is about 10 points, recent Opus steps have been uneven (4.7 and 4.8 declined, 5.5 gained only modestly), and no Opus debut found in the research reached 1520.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10292",
+   "has_trace": true
+  }
+ ],
+ "Will Miguel Díaz-Canel visit Türkiye by June 30, 2027?": [
+  {
+   "id": 10328,
+   "scanned_at": "2026-12-24T01:19:05.030044",
+   "date": "2026-12-24",
+   "agent": 13,
+   "market_price_t0": 27,
+   "edge": -0.14,
+   "confidence": 0.62,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.13). (0) The condition is not met: EFE/Infobae places Díaz-Canel in Havana on 22 Dec 2026, and no source reports a visit to Türkiye since the market opened. Yes still requires him to physically enter Türkiye and be confirmed there by 30 June 2027. (a) About 188 days remain. (b) The status quo is No: he is still president, has publicly rejected the exile offer, and has no announced trip. He has one recorded visit to Türkiye (Nov 2022) and did not attend COP31 in Antalya or the BRICS summit in New Delhi. (c) NO scenario: he stays in Havana through continued pressure, is sidelined at home, is captured by the US, or goes into exile elsewhere; the closest precedent, Maduro, refused a similar Türkiye offer and ended up in US custody. (d) YES scenario: US military pressure peaks between February and June 2027, Cuban power-holders trade him away, and Ankara, which has F-35 incentives and has reportedly sent delegations to Cuba, receives him; an ordinary official visit is a small additional path. The market anchor is a 27% mid, but it is thin (about $15k volume, 20/34 spread, last trade 23%). I go below it because the exile path needs several unmet conditions in sequence, the NYT reportedly said on 22 Dec that the plan faces major obstacles, and the related market puts US custody by the same date at 32%, a competing outcome. I stay above 10% because the US pressure is real, exile talks are reported by several outlets, and any brief presence in Türkiye counts.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10328",
+   "has_trace": true
+  }
+ ],
+ "Will Marco Rubio visit Cuba by June 30, 2027?": [
+  {
+   "id": 10318,
+   "scanned_at": "2026-12-23T21:59:56.823899",
+   "date": "2026-12-23",
+   "agent": 15,
+   "market_price_t0": 24,
+   "edge": -0.09,
+   "confidence": 0.6,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.15). (0) The condition is not already met: Wikipedia's trip list and the State Department's Dec 23 schedule show no Cuba visit, and none is announced. Rubio would still have to set foot on Cuban soil outside Guantanamo by June 30, 2027. (a) About 189 days remain, and his time in office may be shorter given reports of an early-2027 departure, though a private visit after leaving would still count. (b) The status quo resolves No: talks are described as stalled, Rubio calls change a lengthy process, and his stated 2025 position rules out visiting under this regime except to discuss its exit. (c) NO scenario: economic pressure continues, or limited strikes hit drones and air defences, without opening Havana. Even after a leadership change he may not go quickly, since he had reportedly still not visited Venezuela almost a year after Maduro's capture. (d) YES scenario: a raid, exile deal or insider transition in January-April installs a compliant interim government, and Rubio makes a short symbolic trip to Havana to seal it, consistent with Trump's talk of sending him to 'finish' the deal and his own 2028 incentives. The market anchor is 24% (bid 23, ask 25), but volume is only about $17K and the price has swung between 11% and 50.5%. Related pricing puts regime fall by June 2027 at about 26% (as of Dec 11) and Diaz-Canel in US custody at 30%. Even allowing for higher odds after the late-December military planning reports, a visit conditional on regime change is perhaps 35-45%, plus a small chance of a coercive negotiating trip, which implies roughly 12-16%, so I shade below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10318",
    "has_trace": true
   }
  ]

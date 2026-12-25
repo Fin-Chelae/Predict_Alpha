@@ -24132,7 +24132,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-25T10:30:02.550Z",
+  "last_sync": "2026-12-25T20:32:40.675Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -36353,6 +36353,20 @@
  ],
  "Will there be 20 to 34 West Nile neuroinvasive disease cases among NYC residents in 2026?": [
   {
+   "id": 10430,
+   "scanned_at": "2026-12-25T12:50:35.218985",
+   "date": "2026-12-25",
+   "agent": 11,
+   "market_price_t0": 10.2,
+   "edge": 0.008000000000000007,
+   "confidence": 0.7,
+   "category": "Health",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.11). (0) Not yet resolved: the DOHMH page shows 35 neuroinvasive cases for 2026 (3+11+6+9+6), one above the 20-34 range, so Yes needs a net downward revision of at least one case before the governing snapshot. (a) The starting snapshot is January 1, 2027, about 7 days away. The first update on or after that date starts a 14-day window, and the hard stop is March 31, 2027, about 96 days away. (b) If nothing changes, the count stays at 35 and the market resolves No; a third-party article dated November 12 already reported 35, which suggests the figure has been stable for about six weeks. (c) No scenario: the page stays at 35, or a late-confirmed case lifts it to 36 or more, in line with this season's upward drift (29 on October 2, 31 around October 23, then 35). (d) Yes scenario: off-season case review removes one case for residency, case definition or duplication, as happened when 2025 fell from 17 to 16 between December 11, 2025 and roughly mid-January 2026. The 2024 count, by contrast, was unchanged from early December to final, so the precedent is one trim in two seasons checked, and no source shows a 2026 revision pending. The market is at about 10% (bid 8%, ask 12%), with the 35-49 bucket near 89%; the one-case margin and the 2025 precedent justify staying at or slightly above that price, but the evidence does not support a large move away from it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10430",
+   "has_trace": true
+  },
+  {
    "id": 6541,
    "scanned_at": "2026-11-06T15:47:06.699067",
    "date": "2026-11-06",
@@ -40808,6 +40822,20 @@
   }
  ],
  "Houthis capture Taiz city by December 31?": [
+  {
+   "id": 10446,
+   "scanned_at": "2026-12-25T19:07:52.376166",
+   "date": "2026-12-25",
+   "agent": 29,
+   "market_price_t0": 31,
+   "edge": -0.020000000000000018,
+   "confidence": 0.52,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.29). (0) The condition is not met: no source, including pro-Houthi outlets, shows the Houthis controlling Al-Qahira Castle. They would still have to take the castle, hold it uncontested, and have credible reporting and imagery confirm it. (a) About 6.4 days remain until 31 December, 11:59 PM ET, and the three extra days only allow confirmation of control already established. (b) The status quo is No: Taiz is encircled and under assault, and ISW-CTP says attempts to enter the city since 9 December were thwarted. Al Jazeera reported three more assaults repelled on 25 December. (c) NO scenario: government troops on the Sabr slopes and in the eastern districts, backed by about 75 air strikes a day, slow the advance. The castle then stays contested or only under fire control through year-end, consistent with Taiz's decade of resistance and the failed Marib offensive. (d) YES scenario: the loss of Jabal al-Arous and the reported loss of Sheikh Zayed Park, which overlooks the castle, trigger defections or a safe-exit deal, and the Houthis quickly take the castle and film it. The park claim matters because it comes from al-Mukha agency citing a military source, not only from Houthi media, but the park is reportedly still contested and under air strikes. The market is at 31% mid (24% bid, 38% ask, 24% last trade) after an 18-point weekly rise, so it already reflects much of this momentum. I shade slightly below the mid because of the strict uncontested-control requirement and the short window, while keeping substantial weight on a sudden collapse.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10446",
+   "has_trace": true
+  },
   {
    "id": 9989,
    "scanned_at": "2026-12-19T02:41:49.084292",
@@ -45705,6 +45733,20 @@
  ],
  "Will Alice Huang be federally charged by March 31, 2027?": [
   {
+   "id": 10433,
+   "scanned_at": "2026-12-25T13:29:43.471762",
+   "date": "2026-12-25",
+   "agent": 37,
+   "market_price_t0": 40.5,
+   "edge": -0.03500000000000003,
+   "confidence": 0.5,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.37). (0) The condition is not met. No public federal complaint, information or indictment names Huang as of Dec 24-25, and the Dec 8 SDNY superseding indictment names only Liaw, Chang and Shao, with ABC's sources identifying her as the uncharged 'Owner-1'. A Yes needs a charge naming her to be filed and made public by 11:59 PM ET on March 31, 2027. (a) About 96 days remain. (b) If nothing changes, the market resolves No. (c) No scenario: the inquiry into her, which CNN described on Dec 2 as early-stage, continues past March, or DOJ charges only Megaspeed, Kang Wei or others, or a charge against her stays sealed because she is reportedly in China. Blanche said he knew of no imminent charge, and Lutnick disclaimed DOJ or grand jury information. (d) Yes scenario: SDNY supersedes again before Liaw's May trial, or N.D. California indicts, and DOJ announces it despite her absence, as it did with the fugitive Shao. This is supported by the mature Megaspeed probe, a reported DOJ faction favoring charges, a second foreign-agent track, heavy political pressure and Lutnick's 'very soon' testimony. The market anchor is 40.5%, down 15 points in a week as Lutnick's remark was discounted, and the related market on Megaspeed being charged by the same date is at 56.5%. I shade slightly below the anchor because of the short window, the sealing risk and the lack of any DOJ confirmation, but the unusual pressure and multiple charging venues argue against going much lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10433",
+   "has_trace": true
+  },
+  {
    "id": 9958,
    "scanned_at": "2026-12-18T13:18:14.082236",
    "date": "2026-12-18",
@@ -47316,6 +47358,20 @@
   }
  ],
  "Will the US rank 19th or higher in the World Happiness Report 2027?": [
+  {
+   "id": 10447,
+   "scanned_at": "2026-12-25T19:25:33.407793",
+   "date": "2026-12-25",
+   "agent": 66,
+   "market_price_t0": 63,
+   "edge": 0.030000000000000027,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.66). (0) Not resolved: the latest edition (WHR 2026) has the US 23rd at 6.816, and no 2027 ranking or 2026 World Poll reading is public. The 2027 report must still be published and place the US 19th or better. (a) Publication is expected around 20 March 2027, about 12 weeks away and before the 1 April close; the rules allow until 30 June. (b) On the status quo the US stays 23rd, which is No, but the three-year window changes mechanically. The weak 2023 reading (about 6.52 in a third-party compilation) drops out, leaving 2024 (6.96) and 2025 (6.97) plus 2026. Those single-year values reproduce the published three-year averages. A 2026 reading near 6.75-6.80 would give the US about 6.89-6.91, against a 19th-place score of 6.845 in the last edition. (c) No scenario: the 2026 US reading falls to about 6.5-6.65, in line with record-low consumer sentiment and weak Gallup panel thriving, while Austria, Germany, Slovenia, Saudi Arabia or Poland keep rising and push the 19th-place bar to about 6.87 or higher. (d) Yes scenario: the 2026 reading is flat or falls by less than about 0.25, and the US passes Saudi Arabia, the UAE, Czechia and Austria, which lead it by only 0.001-0.029. Allowing for sampling noise of a roughly 1,000-person survey and rival movement, I estimate about 70% for Yes. The market is at 63% and has drifted down, and it probably already reflects much of the roll-off effect, so I move only slightly above it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10447",
+   "has_trace": true
+  },
   {
    "id": 9516,
    "scanned_at": "2026-12-12T23:19:50.260726",
@@ -51735,6 +51791,20 @@
  ],
  "Will Russia enter Druzkhivka by June 30, 2027?": [
   {
+   "id": 10426,
+   "scanned_at": "2026-12-25T11:27:39.666733",
+   "date": "2026-12-25",
+   "agent": 38,
+   "market_price_t0": 43.5,
+   "edge": -0.05499999999999999,
+   "confidence": 0.52,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.38). (0) The condition is not met. No source shows qualifying shading in Druzhkivka, and ISW on Dec 18 put Russian forces at least 10.7 km from the city, though a query of the infiltration layer found a small sliver about 7.5 km from the city point. YES still needs infiltration, advance or control shading inside the municipal boundary that persists through one update, or actual control through a settlement, by June 30, 2027. (a) About 187 days remain, including the May–June foliage period that favours infiltration. (b) If nothing changes, the answer is NO: Kostiantynivka is still contested, this axis recently showed net Russian losses, and ISW's Olmsted sees almost no net Russian progress since March 2026. (c) NO scenario: Russia stays tied down in Kostiantynivka and around Oleksiievo-Druzhkivka, Ukrainian mid-range strikes prevent massing, and infiltrators are killed before ISW maps them inside the city. (d) YES scenario: after regrouping, small groups move in from the Kucheriv Yar/Dobropillia side or past Kostiantynivka in spring, and geolocated footage of strikes on them produces a persistent infiltration patch at the city's edge. The required pace of about 57 m/day is within the 50–70 m/day of earlier Russian drives, but the Pokrovsk analogue took about 11 months from a similar distance and current momentum is much weaker. The market is at 43.5%, and I shade modestly below it because of the stall and the distance, while the low infiltration bar and the two approach axes keep YES substantial.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10426",
+   "has_trace": true
+  },
+  {
    "id": 10221,
    "scanned_at": "2026-12-22T12:21:04.333603",
    "date": "2026-12-22",
@@ -55432,6 +55502,38 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.03). (0) No source explicitly documents resolution, but the evidence suggests Opus 5.6 has just been listed below 1500. The publisher's dataset had 434 models on Dec 23, while the archived named page dated Dec 24 shows 436. Two additions fit Opus 5.6 and Sonnet 5.6, both released Dec 21. The Dec 24 board's visible top 15 runs down to 1,492 and contains no Opus 5.6, so if it was added, it scores about 1,492 or less. (a) The formal deadline is June 30, 2027, but if the model first appeared Dec 24, the deciding check is noon ET on Dec 25, hours away. (b) If nothing changes, the score stays below 1500 and the market resolves No. (c) NO scenario: Opus 5.6 debuted in the 1,480s or lower, consistent with early complaints about drier prose, shorter answers and refusals, and is still there at the check. (d) YES scenario: the two added models were something else, or the entry is removed or marked AutoEval, and Opus 5.6 is later listed at 1500+, as Opus 5 (about 1505) and Opus 5.5 (about 1518) were; a large overnight revision could also do it. The market anchor supports No: this contract fell about 89% in a week to a 7% mid (bid 2%, ask 12%), the 1505 and 1510 strikes trade at about 2% and 0.6%, and the Sonnet 5.6 debut markets are also at 3-5%, which looks like traders reacting to an actual listing. I go below the mid because the model count and top-15 cutoff independently corroborate the price move, and the wide spread inflates the mid.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10391",
+   "has_trace": true
+  }
+ ],
+ "Military action against Crimean Bridge by January 31, 2027?": [
+  {
+   "id": 10439,
+   "scanned_at": "2026-12-25T17:16:09.455304",
+   "date": "2026-12-25",
+   "agent": 66,
+   "market_price_t0": 62.5,
+   "edge": 0.03500000000000003,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.66). (0) Not resolved: no source shows a hit on the bridge structure after the market opened on 22 December. The last confirmed impacts were on 18 and 20 December, so a new missile, long-range drone or naval drone must directly hit the structure by 31 January 23:59 MSK. (a) About 37 days remain, or roughly 33 outside the announced truces (the rest of 24-26 December, 31 December-2 January, 6-8 January). (b) If nothing changes, the market resolves No, but the current situation is an active campaign: five impact dates in two waves since 16 November, with Ukraine's defence ministry promising more strikes. (c) NO scenario: heavy traffic is already cut, so Ukraine rebuilds missile stocks, focuses on other Crimea links, and truces, US pressure or talks after the holidays push a third wave into February. Interceptions and debris would not count. (d) YES scenario: Russia's makeshift car bypass on the rail deck and its repair work prompt another massed raid after 8 January, and at least one munition gets through, which is plausible given Aksyonov's reported admission that air defences cannot stop attacks at that volume. A naive rate of two waves in about 40 days implies roughly 75-80%, but clustering, preparation time, truces and possible disputes over confirming a direct impact justify a discount. I anchor on the 62.5% market price and move slightly higher because the bar is any impact rather than damage, and because the reopened bypass raises the incentive to strike again.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10439",
+   "has_trace": true
+  }
+ ],
+ "Will Kyriakos Mitsotakis be the next Prime Minister of Greece?": [
+  {
+   "id": 10428,
+   "scanned_at": "2026-12-25T12:06:21.411159",
+   "date": "2026-12-25",
+   "agent": 45,
+   "market_price_t0": 45.5,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.52,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.45). (0) The condition is neither met nor impossible: Mitsotakis is the incumbent, but no election has been called or held. Resolution needs a vote and then a non-caretaker PM sworn in. (a) Mitsotakis says the vote will be in spring 2027 and the legal limit is 25 July 2027, so there is room for a repeat election before the 31 December 2027 cutoff. (b) If nothing changes, ND finishes first by about 12 points on roughly 28-29%, but with only about 109-116 seats against the 151 needed. PASOK refuses to govern with ND, so a second election is widely assumed. (c) NO scenario: two hung results, with scandal, a Samaras party and internal ND dissent weakening Mitsotakis, lead to a coalition under another ND or consensus premier, or to a non-ND government or deadlock. Even a 5% threshold projects only 138 ND seats. (d) YES scenario: undecided 2023 ND voters return for stability, possibly helped by a new bonus law that applies to the rerun, and ND wins a majority or gets close enough to attract a small partner or defectors. Mitsotakis has no comparably popular rival, leading Tsipras 29% to 15% as preferred PM. The Polymarket price is 45.5%, down 24 points in 30 days on thin volume, and the wiretapping scandal and poll slide appear to be already priced in. Rivals Tsipras and Androulakis trade near 7% each, so most of the NO weight sits on an unnamed alternative, which fits the coalition arithmetic. The roughly even base rate for sitting Greek PMs and the large seat gap offset ND's dominant lead, so I stay close to the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10428",
    "has_trace": true
   }
  ]

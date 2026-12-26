@@ -9809,6 +9809,20 @@
  ],
  "Will Bola Tinubu win the 2027 Nigerian Presidential Election?": [
   {
+   "id": 10490,
+   "scanned_at": "2026-12-26T10:11:03.403274",
+   "date": "2026-12-26",
+   "agent": 85.5,
+   "market_price_t0": 85.5,
+   "edge": 0,
+   "confidence": 0.62,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.85). (0) The condition is not yet met: INEC's homepage still lists the presidential vote as upcoming on January 16, 2027. Tinubu must win the most votes plus 25% in two-thirds of states, or win a runoff. (a) The vote is about three weeks away, and the October 31, 2027 backstop makes delay or litigation a very thin route to No. (b) The status quo favours Tinubu: he has incumbency, over 30 aligned governors and an opposition that failed to agree a joint candidate on November 30. He won in 2023 with 36.6% on a similar split, and Nigerian incumbents have won three of four re-election bids. The 774 Elections model has him at 40.3% to Obi's 32.6%, clearing 25% in 28 of 37 units. (c) No scenario: economic discontent and northern backlash raise opposition turnout, Kwankwaso shifts Kano to Obi, and either Obi wins a plurality or opponents combine in a runoff. The SBM poll (Obi 49.1%, Tinubu 17.3%) and NimdieX's near-tie point that way, though SBM covers only 14 states and says it is not a national projection. (d) Yes scenario: Atiku and Obi stay split, or Atiku is weakened by the ADC ruling, and APC state machines deliver a first-round plurality with the required spread. Polymarket is at 85.5%, up 16.5 points in 30 days, with Obi at 14% and Atiku at 1.6%. Polls before 2023 badly overstated Obi, which supports discounting the adverse surveys, but real polling uncertainty and runoff risk argue against going above the market. I found no specific unpriced information, so I stay at the market price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10490",
+   "has_trace": true
+  },
+  {
    "id": 10013,
    "scanned_at": "2026-12-19T10:06:33.983098",
    "date": "2026-12-19",
@@ -24132,7 +24146,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-26T09:57:00.960Z",
+  "last_sync": "2026-12-26T19:24:52.641Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -40097,6 +40111,20 @@
  ],
  "Will OpenAI's IPO valuation be between $1.25T and $1.5T?": [
   {
+   "id": 10495,
+   "scanned_at": "2026-12-26T11:36:04.050950",
+   "date": "2026-12-26",
+   "agent": 26,
+   "market_price_t0": 24.4,
+   "edge": 0.015500000000000014,
+   "confidence": 0.5,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.26). (0) The condition is neither met nor impossible: EDGAR shows no public OpenAI S-1 or final prospectus. OpenAI would still have to file publicly, price an IPO by Dec 31, 2027, and land at $1.25T up to (not including) $1.5T fully diluted. (a) About 12 months remain. Reports point to a possible late-February public filing and a spring or H1 2027 listing, and sibling markets put an IPO by June 2027 at about 63% and no IPO by end-2027 at about 12%. (b) If nothing changes, there is no IPO and the market resolves to the lowest bracket, so NO; if the IPO simply prices flat to the $1.25T private mark, primary proceeds would probably put it just inside the band. (c) NO scenario: weak revenue (about $50B run rate, nearly 20% below forecast), secondary marks of $1.04-1.17T and a hard-to-fill round force pricing below $1.25T, or the listing slips past 2027, or an Anthropic-led rally carries pricing to $1.5T or more. (d) YES scenario: GPT-6.3 Astra restores momentum, OpenAI lists in Q2-Q3 2027 at roughly $1.2-1.4T pre-money plus a $60-100B raise, and it prices at a discount to Anthropic's roughly $2.1T. The market anchor is 24.45%, and the sibling first-day closing market cap bracket is similar at 25.5%. Perpetual contracts imply about $1.41T, but Anthropic's pre-IPO perps traded well above its offer price, which suggests an OpenAI offer nearer the band's lower edge. With about 86% odds of a timely IPO and about 30% odds of landing in the band if it happens, I get roughly 26%, close to the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10495",
+   "has_trace": true
+  },
+  {
    "id": 5737,
    "scanned_at": "2026-10-27T11:33:25.005307",
    "date": "2026-10-27",
@@ -40906,6 +40934,20 @@
   }
  ],
  "Houthis capture Taiz city by December 31?": [
+  {
+   "id": 10503,
+   "scanned_at": "2026-12-26T13:54:12.267812",
+   "date": "2026-12-26",
+   "agent": 73,
+   "market_price_t0": 77.6,
+   "edge": -0.046499999999999986,
+   "confidence": 0.5,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.73). (0) The condition is not documented as met. Al-Masaa Press and Hamer Intel relay claims that the Houthis hold all or most of Al-Qahira Castle, but government forces deny it and no wire report, official Houthi statement or footage confirms it. A YES still needs clear, uncontested control of the castle by December 31, 11:59 PM ET, with credible confirmation by the end of the three-day window. (a) About 5.6 days remain. (b) If the lines froze today, with fighting around the castle and contested claims, the market would resolve No, but the front is moving quickly in the Houthis' favour. (c) NO scenario: close air support, urban defence lines and mobilised residents keep the castle contested into January, as happened with repeated assaults since December 9 and with the back-and-forth on Jabal al-Arous, or control is not clearly evidenced in time. (d) YES scenario: having lost the Jabal Sabr summit (conceded by four government officials to AFP), encircled and short of ammunition, the defenders below the castle break or withdraw, and Houthi footage from this prominent landmark settles the question. The market is at about 78%, up from roughly 10% a week ago, and the January 31 contract at 87% implies traders think the castle is falling now or already mostly held. They may be seeing geolocated material the research missed, so I stay close to that price. I shade it down modestly because the capture claims are partisan, the pro-Houthi detailed report places clashes only around the castle, and the rules exclude contested control.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10503",
+   "has_trace": true
+  },
   {
    "id": 10469,
    "scanned_at": "2026-12-26T02:44:49.609053",
@@ -43000,6 +43042,20 @@
   }
  ],
  "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?": [
+  {
+   "id": 10506,
+   "scanned_at": "2026-12-26T14:53:51.968174",
+   "date": "2026-12-26",
+   "agent": 65,
+   "market_price_t0": 62.5,
+   "edge": 0.025000000000000022,
+   "confidence": 0.62,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.65). (0) Not resolved: the Fed's calendar shows the March 16-17, 2027 meeting is still ahead, and the upper bound is 4.25% after the December 9 hike. YES needs a 25 bp increase at the March meeting itself, and a January hike does not count. (a) About 81 days remain, with the January 26-27 FOMC meeting, three CPI releases and further PCE data before the decision. (b) If nothing changes, the Fed hikes in January (about 85-88% priced) and more likely than not hikes again in March, since the December median dot implies two 2027 hikes and most large banks (UBS, JPMorgan, BofA, Deutsche, Barclays, Nomura, Wells Fargo) pencil in January plus March. (c) NO scenario: the Fed hikes in January, then pauses in March as base effects pull year-on-year core PCE toward 3.1-3.2%, payrolls stay soft and more gradualist voters prefer to skip to April or stop, as Goldman, Citi and BMO expect. (d) YES scenario: early-year price resets keep monthly core prints near 0.3%, demand and jobless claims stay strong, Warsh's 'clearly and at sufficient speed' test is unmet, and the Fed goes back-to-back; a January skip would also make March the natural date. The anchor is Polymarket at 62.5%, with Kalshi near 61% and an OIS-based reading near 64%. My arithmetic on the December 24 fed funds futures (February 4.355%, March 4.44%, April 4.545%) implies about 0.72-0.76 of a hike at the March meeting. I shade only slightly above the market because futures can carry risk premium and small drift in the effective rate, and pacing risk over nearly three months is real.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10506",
+   "has_trace": true
+  },
   {
    "id": 10027,
    "scanned_at": "2026-12-19T14:51:19.804100",
@@ -50173,6 +50229,20 @@
  ],
  "Will the average Ornn B300 rental price in March 2027 be above $12.00?": [
   {
+   "id": 10497,
+   "scanned_at": "2026-12-26T12:30:41.003211",
+   "date": "2026-12-26",
+   "agent": 21,
+   "market_price_t0": 26.5,
+   "edge": -0.05500000000000002,
+   "confidence": 0.56,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.21). (0) The condition is neither met nor impossible: no March 2027 values exist yet, and Ornn's page shows $9.89 on Dec 25, with $9.75 reported on Polymarket's page for Dec 26. YES requires the finalized March daily settles to average above $12.00. (a) March begins in about 65 days and the averaging window ends in about 95 days, which is enough time for a large move in this volatile index. (b) The status quo is NO: the index is about 21-23% below the threshold, and monthly averages have fallen from $12.29 in October to $11.46 in November and $10.49 in December to date. (c) NO scenario: new 2027 supply, SpaceX short-lease capacity, resold export-restricted capacity and early Vera Rubin deployments keep on-demand B300 around $8-11.50; Jefferies and SemiAnalysis both report falling rates. (d) YES scenario: provider list-price increases, higher Nvidia hardware costs, strong inference demand or a mix shift toward expensive clouds lift the index back above $12 by early March and hold it there; it has rallied 20-29% in about a week three times since late September, and spent much of October and early November above $12. The market anchor is 26.5%, while the sibling January contract prices above $12 at about 9% and above $10 at about 51%, implying a January median near $10. Assuming roughly 45-60% annualized volatility on the monthly average and little drift, I get about 17-24%, so I shade modestly below the market because of the negative momentum and supply news, while respecting that traders may see forward pricing I cannot.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10497",
+   "has_trace": true
+  },
+  {
    "id": 10018,
    "scanned_at": "2026-12-19T12:25:26.415969",
    "date": "2026-12-19",
@@ -53843,6 +53913,20 @@
  ],
  "Will the average Ornn H100 rental price in January 2027 be above $2.90?": [
   {
+   "id": 10499,
+   "scanned_at": "2026-12-26T12:58:12.700277",
+   "date": "2026-12-26",
+   "agent": 17,
+   "market_price_t0": 18.5,
+   "edge": -0.014999999999999986,
+   "confidence": 0.63,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.17). (0) The condition is neither met nor impossible: no January 2027 values exist yet, and the Ornn page shows OCPI-H100 at $2.65 for December 25. YES needs a January mean that rounds to at least $2.91, about 10% above that level. (a) About 6 days remain before the averaging window opens, and it then runs for all 31 days of January, with trading closing February 1. (b) The status quo is NO: flat prices near $2.65, or even a recovery to the December average of $2.79, both fall short. (c) NO scenario: the index stays between $2.50 and $2.85 as resold capacity and the pending US rule on Chinese remote compute access add supply, and rebounds fade as they did after December 12 and December 21. (d) YES scenario: the December 18 low of $2.52 holds, the provider-mix effect reverses, and firm list prices plus new model demand lift H100 to $3.00 or more by early January, similar to the 15-33% rebounds seen in October and November. A rough volatility estimate of 10-13% for the January average relative to spot gives about 18-24% for YES before allowing for negative momentum and supply risk. The market is at 18.5%, consistent with sibling strikes that imply a median near $2.70. I shade slightly below it because no settle has reached $2.90 since December 12 and a slow start to January would require an average above $3.00 later in the month.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10499",
+   "has_trace": true
+  },
+  {
    "id": 10021,
    "scanned_at": "2026-12-19T12:54:50.003637",
    "date": "2026-12-19",
@@ -55055,6 +55139,20 @@
  ],
  "Will Bitcoin's cryptography be broken by June 30, 2027?": [
   {
+   "id": 10510,
+   "scanned_at": "2026-12-26T16:32:22.174156",
+   "date": "2026-12-26",
+   "agent": 4,
+   "market_price_t0": 7.5,
+   "edge": -0.034999999999999996,
+   "confidence": 0.66,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met: a 23 Dec review concludes 'Nobody broke a key', Gizmodo (25 Dec) reports no public attack on secp256k1, and the market is still open. A YES still needs a real mainnet transfer using a cryptanalytically derived key or forged signature, or mining with a mathematical SHA-256 break, plus credible attribution, by June 30, 2027. (a) About 186 days remain, with up to 30 more only to settle an incident already reported. (b) If nothing changes, the outcome is NO: the public quantum record is a 15-bit key, the Dec 16 preprint is slower than existing methods at 256 bits, and SHA-256 results are reduced-round only. (c) NO scenario: the undisclosed AI-found elliptic-curve weakness either does not reach secp256k1 or stays at a cost of hundreds of millions to billions of dollars, research stays restricted, and anyone capable keeps it secret; ambiguous drains are traced to wallet or randomness flaws, which the rules exclude. (d) YES scenario: the attack covers secp256k1, AI-driven improvements cut its cost sharply, and someone drains a high-value exposed-key address or runs a sanctioned on-chain demonstration that analysts attribute to cryptanalysis. The tail is well above the historical base rate, because libsecp256k1 maintainer Tim Ruffing considers a severe version realistically possible and one lab reportedly expects to need six months or more to demonstrate the attack, which puts the earliest date near the deadline. I anchor on the 7.5% market price but shade lower, because YES requires several unproven steps in sequence (applicability, affordability, on-chain use, attribution) and low-priced, fear-driven long shots tend to be overpriced.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10510",
+   "has_trace": true
+  },
+  {
    "id": 9872,
    "scanned_at": "2026-12-17T10:29:49.066507",
    "date": "2026-12-17",
@@ -55718,6 +55816,22 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.58) after one crux research pass. (0) Not resolved: no source shows a Q4 2026 delivery figure. Tesla must still report at least 500,000 and fewer than 525,000, with the release expected around January 2, 2027. (a) About six days of deliveries remain in the quarter, and the rules' publication deadline is February 28, 2027. (b) The status quo leans NO: a repeat of Q3's 486,532 misses the bracket, the record is 497,099, and most bank estimates run 482-496k, with only Goldman (about 510k, conditional on a strong December) inside. (c) NO scenario: China retail stays weak after 63,408 in October-November, battery supply holds production near 464k, and 11 days of inventory cannot fund a draw of about 36k, so deliveries land at 485-499k; a result above 525k also resolves NO. (d) YES scenario: Europe keeps growing about 70%, Korea stays strong, December China retail reaches 75-90k and production rises modestly, giving 500-515k; Q3's 24.6k beat over consensus shows this size of surprise is possible. The market anchor is 72%, up about 50 points in a week, with 475-500k at 18.5% and everything above 525k at only about 3%. That move may reflect private tracker data and fits the upward estimate revisions from JPMorgan and Deutsche Bank, so I give it substantial weight. I shade below it because volume is thin, no published data explains the jump, and 72% in one 25k-wide bracket implies more precision than delivery forecasts usually support.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10457",
+   "has_trace": true
+  }
+ ],
+ "Will the Central Bank of Chile make no change to the monetary policy rate at the March meeting?": [
+  {
+   "id": 10500,
+   "scanned_at": "2026-12-26T13:25:56.638055",
+   "date": "2026-12-26",
+   "agent": 59,
+   "market_price_t0": 57.5,
+   "edge": 0.015000000000000013,
+   "confidence": 0.52,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.59). (0) The condition is not yet met: the central bank's calendar lists the decision for 30 March 2027, and the 25-26 January meeting comes first. (a) About 94 days remain, with one intervening rate decision, several CPI prints and a board change in February when Fontaine replaces Costa. (b) If nothing changes, the rate stays at 4.75%. That fits La Tercera's reading that the centre of the December IPoM corridor shows no further hikes, along with a -0.5% GDP estimate for 2026, core inflation of 3.2-3.4%, and capped gasoline prices until 7 April. (c) NO scenario: the board holds in January, then headline inflation above 5%, peso weakness or Fed hikes lead to a second 25 bp rise at the March IPoM meeting. Scotia's base case of 5% within Q1, LarrainVial's 5% Q1 forecast and decision-day swap pricing all support this. (d) YES scenario: the board either delivers a final 25 bp in January, as Itaú expects, and pauses in March, or holds at both meetings as weak demand and a steadier peso contain pass-through. A January hike does not count against YES, and it would probably make a March pause more likely. The market anchor is 57.5% for no change against about 40.5% for a 25 bp hike, with cuts near 2%. Recent holds (13 of 16 meetings) and the two-meeting split of one expected extra hike argue for slightly more than the market price, but the hawkish December surprise and the lack of any post-hike survey keep me close to it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10500",
    "has_trace": true
   }
  ]

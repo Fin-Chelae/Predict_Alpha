@@ -24132,7 +24132,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-25T20:32:40.675Z",
+  "last_sync": "2026-12-26T09:57:00.960Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -28861,6 +28861,20 @@
  ],
  "Anthropic lab leak by June 30, 2027?": [
   {
+   "id": 10468,
+   "scanned_at": "2026-12-26T02:22:09.311087",
+   "date": "2026-12-26",
+   "agent": 2.5,
+   "market_price_t0": 7,
+   "edge": -0.045000000000000005,
+   "confidence": 0.86,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.03). (0) The condition is not met: the resolution-source read and all four research reports found no escape, spill or exposure at an Anthropic lab, so YES still needs a qualifying pathogen, a real escape, detection, disclosure and a consensus of credible reporting by June 30, 2027. (a) About 187 days remain. (b) The status quo resolves NO, and the rules exclude investigations, speculation and 'not ruled out' statements. (c) NO scenario: the lab continues BSL-1/2 work on phage-derived proteins and standard strains, and any minor spill stays contained, unreported or outside the definition of a pathogen escape. (d) YES scenario: as the lab scales up while its biosafety committee is still being set up, a recombinant microbe or phage is released, Anthropic or a regulator acknowledges it, and major media report it as an escaped pathogen. The base rate is very low: a Lancet Microbe review counted 16 pathogen escapes worldwide over 2000-2021, mostly involving hazardous agents that this lab says it does not handle. The market anchor is 7% (bid 6%, ask 8%), but the research shows no specific driver for that price; it looks like longshot, novelty and time-value premium, and the sibling December 31, 2026 contract has decayed to 0.3%. I therefore go well below the market, leaving a small residual for loose resolution, undisclosed lab activities and rapid expansion.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10468",
+   "has_trace": true
+  },
+  {
    "id": 9987,
    "scanned_at": "2026-12-19T01:41:46.590381",
    "date": "2026-12-19",
@@ -30632,6 +30646,20 @@
   }
  ],
  "Will the UK’s 2026 inflation be between 3.5% and 3.9%?": [
+  {
+   "id": 10485,
+   "scanned_at": "2026-12-26T08:27:02.429687",
+   "date": "2026-12-26",
+   "agent": 15.5,
+   "market_price_t0": 19.7,
+   "edge": -0.04150000000000001,
+   "confidence": 0.7,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.15). (0) The condition is not yet resolved. The ONS December 2026 CPI figure is due 20 January 2027, and the latest print is November at 3.6% (index 144.5). (a) About 25 days remain until the release, and most of the December price data has already been generated. (b) A naive status quo of 3.6% would resolve YES, but December needs a monthly rise of about 0.35% or more against a December 2025 base of +0.4%. Official weekly pump prices show petrol down about 9-10% and diesel about 6% on the month. That implies a drag of roughly 0.3pp, taking the annual rate to about 3.3% before other effects. Tobacco duty timing and last December's 0.8% food rise are further unfavourable base effects. (c) NO scenario: fuel and tobacco drags dominate, air fares add only 0.03-0.10pp, and CPI prints 3.2-3.4%. (d) YES scenario: a probable 15 December index day produces a very large air fare jump, food, clothing and recreation are also firm, and CPI prints 3.5% or 3.6%. The market anchor is about 19.7%, with the 3.0-3.4% bucket at 78.5% and a separate 3.5-3.7% December market at 14%. My estimate centres near 3.3% with a one-month error of about 0.13-0.15pp, which supports a probability slightly below the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10485",
+   "has_trace": true
+  },
   {
    "id": 9957,
    "scanned_at": "2026-12-18T12:40:21.597180",
@@ -33312,6 +33340,20 @@
   }
  ],
  "Will Texas enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 10474,
+   "scanned_at": "2026-12-26T04:22:24.198137",
+   "date": "2026-12-26",
+   "agent": 10,
+   "market_price_t0": 18.5,
+   "edge": -0.08499999999999999,
+   "confidence": 0.66,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.10). (0) The condition is not met. Texas Legislature Online shows only SB 296 and HB 1273, both two-year freezes at 20 MW that look qualifying on their face, and both only at the filed stage. YES still needs passage by both chambers and enactment by Dec 31, 2027. (a) About 12 months remain, but the regular session runs only Jan 12 to May 31, 2027, with a March 12 filing cutoff. After that, only a governor-called special session of up to 30 days, facing the same Senate, could act. (b) The status quo is No: TCEQ permitting resumed in November, ERCOT is reportedly resuming energizations, and no statutory moratorium has moved. (c) NO scenario: Hinojosa imposes an executive pause, which does not count. The Legislature then passes tax-exemption repeal (SB 293, 23 of 31 senators) and Perry-style conditions on water, power and siting (16 co-authors), neither of which qualifies, while the moratorium bills die in a Senate with 19 Republicans. (d) YES scenario: Hinojosa uses her pause, vetoes and special-session power to extract a time-limited statutory hold on new large loads with grandfathering, helped by strong public support for limits and rural GOP discontent. The market anchor is 18.5%, with the June 2027 sibling at 10%. I go lower because no Republican senator is known to back a statutory moratorium, about six would be needed under the current five-ninths rule, and the governor-elect's own plan puts the freeze in executive action rather than statute. I stay near 10% because the issue is unusually salient, New York has just enacted a moratorium, special sessions are available, and some Texas Republicans previously backed pauses.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10474",
+   "has_trace": true
+  },
   {
    "id": 9993,
    "scanned_at": "2026-12-19T03:42:45.386294",
@@ -37967,6 +38009,20 @@
  ],
  "Zelenskyy out as Ukraine president by June 30, 2027?": [
   {
+   "id": 10471,
+   "scanned_at": "2026-12-26T03:28:26.996187",
+   "date": "2026-12-26",
+   "agent": 9,
+   "market_price_t0": 15,
+   "edge": -0.06,
+   "confidence": 0.7,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) The condition is not met: reports through Dec 24, 2026 show Zelenskyy acting as president, and his Dec 15 offer to resign is conditional on Russia ending the war and on security guarantees, so it is not an announced resignation. Yes still needs an announced resignation, a removal, death or incapacity, or a completed election and handover by June 30, 2027. (a) About six months remain. (b) The status quo is No: martial law runs to Jan 29, 2027 and has been extended repeatedly, no election bill is registered, and the Central Election Commission proposes about six months of preparation plus a 90-day campaign, so an election-driven handover by the deadline is close to impossible. (c) NO scenario: Russia keeps rejecting a continuous truce, ISW's view that Putin will not negotiate seriously before spring 2027 holds, martial law is extended again, and Zelenskyy stays, consistent with his Dec 16 statement that he would never resign during the war. (d) YES scenario: US pressure and winter damage produce a fast settlement and Zelenskyy formally announces he will step down, which counts even if it takes effect later; sudden death, incapacity or a scandal-driven exit are smaller tails. The market anchor is 15% (bid 14, ask 16), but Polymarket prices a ceasefire by June 30 at only about 19.5% and an election called by then at about 14%. Since even a ceasefire would lead to an announced resignation in time only a minority of the time, I estimate roughly 4-5% from the deal path plus 3-4% from other tails, and shade up toward the market to reach 9%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10471",
+   "has_trace": true
+  },
+  {
    "id": 10199,
    "scanned_at": "2026-12-22T05:02:33.778857",
    "date": "2026-12-22",
@@ -38110,6 +38166,20 @@
   }
  ],
  "Will the US economy be in a soft landing at the end of 2026?": [
+  {
+   "id": 10458,
+   "scanned_at": "2026-12-25T23:09:42.730968",
+   "date": "2026-12-25",
+   "agent": 88.5,
+   "market_price_t0": 89.5,
+   "edge": -0.010000000000000009,
+   "confidence": 0.74,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.89). (0) The question is not resolved: the latest BLS prints (November U-3 4.0%, CPI-U 3.7% YoY) would be 'Overheating', so YES still needs December CPI to print 3.4% or lower on January 13 and December unemployment to stay below 5.0% on January 8. (a) Both releases are due within three weeks, well before the January 31 fallback date, and government funding runs through March 19, so the fallback to November's 3.7% is remote. (b) If the published inflation rate simply stayed at 3.7% the answer would be NO, but the unadjusted index only has to fall about 0.24% from November (336.040 to about 335.23). December gasoline is averaging about 11-12% below November, which alone subtracts roughly 0.4 point. (c) NO scenario: firm food, shelter, electricity or airfares, or a core rebound, add more than about 0.17-0.2 point unadjusted, so CPI rounds to 3.5%; the Cleveland Fed nowcast of 3.40% leaves only about 0.05 point of margin, and upside misses larger than that occurred in about a quarter of recent releases. (d) YES scenario: the gasoline drop dominates, core comes in around 0.2% seasonally adjusted, and CPI prints 3.3-3.4% with unemployment near 4.0-4.2%. Continuum's 3.35% unrounded forecast and Kalshi's roughly 7% price on 'above 3.4%' both support this, and even repeating last December's non-gasoline strength gives about 3.41%. The Polymarket mid of 89.5% sits between the more cautious nowcast error distribution (about 75-85% YES) and Kalshi's roughly 93%, so I stay close to the anchor with a slight shade down for the thin rounding margin.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10458",
+   "has_trace": true
+  },
   {
    "id": 9976,
    "scanned_at": "2026-12-18T23:05:25.792368",
@@ -38296,6 +38366,20 @@
   }
  ],
  "Will the Iranian regime fall by June 30, 2027?": [
+  {
+   "id": 10462,
+   "scanned_at": "2026-12-26T00:22:27.135178",
+   "date": "2026-12-26",
+   "agent": 6.5,
+   "market_price_t0": 8.5,
+   "edge": -0.020000000000000004,
+   "confidence": 0.72,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.07). (0) The condition is not met. Reporting through Dec 25, 2026 shows the Islamic Republic governing, with the IRGC, Cabinet and Supreme Leader's office functioning, so YES still needs a clear break in continuity plus broad consensus reporting by June 30, 2027. (a) About 186 days remain. (b) If nothing changes, the market resolves NO, and an IRGC power grab, a succession or an unresolved crisis on the deadline would also resolve NO. (c) NO scenario: the blockade grinds on, scattered strikes and winter protests are contained by a largely intact repression apparatus, and the regime becomes more militarised or reaches a partial deal while still administering most Iranians. (d) YES scenario: the loss of oil income, roughly 80-90% inflation and unpaid wages set off a second nationwide uprising, possibly alongside renewed US or Israeli strikes, and security units refuse orders and a provisional authority takes over. The anchor is Polymarket at 8.5%, consistent with its sibling contracts at 3.65% by March 31, 2027 and 15.5% before 2028. Sentinel's 14% six-month estimate is higher, but its earlier 2026 estimates for this regime ran high. Base rates of about 1-3.5% per half-year, no confirmed defections, no unified opposition, and Western intelligence sources placing a regime-endangering economic shock at least a year off support shading slightly below the market, while the severity of the war, blockade and economic crisis keeps the probability well above generic base rates.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10462",
+   "has_trace": true
+  },
   {
    "id": 10060,
    "scanned_at": "2026-12-20T03:30:30.732651",
@@ -40822,6 +40906,20 @@
   }
  ],
  "Houthis capture Taiz city by December 31?": [
+  {
+   "id": 10469,
+   "scanned_at": "2026-12-26T02:44:49.609053",
+   "date": "2026-12-26",
+   "agent": 45,
+   "market_price_t0": 53.6,
+   "edge": -0.08600000000000002,
+   "confidence": 0.5,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.45). (0) The condition is not yet met. No credible source shows Houthi control of Al-Qahira Castle, and the pro-Houthi outlets Al-Masa Press and Al-Khabar Al-Yemeni place their forces near it or fighting around it. The Houthis would still have to take the castle, hold it without credible dispute, and have that evidenced by credible reporting or imagery. (a) About six days remain until 11:59 PM ET on December 31, plus a three-day window that only allows confirmation of control already established. (b) If the front froze today, the market would resolve No, but the front is moving quickly: Jabal al-Arous has fallen (AFP via four government officials, CTP-ISW assessed it as likely), Sheikh Zayed Park is reportedly lost, and more than 4,000 families have fled. (c) NO scenario: heavy Saudi close air support (75 strikes reported on the Taiz axis), mobilised residents and urban terrain slow the descent from Sabr, leaving the castle contested or its status disputed at the deadline. This fits Taiz in 2015, Marib in 2021 and the assaults repelled since December 9. (d) YES scenario: after the December 26 amnesty window expires, isolated units withdraw or defect, the Houthis descend the short distance from Sabr to the castle, and they quickly publish footage from it. The market anchor is about 54% (bid 50, ask 57) after a 44-point rise in a week, and the January 31 contract at 82% shows traders expect a fall but are unsure of the timing. I shade below the market because the strict uncontested-control standard, the short window and the partisan sourcing of the collapse claims all favour No, while the loss of the high ground and full encirclement keep Yes close to even.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10469",
+   "has_trace": true
+  },
   {
    "id": 10446,
    "scanned_at": "2026-12-25T19:07:52.376166",
@@ -44120,6 +44218,20 @@
   }
  ],
  "Will David Lisnard win the 2027 French presidential election?": [
+  {
+   "id": 10478,
+   "scanned_at": "2026-12-26T05:27:04.900193",
+   "date": "2026-12-26",
+   "agent": 28,
+   "market_price_t0": 29.3,
+   "edge": -0.013499999999999956,
+   "confidence": 0.58,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.28). (0) The condition is neither met nor impossible: no vote has been held, and Lisnard must still reach the top two on 11 April 2027 and then win the 25 April runoff (or win outright in round one). (a) About 15 weeks remain to round one and 17 to the runoff; the listed 19 April trading close falls between the rounds, but the rules resolve on the final winner. (b) If nothing changes, he narrowly misses the runoff: in mid-December full-field polls he trails Mélenchon by about 1-2 points at Harris, Ifop and OpinionWay (YouGov has him one ahead), while Attal, Philippe and Retailleau split his camp. (c) NO scenario: his soft support (52-61% certain, against 82-90% for Mélenchon and Le Pen in Odoxa) erodes under scrutiny of his programme, as with Zemmour or Pécresse, or the field stays split and he finishes third, or he narrowly loses to Le Pen as in Ifop (49-51) and YouGov (47-53). (d) YES scenario: Retailleau withdraws at his stated late January or early February decision point, tactical voting pulls in Philippe and Attal voters, he passes Mélenchon (23% to 21.5% in Ifop's sole-candidate test), and he wins a runoff that polls between 47 and 53. The market anchor is 29.35%, consistent with a sibling price of about 54% to reach the runoff and roughly even odds once there; my own estimate is about 50-54% times 50-54%, or 25-29%. Le Pen's appeal, with a ruling expected around early April, adds two-sided variance, and I found no information the market has clearly missed, so I shade only slightly below its price for the fragility of recent surges.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10478",
+   "has_trace": true
+  },
   {
    "id": 10095,
    "scanned_at": "2026-12-20T15:51:29.674143",
@@ -50613,6 +50725,20 @@
  ],
  "Will the average Ornn H200 rental price in January 2027 be above $6.00?": [
   {
+   "id": 10477,
+   "scanned_at": "2026-12-26T05:09:40.305471",
+   "date": "2026-12-26",
+   "agent": 8,
+   "market_price_t0": 10.5,
+   "edge": -0.024999999999999994,
+   "confidence": 0.7,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.08). (0) The condition is neither met nor impossible: no January 2027 settles exist yet, and the mean of the January daily settles must round to at least $6.01. (a) About six days remain before the averaging month starts and about 37 days until it ends, so there is time for a rebound, but it must come early and persist. (b) The status quo is a clear No: Ornn's last settle was $4.63 on Dec 24, the Dec 18-24 mean was about $4.92, and no settle has reached $6.00 since Dec 10. (c) NO scenario: the index stays around $4.25-5.50 as short-term capacity loosens, reported H200 re-letting at about $5 an hour adds supply, and rallies keep fading as they did on Dec 20 and Dec 22. (d) YES scenario: the rental mix shifts back to higher-priced providers and the index jumps above $6 in early January and holds, similar to the move from $5.64 to $7.31 between Oct 31 and Nov 3. The index is volatile enough to keep this tail meaningful, but October started from a similar late-September level, rallied quickly, and still averaged only $5.92. The market anchor is 10.5%, with the neighbouring $5.50 strike at 14.5% and $5.00 at 34.5%, which implies a median near $4.75. The $6.00 price looks slightly rich against the $5.50 strike and the downward trend, so I shade modestly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10477",
+   "has_trace": true
+  },
+  {
    "id": 10000,
    "scanned_at": "2026-12-19T05:03:11.026645",
    "date": "2026-12-19",
@@ -52329,6 +52455,20 @@
  ],
  "Will the average Ornn B200 rental price in September 2027 be above $8.00?": [
   {
+   "id": 10463,
+   "scanned_at": "2026-12-26T01:04:54.835789",
+   "date": "2026-12-26",
+   "agent": 39,
+   "market_price_t0": 42.5,
+   "edge": -0.034999999999999976,
+   "confidence": 0.5,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.39). (0) The condition is neither met nor impossible: no September 2027 values exist yet, so the mean of that month's finalized daily OCPI-B200 settles would have to exceed $8.00. (a) About nine months remain until the averaging window closes on September 30, 2027. (b) The status quo is a narrow NO: the index settled at $7.81 on December 24, down 13.9% over 30 days, and has held at $7.81-$7.87 since December 20. (c) NO scenario: 2027 capacity (Nvidia-backed neocloud programmes, SpaceX, re-let China-linked GPUs, Rubin volume) reaches short-term renters, the B300 premium keeps shrinking, and B200 drifts to $5-7.50. (d) YES scenario: December proves a temporary air pocket, H1 2027 data-center additions stay thin, Rubin reaches ordinary renters late, and inference demand lifts B200 back to $8.50 or more, much as forward curves underpredicted rents through 2026. The market anchor is 42.5% (bid 42, ask 43), consistent with sibling prices of 42.5% for January 2027 and about 46% for June 2027 at the same strike. With annualised volatility near 50% and a mildly declining median path of about $7.00-7.40, a lognormal estimate gives roughly 36-42%. I shade slightly below the market because of the downward term structure, recent negative momentum and the 2027 supply pipeline, but the wide distribution and past underprediction by curves argue against a larger move.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10463",
+   "has_trace": true
+  },
+  {
    "id": 9635,
    "scanned_at": "2026-12-14T09:16:41.317395",
    "date": "2026-12-14",
@@ -53184,6 +53324,20 @@
   }
  ],
  "Iran full airspace closure by January 31, 2027?": [
+  {
+   "id": 10455,
+   "scanned_at": "2026-12-25T22:10:33.109421",
+   "date": "2026-12-25",
+   "agent": 9,
+   "market_price_t0": 10.5,
+   "edge": -0.015,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) No source shows a qualifying closure since the market opened on Nov 27. OPSGROUP's Safe Airspace summary lists the Tehran FIR as available to overflights, and the Dec 13 limits were a three-hour technical restriction. IranWarLive's 'CLOSED' label conflicts with this and has no NOTAM behind it, so a YES still needs a new nationwide Iranian closure by Jan 31, 11:59 PM ET. (a) About 37 days remain. (b) The status quo resolves NO: flights are operating, and Iran apparently avoided a confirmed full closure even during the renewed US-Iran strikes from July to September. (c) NO scenario: Trump's loosely stated January decision slips or leads to continued blockade pressure, Eisenkot's government holds off, and low-level Gulf clashes bring only partial or regional restrictions. (d) YES scenario: a blockade clash or a US/Israeli decision to resume major strikes leads Tehran to issue even a brief nationwide NOTAM, as in the roughly five-hour January 2026 closure, which qualified. That tail is real given two carriers in theatre, reported Israeli strike planning, Iranian threats against US warships and Trump's record of moving quickly. The market anchor is about 10.5% (bid 9%, ask 12%), and the sibling Dec 31 contract is at about 2.7%. The related Israel-Iran ceasefire market implies about an 18% chance of a break by Jan 31, but not every break would produce a full closure. I shade slightly below the market because repeated scares and strikes since July have not produced a confirmed full closure and Trump has signalled no immediate plan.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10455",
+   "has_trace": true
+  },
   {
    "id": 9802,
    "scanned_at": "2026-12-16T13:32:08.845152",
@@ -54995,6 +55149,20 @@
  ],
  "Serbia blames Russia for arms factory explosion by June 30, 2027?": [
   {
+   "id": 10475,
+   "scanned_at": "2026-12-26T04:29:54.342080",
+   "date": "2026-12-26",
+   "agent": 15,
+   "market_price_t0": 24.5,
+   "edge": -0.095,
+   "confidence": 0.6,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.15). (0) The resolving condition has not been met. As of 25 Dec 2026, Srbija Danas and NBC report no Serbian attribution, and the cause is officially undetermined; the GRU claims come from anonymous Western officials and do not count. (a) About 186 days remain until 30 June 2027, and a new Student List cabinet is due by 15 February, so it would hold office for roughly 4.5-5.5 months of the window. (b) If nothing changes, the market resolves No: the organised-crime prosecutor's probe continues with Eurojust advising, and there is no date for findings. (c) No scenario: the badly damaged site yields inconclusive or negligence findings, or officials say only 'suspected' or 'foreign involvement' while negotiating Russian gas supply. Vrbětice took over six years to attribute, and quick attributions came mainly from NATO governments. (d) Yes scenario: seized camera and server data plus shared US intelligence confirm a drone strike, and a new minister, the PM, the president or prosecutors flatly name the GRU; the broad list of qualifying speakers and the no-retraction clause help this path. The market is at 24.5%, but I go lower because Saičić called early blame irresponsible, Šoškić opposes sanctions on Russia, Serbia gets about 80% of its gas from Russia, Trump has publicly doubted Russian responsibility, and the wording excludes hedged statements. I stay well above the floor because 20 deaths, serious Western intelligence leads and a government less tied to the old regime make a definitive statement plausible.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10475",
+   "has_trace": true
+  },
+  {
    "id": 9997,
    "scanned_at": "2026-12-19T04:23:38.291083",
    "date": "2026-12-19",
@@ -55534,6 +55702,22 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.45). (0) The condition is neither met nor impossible: Mitsotakis is the incumbent, but no election has been called or held. Resolution needs a vote and then a non-caretaker PM sworn in. (a) Mitsotakis says the vote will be in spring 2027 and the legal limit is 25 July 2027, so there is room for a repeat election before the 31 December 2027 cutoff. (b) If nothing changes, ND finishes first by about 12 points on roughly 28-29%, but with only about 109-116 seats against the 151 needed. PASOK refuses to govern with ND, so a second election is widely assumed. (c) NO scenario: two hung results, with scandal, a Samaras party and internal ND dissent weakening Mitsotakis, lead to a coalition under another ND or consensus premier, or to a non-ND government or deadlock. Even a 5% threshold projects only 138 ND seats. (d) YES scenario: undecided 2023 ND voters return for stability, possibly helped by a new bonus law that applies to the rerun, and ND wins a majority or gets close enough to attract a small partner or defectors. Mitsotakis has no comparably popular rival, leading Tsipras 29% to 15% as preferred PM. The Polymarket price is 45.5%, down 24 points in 30 days on thin volume, and the wiretapping scandal and poll slide appear to be already priced in. Rivals Tsipras and Androulakis trade near 7% each, so most of the NO weight sits on an unnamed alternative, which fits the coalition arithmetic. The roughly even base rate for sitting Greek PMs and the large seat gap offset ND's dominant lead, so I stay close to the market.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10428",
+   "has_trace": true
+  }
+ ],
+ "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026": [
+  {
+   "id": 10457,
+   "scanned_at": "2026-12-25T22:51:31.892540",
+   "date": "2026-12-25",
+   "agent": 58,
+   "market_price_t0": 72,
+   "edge": -0.14,
+   "confidence": 0.46,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.58) after one crux research pass. (0) Not resolved: no source shows a Q4 2026 delivery figure. Tesla must still report at least 500,000 and fewer than 525,000, with the release expected around January 2, 2027. (a) About six days of deliveries remain in the quarter, and the rules' publication deadline is February 28, 2027. (b) The status quo leans NO: a repeat of Q3's 486,532 misses the bracket, the record is 497,099, and most bank estimates run 482-496k, with only Goldman (about 510k, conditional on a strong December) inside. (c) NO scenario: China retail stays weak after 63,408 in October-November, battery supply holds production near 464k, and 11 days of inventory cannot fund a draw of about 36k, so deliveries land at 485-499k; a result above 525k also resolves NO. (d) YES scenario: Europe keeps growing about 70%, Korea stays strong, December China retail reaches 75-90k and production rises modestly, giving 500-515k; Q3's 24.6k beat over consensus shows this size of surprise is possible. The market anchor is 72%, up about 50 points in a week, with 475-500k at 18.5% and everything above 525k at only about 3%. That move may reflect private tracker data and fits the upward estimate revisions from JPMorgan and Deutsche Bank, so I give it substantial weight. I shade below it because volume is thin, no published data explains the jump, and 72% in one 25k-wide bracket implies more precision than delivery forecasts usually support.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10457",
    "has_trace": true
   }
  ]

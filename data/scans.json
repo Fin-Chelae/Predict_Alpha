@@ -24202,7 +24202,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-27T10:15:32.093Z",
+  "last_sync": "2026-12-27T19:45:41.060Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -44373,6 +44373,20 @@
  ],
  "Will David Lisnard win the 2027 French presidential election?": [
   {
+   "id": 10563,
+   "scanned_at": "2026-12-27T15:53:52.026452",
+   "date": "2026-12-27",
+   "agent": 27,
+   "market_price_t0": 29.3,
+   "edge": -0.023499999999999965,
+   "confidence": 0.56,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.27). (0) The condition is neither met nor impossible: no vote has occurred, and Lisnard must still secure official ballot access, reach the runoff on 11 April 2027 and win on 25 April. (a) About 15 weeks remain to round one and 17 to the runoff. The listed 19 April trading close precedes the runoff, but the market resolves on the election winner. (b) If nothing changed from today, Lisnard would narrowly miss the runoff: he averages about 16% against Mélenchon's 17.7% and Le Pen's 31%, though he reaches 20-23% when he is the sole centre-right candidate in Ifop, YouGov and Elabe polls. (c) NO scenario: Philippe and Attal stay in, his soft support (58% say they might switch) erodes under attacks on his health-insurance and pension plans, and Mélenchon or Glucksmann benefits from left tactical voting. Alternatively, he reaches the runoff and loses narrowly to Le Pen because left voters abstain. (d) YES scenario: Retailleau withdraws and endorses him around late January, Philippe fades or exits by late February, Lisnard takes second place, and anti-RN transfers carry him past Le Pen in what now polls as a 47-53% toss-up. I put his chance of reaching the runoff at roughly 50-55% and of then winning at about 50%, which gives about 25-28%. That is slightly below the liquid 29.35% Polymarket price, because the surge is slowing, large-sample Ipsos and Cluster17 polls are less favourable, and the Zemmour precedent urges caution, but none of this is clearly unpriced, so I stay close to the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10563",
+   "has_trace": true
+  },
+  {
    "id": 10478,
    "scanned_at": "2026-12-26T05:27:04.900193",
    "date": "2026-12-26",
@@ -48439,6 +48453,20 @@
  ],
  "Will South African inflation be greater than 5.0% in 2026?": [
   {
+   "id": 10561,
+   "scanned_at": "2026-12-27T12:49:13.504902",
+   "date": "2026-12-27",
+   "agent": 11,
+   "market_price_t0": 19.8,
+   "edge": -0.08800000000000001,
+   "confidence": 0.71,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.11). (0) The condition is not yet resolved. The latest Stats SA print is November at 5.4%, and the December figure is due 20 January 2027; it must print 5.1% or higher for YES. (a) About 24 days remain until the release, but the December price data are essentially already determined. (b) Carrying November's rate forward would give YES, but the confirmed 352c/l petrol cut effective 2 December changes that. With December 2025 at 103.6 and November 2026 at 109.0, YES needs an index of about 108.9. A fuel fall of about 10% on a 3.8% weight and a 143.7 index level removes roughly 0.55 index points, so non-fuel items must add about 0.4 points. CPI excluding fuel rose only about 0.1% in both December 2025 and November 2026, which points to roughly 4.8-5.0%. (c) NO scenario: rentals add about 0.1 points, food is flat, accommodation partly unwinds its 4.8% November jump, and the print is 4.8-5.0%, in line with the Reserve Bank's 5.0% and near Investec's 4.7%. (d) YES scenario: diesel's small cut limits the fuel drag while rentals, travel, water tariffs and firm core inflation lift non-fuel prices by 0.4%, giving the 5.1% that PSG's Els expects. The market mid is 19.8%, but the spread is wide (12% bid, 28% ask), the last trade was 13%, and the 4.7-5.0% bucket trades near 78%. I sit slightly below the bid because the index arithmetic favours NO, while keeping some weight for the one-tenth margin and Els's forecast.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10561",
+   "has_trace": true
+  },
+  {
    "id": 10088,
    "scanned_at": "2026-12-20T12:44:54.831620",
    "date": "2026-12-20",
@@ -50803,6 +50831,20 @@
  ],
  "Will the average Ornn H200 rental price in June 2027 be above $6.00?": [
   {
+   "id": 10557,
+   "scanned_at": "2026-12-27T10:44:59.019807",
+   "date": "2026-12-27",
+   "agent": 25,
+   "market_price_t0": 27.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.52,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.25). (0) The condition is not met and cannot be yet, because no June 2027 settles exist. Ornn's page shows $4.60 on Dec 26, 2026, so the June daily mean must come in roughly 30% higher. (a) The averaging window opens in about five months and ends June 30, 2027, with finalization in early July. (b) If nothing changes, the answer is No: the index is down 32% in a month, rebounds have been fading, and Dec 25 set a new three-month low of $4.57. (c) NO scenario: returning H200 capacity (the reported ~50,000-GPU lease lapse and export-control cancellations), Rubin volume shipments and 2027 capacity additions keep the index around $3.50-$5.50. (d) YES scenario: a new H1 2027 demand squeeze, or a provider-mix reversal toward list prices of $5.29-$8.14, lifts the index back above $6 and holds it there through June, much as it went from $4.80 in late September to a $6.70 November average. Volatility is very high: with a June median of about $4.50-$4.90 and six-month log volatility of about 0.45-0.5, the chance of exceeding $6 is roughly 25-33%. Sibling-market implied medians of about $4.7 for March and $5.25 for September are consistent with that range. The Polymarket mid of 27.5% therefore looks about fair, and I shade slightly below it for negative momentum, the supply outlook and the need for a full-month average.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10557",
+   "has_trace": true
+  },
+  {
    "id": 10080,
    "scanned_at": "2026-12-20T09:37:42.233942",
    "date": "2026-12-20",
@@ -51022,6 +51064,20 @@
   }
  ],
  "Will the average Ornn H100 rental price in June 2027 be above $3.80?": [
+  {
+   "id": 10576,
+   "scanned_at": "2026-12-27T19:08:39.491342",
+   "date": "2026-12-27",
+   "agent": 15.5,
+   "market_price_t0": 19.5,
+   "edge": -0.04000000000000001,
+   "confidence": 0.6,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.15). (0) The condition is neither met nor impossible: no June 2027 values exist, and the mean of Ornn's finalized daily settles for that month must round to at least $3.81. (a) About five months remain until the June averaging window opens and about six until trading closes. (b) The status quo is a clear No: OCPI-H100 settled at $2.66 on Dec 26, December averages $2.79, November averaged $3.15, and the highest daily settle since Sept 28 is $3.53, so Yes needs a rise of about 43% held across a full month. (c) No scenario: the index stays between $2.20 and $3.30 as new capacity, Rubin deliveries and possibly displaced Southeast Asian GPUs add supply, or a rally fades as November's did, falling from $3.53 to $2.78 in about two weeks. (d) Yes scenario: a second on-demand squeeze starts in spring 2027, driven by AI-lab demand, Hopper contract renewals and thin 1H27 power additions, and lasts through June; precedents are the roughly 64% surge in spring 2026 and the 43% gain in October 2026. The market anchor is 19.5% (bid 19%, ask 20%), down 7 points in 30 days. Sibling markets imply medians near $2.69 for March and $2.64 for September 2027, and with annualized volatility of roughly 60-75% that puts the chance of a monthly mean above $3.80 at about 12-20%. I shade slightly below the market because the curve is flat, the outlook includes new supply and distant tail strikes trade thinly, but I keep a substantial tail because forward curves badly underestimated H100 rents over the past year.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10576",
+   "has_trace": true
+  },
   {
    "id": 10104,
    "scanned_at": "2026-12-20T19:03:31.920242",
@@ -56052,6 +56108,22 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.14). (0) The condition is not met: CiberCuba reported on Dec 26 that Castro remains in Cuba, and no source places him abroad since the market opened. A Yes still needs a confirmed physical presence in another country by June 30, 2027; Guantánamo, boats and flights he has not exited do not count. (a) About 186 days remain. (b) The status quo resolves No: he is 95 and frail, his last known foreign trip was in March 2023, Díaz-Canel has publicly rejected exile, and the NYT says the Türkiye plan faces major obstacles. (c) No scenario: Washington continues its squeeze or carries out limited strikes on drones and air defenses while Castro stays on the island, which fits reporting that a raid to seize him is less likely for now and that Rubio and other advisers are cautious. (d) Yes scenario: Trump, who said he would decide on military action within a couple of weeks, orders a Maduro-style capture under the existing indictment and Castro is flown out alive, or the regime cracks and the family accepts safe passage. The anchor is the live Polymarket mid of 20.5%, and the sibling US-custody-by-June-30 contract is also at 20.5%, though both are thinly traded. I go below the market because a Yes requires a specific operation to be chosen, to succeed and to take a frail 95-year-old alive, while voluntary exit looks remote. I stay well above a pure base rate because JSOC and CIA planning, regional deployments and the Maduro precedent are real. His death before a confirmed exit would settle at the last fair price, which adds some settlement noise but does not favor Yes.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10517",
+   "has_trace": true
+  }
+ ],
+ "Next Fable Model (5.3+) released by January 31, 2027?": [
+  {
+   "id": 10558,
+   "scanned_at": "2026-12-27T11:58:07.088529",
+   "date": "2026-12-27",
+   "agent": 61,
+   "market_price_t0": 67.5,
+   "edge": -0.06500000000000006,
+   "confidence": 0.5,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.61). (0) The condition is not yet met: Anthropic's models overview and release notes show Fable 5.2 (Nov 9) as the newest Fable, with no 5.3+ ID, so a publicly accessible Fable 5.3+ would still have to launch by Jan 31, 11:59 PM ET. (a) About 35 days remain, with roughly four full working weeks after the holidays. (b) If nothing changes from today, the market resolves NO, and Anthropic has neither announced nor teased a successor. (c) NO scenario: the safeguard-conditional hold on frontier releases, which already delayed Opus 5.6, pushes the next Fable into February, or Opus 5.6's strength at half the price removes the urgency; the slower Opus-to-Fable lag (48 days) points to about Feb 7. (d) YES scenario: Anthropic reuses the classifier stack shipped with Opus 5.6 on Dec 21 and launches a post-trained Fable 5.5 or 5.6 in the second half of January, consistent with prior Fable gaps of 69 and 84 days (Jan 17 to Feb 1), the unconfirmed 'Fable Next' sightings, and competitive pressure from GPT-6.3 Astra. Polymarket is the anchor at 67.5%, with its February contract at 83.5%, but other crowds are lower: Manifold is at 58% and Kalshi was reported at about 48% to 61%. The deadline also sits at the late edge of a cadence based on only two gaps, so I shade modestly below the Polymarket price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10558",
    "has_trace": true
   }
  ]

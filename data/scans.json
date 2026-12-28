@@ -505,6 +505,20 @@
  ],
  "Will Javier Milei win the 2027 Argentina presidential election?": [
   {
+   "id": 10617,
+   "scanned_at": "2026-12-28T07:02:30.205530",
+   "date": "2026-12-28",
+   "agent": 52,
+   "market_price_t0": 54.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.5,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.52). (0) The condition is neither met nor impossible: the electoral chamber's site shows no 2027 results, so Milei must still win on 24 October 2027 or in a likely 21 November runoff. (a) About ten months remain to the first round and eleven to a runoff, which leaves room for large shifts in the economy, alliances and candidates. (b) If nothing changes, Milei leads the first round at roughly 35-42% but falls short of an outright win, then faces a near-tied runoff with Kicillof: Synopsis 43.7-43.3, Explanans 43.5-44.4, Proyección 41.3-41.5, with Zentrix and Haime showing him behind. (c) NO scenario: recession, 8.3% unemployment and rejection near 59% persist, or a peso run hits, and a unified Peronism behind Kicillof or Massa wins the runoff, much as Macri lost in 2019 with similar approval. (d) YES scenario: the forecast 2027 recovery and disinflation arrive, the US swap line prevents a currency crisis, Bullrich and PRO align with him, and he wins outright or narrowly takes the runoff against a divided opposition. The market anchor is 54.5%, up 8 points in 30 days, and the one independent model gives 56%, rising to 70% with an LLA-PRO alliance. I shade slightly below the market because approval of about 37-40% is historically weak for incumbents and runoff polls are level or slightly unfavourable, but incumbency, late-year momentum and opposition disarray justify staying close to it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10617",
+   "has_trace": true
+  },
+  {
    "id": 10538,
    "scanned_at": "2026-12-27T04:28:59.507927",
    "date": "2026-12-27",
@@ -1318,6 +1332,20 @@
   }
  ],
  "Will CATL be removed from Chinese Military Companies list by June 30, 2027?": [
+  {
+   "id": 10603,
+   "scanned_at": "2026-12-28T03:35:09.553056",
+   "date": "2026-12-28",
+   "agent": 13,
+   "market_price_t0": 13,
+   "edge": 0,
+   "confidence": 0.62,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.13). (0) The condition is not met. The June 10, 2026 Federal Register list names CATL, and the only later removal notices cover WuXi AppTec (Nov 10) and Novogene (Dec 16). A YES still needs a published Pentagon delisting of CATL itself by June 30, 2027. (a) About 184 days remain. (b) If nothing changes, CATL stays listed and the market resolves NO. (c) NO scenario: CATL's Dec 17, 2026 D.D.C. suit follows an ordinary summary-judgment schedule past the deadline (Alibaba's June 2026 suit only reaches a hearing in March 2027), or CATL wins on procedure and gets a Hesai-style remand without vacatur. Hesai was still listed in mid-December, four months after its appellate win, and the Pentagon could cure the notice defect while keeping CATL listed. (d) YES scenario: the Pentagon withdraws the listing voluntarily under the Hesai due-process precedent, as it did for Novogene 38 days after that company sued, or CATL wins a quick preliminary injunction followed by a compliance delisting, as WuXi did in about five months. CATL's use of Hesai's lawyers and its claim that it had no notice of the new grounds make this path credible. Against that, CATL is a politically prominent target named in the FY2024 NDAA, its earlier removal requests failed, and no injunction motion or sign of Pentagon reconsideration has been found. The market's 13% mid (12% bid, 14% ask) already postdates the lawsuit and the Novogene removal, and I found no unpriced information strong enough to move away from it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10603",
+   "has_trace": true
+  },
   {
    "id": 10121,
    "scanned_at": "2026-12-21T02:53:18.574753",
@@ -7478,6 +7506,20 @@
   }
  ],
  "Tyler Robinson convicted of homicide?": [
+  {
+   "id": 10612,
+   "scanned_at": "2026-12-28T05:24:56.231752",
+   "date": "2026-12-28",
+   "agent": 3.5,
+   "market_price_t0": 9,
+   "edge": -0.05499999999999999,
+   "confidence": 0.84,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met: Robinson pleaded not guilty on Sept. 1, 2026, and no source reports a conviction, plea change or dismissal, so a Yes still needs a homicide conviction by July 31, 2027. (a) About 215 days remain. (b) The status quo resolves No, because Judge Graf set jury selection for June 21, 2028, about 11 months after the deadline, and rejected even an October 2027 start. (c) No scenario: pretrial litigation over FBI bullet testing, discovery and a possible venue change runs through 2027 with the death notice in place and no plea. (d) Yes scenario: prosecutors withdraw the death notice in spring 2027 and Robinson pleads guilty to aggravated murder for life without parole, as Ayoola Ajayi did about 15 months after his arrest, with sentencing within 45 days. That path is legally simple, but no source shows talks or an offer, the state remains committed to capital punishment, the defense sought a 2029 trial, and high-profile capital pleas such as Kohberger's tend to come close to trial. The market anchor is 9% (bid 8%, ask 10%, last trade 6%); I go lower because the only viable route is an unusually early plea with no supporting signal, and long-dated low-probability contracts often carry a premium from capital lockup. The thin Manifold price of 27% deserves little weight.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10612",
+   "has_trace": true
+  },
   {
    "id": 10533,
    "scanned_at": "2026-12-27T02:30:44.983846",
@@ -24202,7 +24244,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-27T19:45:41.060Z",
+  "last_sync": "2026-12-28T11:28:13.957Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -26368,6 +26410,20 @@
   }
  ],
  "US x Cuba military clash in 2026?": [
+  {
+   "id": 10620,
+   "scanned_at": "2026-12-28T07:43:11.608755",
+   "date": "2026-12-28",
+   "agent": 97.5,
+   "market_price_t0": 96.7,
+   "edge": 0.008499999999999952,
+   "confidence": 0.94,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.97). (0) Resolution check: the condition appears already met. CBS (citing US officials), Reuters, CNBC and Al Jazeera report that US forces struck Cuban military drone warehouses in Havana at about 2 a.m. EST on December 28, 2026, and Trump announced it himself. The market page already shows 'Outcome proposed: Yes'. (a) About four days remain until the December 31, 11:59 PM ET deadline, but the strike already falls inside the window, so time left matters little. (b) If nothing changes from today, the status quo is a Yes resolution, because the rules define a military encounter as 'any incident involving the use of force such as missile strikes', and the exclusions for warning shots, uninhabited areas and territorial waters do not fit a hit on military buildings in Havana. (c) NO scenario: a dispute succeeds on the argument that a one-sided standoff strike with no Cuban return fire is not an encounter 'between' the two forces, or the early reports prove badly wrong. (d) YES scenario: the proposed Yes stands on the consensus of credible reporting, with any Cuban retaliation before the deadline removing the remaining ambiguity. The market anchor is about 96.65% (bid 95.6%, ask 97.7%), while the related 'US strike on Cuba by December 31' market trades at 99.75%, so the gap is mostly interpretation risk. The similar US x Venezuela engagement contract resolved Yes, which supports pricing slightly above the mid.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10620",
+   "has_trace": true
+  },
   {
    "id": 10331,
    "scanned_at": "2026-12-24T02:10:49.552695",
@@ -31407,6 +31463,20 @@
  ],
  "Will David Lisnard advance to the second round of the next French presidential election?": [
   {
+   "id": 10614,
+   "scanned_at": "2026-12-28T06:20:54.254096",
+   "date": "2026-12-28",
+   "agent": 43,
+   "market_price_t0": 44.5,
+   "edge": -0.014500000000000013,
+   "confidence": 0.56,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.43). (0) The condition is neither met nor impossible: the first round is set for 11 April 2027, and Lisnard would have to finish in the top two there (or win outright). (a) About 15 weeks remain, with sponsorships closing 5 March and the official candidate list expected around 9 March. (b) On the status quo he narrowly misses: the mid-December Harris, Ifop and OpinionWay waves with a full field put him at 17-18% against 18-19% for Mélenchon, with Le Pen safely first at 31-32%. (c) NO scenario: Philippe, Attal or Retailleau stay in, scrutiny of his pension and spending plans deflates a weeks-old surge, and Mélenchon's firmer vote (79% certain against 51% in Ifop) grows late as it did in 2022. (d) YES scenario: Retailleau exits around late January, Philippe and Attal withdraw or are squeezed, and tactical centre-right voters lift him above 20%, consistent with Ifop's 23 to 21.5 lead when he is the sole centre-right candidate. The market anchor is 44.5%, and the public models near 28% rely partly on older pre-surge polls and ignore likely consolidation, so they understate him. I shade slightly below the market because of his soft support, the reported plateau in online momentum, Mélenchon's record of beating his polls and the absence of any confirmed withdrawal, but none of this is clearly unpriced.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10614",
+   "has_trace": true
+  },
+  {
    "id": 10534,
    "scanned_at": "2026-12-27T03:28:53.930438",
    "date": "2026-12-27",
@@ -32842,6 +32912,20 @@
   }
  ],
  "Will Louisiana enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 10600,
+   "scanned_at": "2026-12-28T02:35:02.369180",
+   "date": "2026-12-28",
+   "agent": 4,
+   "market_price_t0": 11.5,
+   "edge": -0.07500000000000001,
+   "confidence": 0.77,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met: the legislature's site shows no 2027 bills yet, and trackers report no statewide moratorium enacted, filed or announced in Louisiana. A YES needs a bill or amendment to be filed, passed by both chambers, and then signed, allowed to become law, passed over a veto, or approved by voters by December 31, 2027. (a) About 12 months remain, but the only scheduled legislative window is the fiscal-focused April 12 to June 10, 2027 session, with an April 2 prefile deadline and a five-bill cap per member on non-fiscal bills. (b) The status quo is NO: Gov. Landry says 'we need to build more' and 'we don't need a moratorium', he holds the veto through the whole window, chamber leaders back the build-out, and there is no citizen initiative process. (c) NO scenario: lawmakers channel public anger into ratepayer, water, siting or tax-incentive conditions, none of which qualify, while any moratorium bill dies in committee as milder 2026 bills did. (d) YES scenario: election-year backlash over transmission-line land takings and power rates leads Republicans to pass a pause on loads above 100 MW, and Landry reverses or a two-thirds majority goes around him. The base rate is low, with one enacted statute (New York) among roughly 17 states that considered pauses, though opposition is growing and Texas shows a Republican governor can shift. The market is at 11.5%, but the June 30, 2027 sibling is only 3.25%, which implies about 8 points for July to December 2027, when no regular session is scheduled and only a special session, a fall ballot measure or late action on a passed bill could deliver a YES. That gap looks overpriced, so I go well below the market while leaving some room for a fast-moving national backlash.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10600",
+   "has_trace": true
+  },
   {
    "id": 10119,
    "scanned_at": "2026-12-21T01:52:34.009715",
@@ -36148,6 +36232,20 @@
   }
  ],
  "Claude 6 released by March 31, 2027?": [
+  {
+   "id": 10606,
+   "scanned_at": "2026-12-28T04:04:44.680935",
+   "date": "2026-12-28",
+   "agent": 18,
+   "market_price_t0": 21.5,
+   "edge": -0.035,
+   "confidence": 0.62,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.18). (0) The condition is not met: Anthropic's models overview and newsroom, read December 28, 2026, show Fable 5.2, Opus 5.6, Sonnet 5.6 and Haiku 5.5 as the latest models. A YES still needs a publicly accessible Claude model numbered 6 or higher by March 31, 2027. (a) About 93 days remain. (b) If nothing changes the market resolves NO, since Anthropic keeps shipping 5.x point releases, most recently Opus and Sonnet 5.6 on December 21. (c) NO scenario: next-generation pretraining, already moved from November to January and possibly later, leaves too little time for post-training, risk sign-off and safeguards, so Q1 brings a Fable 5.3 or similar and Claude 6 arrives in Q2 or later. (d) YES scenario: Anthropic builds on already-trained internal weights (Model 7 or Model 8), answers pressure from GPT-6.3 and GPT-Ada, and brands a February or March Fable or Opus release as '6'. The last two generation gaps were 444 and 383 days, while March 31 is only 295 days after Claude 5, though the sample is tiny and the release cadence has sped up. Polymarket at 21.5% and Kalshi at about 23% agree closely, with both near 73% for June 30, which fits a Q2-centred launch. I shade slightly below the market because there is no credible leak, model ID or teaser and safeguard gates have already delayed a point release, but the version label is Anthropic's choice, so a meaningful YES tail remains.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10606",
+   "has_trace": true
+  },
   {
    "id": 10071,
    "scanned_at": "2026-12-20T06:44:10.271237",
@@ -47789,6 +47887,20 @@
  ],
  "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election?": [
   {
+   "id": 10621,
+   "scanned_at": "2026-12-28T08:20:58.305011",
+   "date": "2026-12-28",
+   "agent": 84,
+   "market_price_t0": 79.5,
+   "edge": 0.04499999999999993,
+   "confidence": 0.68,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.84). (0) The condition is neither met nor impossible: no vote has been held, so Le Pen must still reach the Constitutional Council's list (expected around 9 March) and then top the first round. (a) About 15 weeks remain, because the first round has moved to 11 April 2027 although the market text still says 18 April. (b) If nothing changes, YES wins comfortably: she leads every December scenario at roughly 30-39%, averaging about 31% against 18% for Mélenchon and 16% for Lisnard, and Ifop reports 87% of her voters are certain of their choice. (c) NO scenario: she is ruled ineligible, the RN switches to Bardella before the 5 March sponsorship deadline, or Lisnard consolidates the centre-right vote while legal affairs erode her support, echoing the late reversals of 1995 and 2017. (d) YES scenario: she stays on the ballot, with the appeal pending or withdrawn before the 4 March hearing, and keeps most of a firm base while rivals split the remaining vote. The anchor is Polymarket at 79.5%, with Kalshi's equivalent contract at about 78%. I go modestly higher because Bardella is priced at only about 1.4% to win the presidency, which implies a small chance of a candidate swap, and because a lead of 10 points or more across pollsters makes the priced risk of being outpolled look somewhat high. I stay well below the 96% from Sondagio's untested model because the eligibility question is legally unsettled and French frontrunners have collapsed late before.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10621",
+   "has_trace": true
+  },
+  {
    "id": 10074,
    "scanned_at": "2026-12-20T07:58:22.039425",
    "date": "2026-12-20",
@@ -48258,6 +48370,20 @@
   }
  ],
  "Will Gemini Krypton debut with an HLE-Diamond score of 50% or higher?": [
+  {
+   "id": 10609,
+   "scanned_at": "2026-12-28T04:45:15.706450",
+   "date": "2026-12-28",
+   "agent": 60,
+   "market_price_t0": 54.6,
+   "edge": 0.05399999999999994,
+   "confidence": 0.5,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.60). (0) The condition is not yet met: no Krypton entry was found on agi.safe.ai or dashboard.safe.ai, and Google has not announced the model. YES still needs a release under the Krypton name (or confirmation that a differently named model is Krypton), a CAIS listing, and a score of at least 50%, all by June 30, 2027. (a) About 184 days remain, which is ample given Google's pace of roughly one Gemini 4-era release every three weeks. (b) If nothing changes and no qualifying model is listed, the market resolves No. (c) NO scenario: Krypton is shelved, ships as Silicon, Neon 2, Carbon Ultra or another name without confirmation, or gets a restricted release that CAIS never lists. Internal names have changed before (Barium-B reportedly shipped as Argon), and Krypton has gone 49 days since the leak versus 2-19 days for its siblings. (d) YES scenario: Google ships Krypton as a Pro-tier model in early 2027 and CAIS lists it near or above Neon (65.2) and Carbon (63.6). A sub-50 debut looks very unlikely, since even the Flash-class Hydrogen scored 52.6. The market anchor is about 55% on a wide 45/65 book with a last trade of 60%. The sibling release markets show about 65% by January 31 and 75% by March 31, although another snapshot was lower. Taking roughly 72-75% for a qualifying release by June, 85-88% for a CAIS listing and about 97% for clearing 50 gives low 60s, so I shade slightly above the mid while discounting for naming risk and thin liquidity.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10609",
+   "has_trace": true
+  },
   {
    "id": 9817,
    "scanned_at": "2026-12-16T18:15:50.133556",
@@ -48924,6 +49050,20 @@
   }
  ],
  "Will the average Ornn B300 rental price in January 2027 be above $11.00?": [
+  {
+   "id": 10602,
+   "scanned_at": "2026-12-28T03:23:56.203043",
+   "date": "2026-12-28",
+   "agent": 13,
+   "market_price_t0": 16.5,
+   "edge": -0.035,
+   "confidence": 0.66,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.13). (0) Not resolved: no January 2027 settles exist yet. Ornn's page shows OCPI-B300 at $9.76 for Dec 26, so YES needs the January mean to reach about $11.01, roughly 12.8% above spot. (a) About four days remain before the averaging window opens, and it then runs through Jan 31, so any rebound must come early and last. (b) The status quo is NO: holding $9.76 leaves the mean more than $1 short, and even December's high of $10.98 held all month would fail. The last 33 settles were all below $11, and monthly averages have fallen from $12.29 to $11.46 to $10.46. (c) NO scenario: displaced China-linked capacity and new Blackwell supply keep on-demand rents at $9-10.50, or a brief spike fades as it did in mid-November. (d) YES scenario: the index jumps 15-20% in early January, as it did in early and late October and mid-November, and holds above $11.20 on seller repricing or a shift in the trade mix. Assuming daily volatility of about 2.5-3%, the monthly mean has a standard deviation of roughly 10%, which implies about a 10-13% chance of clearing the threshold, a bit less with downward momentum. The market is at 16.5% (last close 14.5%) and may reflect a newer settle I cannot see, so I shade only modestly below it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10602",
+   "has_trace": true
+  },
   {
    "id": 9252,
    "scanned_at": "2026-12-09T14:48:23.477187",
@@ -52499,6 +52639,20 @@
  ],
  "P vs BQP not solved by end of 2027?": [
   {
+   "id": 10597,
+   "scanned_at": "2026-12-28T01:37:53.797600",
+   "date": "2026-12-28",
+   "agent": 85,
+   "market_price_t0": 81,
+   "edge": 0.039999999999999925,
+   "confidence": 0.58,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.85). (0) The condition is not yet decided. As of 2026-12-28 no source shows a qualifying proof in either direction: Quanta lists none, Wikipedia still marks the problem as open, and OpenAI staff denied the Dec 4 P=BQP rumour. NO would need a public written proof plus journal publication, society recognition, or two listed sources describing the problem as resolved. (a) About 368 days remain until Dec 31, 2027, 11:59 PM ET. (b) If nothing changes, the market resolves YES (not solved). (c) NO scenario: an AI lab releases a Lean-checked proof of P≠BQP (or of something stronger, such as P≠BPP), or a collapse such as P=BQP, and Quanta plus a second listed source report it as resolved within weeks, much as VP≠VNP was covered by Quanta about 10 days after release. (d) YES scenario: AI progress continues in arithmetic complexity, algorithms and oracle results, but no unconditional Boolean or quantum separation or full dequantization appears, or a late-2027 claim is not recognised in time. The market anchor is 81% (bid 80, ask 82), and the sibling direction markets sum to about 18.5% for a resolution, though the separate 'solved by Dec 31, 2027' market shows 30%. I go modestly above the anchor for three reasons: a separation implies P≠PSPACE and must overcome algebrization, a collapse implies P=BPP and polynomial-time factoring while cryptanalysis work is reportedly paused, and OpenAI's large manuscript index shows nothing aimed at this question. I stay well short of the historical base rate because 2026 AI results (the ETH refutation, VP≠VNP, Millennium problem claims) have repeatedly beaten expert expectations, and unreleased lab work cannot be observed.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10597",
+   "has_trace": true
+  },
+  {
    "id": 10116,
    "scanned_at": "2026-12-21T00:54:24.782511",
    "date": "2026-12-21",
@@ -53894,6 +54048,20 @@
   }
  ],
  "EU country blames Russia for new sabotage attack by December 31, 2026?": [
+  {
+   "id": 10608,
+   "scanned_at": "2026-12-28T04:37:59.347804",
+   "date": "2026-12-28",
+   "agent": 12,
+   "market_price_t0": 15.5,
+   "edge": -0.035,
+   "confidence": 0.66,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.12). (0) No source shows the condition clearly met. The resolution-source read found no qualifying attribution since the market opened on 2026-11-19, and the listing is still open at about 15.5% Yes. A Yes needs either a first-time, unhedged official attribution or charge for a completed attack since Sept 1, or acceptance of an existing borderline case. (a) About four days remain, to 11:59 PM ET on Dec 31, over a holiday stretch with no scheduled announcement, indictment or verdict found. (b) The status quo resolves No. The Riga arson dates to July 19, the Gdansk, Romanian and German plots were not carried out, and the Dec 8 Polish Starlink charges look like a re-attribution because a minister blamed Russian services on Oct 12. (c) No scenario: investigations in Germany, Lithuania and Bulgaria stay open, officials keep to 'suspected' or 'not excluded' wording, and the deadline passes. (d) Yes scenario: a government makes a prompt attribution of a new or pending attack, as Estonia did within two days over Threod, or the resolver accepts Poland's Nov 30 statements that Russian services ordered the November monument defacements, or the Dec 8 Starlink charges. Those borderline cases have been public for weeks without resolving the market, while the price fell about 59 points in 30 days, which suggests traders do not see them as qualifying. I therefore sit slightly below the 15.5% market price, keeping a real tail for rules interpretation and a surprise statement.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10608",
+   "has_trace": true
+  },
   {
    "id": 10124,
    "scanned_at": "2026-12-21T03:53:52.249663",

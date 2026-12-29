@@ -24258,7 +24258,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-29T00:10:59.463Z",
+  "last_sync": "2026-12-29T10:56:59.049Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -32621,6 +32621,20 @@
  ],
  "Will Oklahoma enact a data center moratorium by December 31, 2027?": [
   {
+   "id": 10670,
+   "scanned_at": "2026-12-29T03:41:49.819145",
+   "date": "2026-12-29",
+   "agent": 3.5,
+   "market_price_t0": 9,
+   "edge": -0.05499999999999999,
+   "confidence": 0.8,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met: the Genloop tracker shows no statewide moratorium in force as of Dec 28, 2026, and SB 1488 died in committee in 2026. A new bill would have to be filed, clear both chambers and become law, or an initiative would have to win a statewide vote, by Dec 31, 2027. (a) About 12 months remain, but the practical window is the regular session from Feb 1 to May 28, 2027, with a mid-January filing cutoff and a March origin-chamber deadline. (b) If nothing changes, the outcome is No: local pauses do not count, and the legislature has preferred ratepayer protection (HB 2992) and tax-break repeal. (c) NO scenario: Goodwin's minority-party ban and any Sacchieri refiling stall in the Senate, where Pro Tem Paxton publicly opposes a statewide pause, and lawmakers pass guardrails, noise rules or an end to the property tax exemption instead. (d) YES scenario: rural Republican anger over projects in unzoned counties forces a one-year pause on 100 MW+ facilities into a guardrails bill, and Governor-elect Mazzei signs it or lets it become law despite opposing a moratorium. The market anchor is 9% mid (7% bid, 7% last trade), down 11.5 points in 30 days. I go below it because the Senate leader and governor-elect are both opposed, 2026 moratorium bills almost never became law (at most New York, per an unconfirmed report), and no initiative petition was found. I keep a few points for the strong national and local backlash and for a late amendment vehicle.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10670",
+   "has_trace": true
+  },
+  {
    "id": 10193,
    "scanned_at": "2026-12-22T02:59:53.732595",
    "date": "2026-12-22",
@@ -32766,6 +32780,20 @@
   }
  ],
  "Will Missouri enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 10666,
+   "scanned_at": "2026-12-29T02:41:58.994776",
+   "date": "2026-12-29",
+   "agent": 8,
+   "market_price_t0": 15,
+   "edge": -0.06999999999999999,
+   "confidence": 0.66,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.08). (0) The condition is not met: the Missouri Senate site shows SB 73 (Rook), the only identified qualifying vehicle, still 'Prefiled' with no committee. It would have to pass both chambers with its default freeze intact and then become law by signature, inaction or veto override. (a) About 12 months remain, but the practical window is the regular session from Jan 6 to mid-May 2027; the 2028 session opens after the deadline, initiatives cannot reach a vote in time, and no special session is planned. (b) If nothing changes, the outcome is No. (c) No scenario: lawmakers answer the backlash with Gov. Kehoe's 'bill of rights' standards, cost allocation, or local-control rules like those Speaker-designate Riley has described, none of which qualify, while SB 73 stalls in committee or is softened into conditions. (d) Yes scenario: post-election pressure, 55-29 public opposition to data centers, Hawley's federal pause bill and a bipartisan bloc push SB 73 or a shorter freeze for large facilities into a package that Kehoe signs or lets become law. The market anchor is 15% (bid 13%, ask 17%), with the June 2027 sibling at 13.5%, which correctly places most of the chance in the spring session. I go below it because leadership signals favor regulation, only one statutory statewide moratorium (New York) was found among 31 or more 2026 bills, and Missouri passes only a small share of filed bills. I stay well above a pure base rate because the political climate has shifted sharply and a qualifying Republican-sponsored bill exists.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10666",
+   "has_trace": true
+  },
   {
    "id": 10189,
    "scanned_at": "2026-12-22T01:59:51.694411",
@@ -38218,6 +38246,20 @@
   }
  ],
  "Zelenskyy out as Ukraine president by June 30, 2027?": [
+  {
+   "id": 10677,
+   "scanned_at": "2026-12-29T05:42:56.411266",
+   "date": "2026-12-29",
+   "agent": 8.5,
+   "market_price_t0": 13,
+   "edge": -0.045,
+   "confidence": 0.72,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) The condition is not met: the presidential website and press coverage through 28 December 2026 show Zelenskyy in office, and his 15 December Reuters offer to leave was conditional on Russia ending the war, not a resignation announcement. He told BFMTV a day later that he would not quit. (a) About six months remain until 30 June 2027. (b) If nothing changes, this resolves No: martial law runs to 29 January and has been extended 21 times, elections are barred while it lasts, and Article 108 keeps him in post until a successor takes over. (c) NO scenario: Russia keeps rejecting a lasting ceasefire, martial law is renewed in January and April, and he stays; even if martial law lapsed in January, the roughly six-month preparation gap plus a campaign pushes any handover past the deadline. Impeachment needs 338 of about 390 sitting deputies and no motion exists. (d) YES scenario: a US-brokered settlement makes his exit a term and he announces a resignation, which resolves the market immediately; death, incapacity or a scandal-driven resignation are smaller tails. The market anchor is 13% (bid 12, ask 14), down 7.5 points in 30 days. Related markets put a ceasefire by 31 March at 10.5% and an election called by 30 June at about 18%, and most such outcomes would not involve an announced resignation by June. Allowing roughly 4-5% for a deal-linked exit, 1.5-2% for death or incapacity, and 2% for other political exits or loose resolution of a conditional announcement gives a figure modestly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10677",
+   "has_trace": true
+  },
   {
    "id": 10471,
    "scanned_at": "2026-12-26T03:28:26.996187",
@@ -48235,6 +48277,20 @@
  ],
  "Will Denmark be 2nd in the World Happiness Report 2027?": [
   {
+   "id": 10672,
+   "scanned_at": "2026-12-29T04:22:45.158322",
+   "date": "2026-12-29",
+   "agent": 61,
+   "market_price_t0": 58,
+   "edge": 0.030000000000000027,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.61). (0) The condition is neither met nor impossible: the resolution source's homepage (archived 24 Dec 2026) still shows the 2026 edition, and the 2027 ranking is due around 20 March 2027. (a) That leaves about three months to publication, ahead of the 1 April close and the 30 June fallback. (b) In the latest table Denmark is 3rd at 7.539, just 0.001 behind Iceland (7.540) and 0.100 ahead of Costa Rica (7.439). The new window should drop 2023, when Iceland (about 7.56) outscored Denmark (about 7.50). The carried-over 2024–25 averages are then roughly Denmark 7.56, Iceland 7.53 and Costa Rica 7.47, so an unchanged picture slightly favours Denmark. (c) NO scenario: Iceland's noisy sample of about 500 beats Denmark's 2026 reading by about 0.06 or more, or Costa Rica's rise continues and it beats Denmark by about 0.18. (d) YES scenario: Denmark's 2026 score holds near 7.5–7.6, Iceland stays in its usual range amid a weaker economy, and Costa Rica falls short. Assuming a noise SD of about 0.12 on the yearly Denmark–Iceland difference, Denmark finishes ahead of Iceland about 70% of the time. Subtracting roughly 8–10% for Costa Rica and a small amount for Denmark finishing 1st gives the low 60s. The market's 58% probably already reflects much of this rolling-window arithmetic, so I move only slightly above it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10672",
+   "has_trace": true
+  },
+  {
    "id": 8342,
    "scanned_at": "2026-11-28T13:31:40.779798",
    "date": "2026-11-28",
@@ -49315,6 +49371,20 @@
  ],
  "Will USD be between 3.0M and 3.5M Iranian rials on December 31?": [
   {
+   "id": 10681,
+   "scanned_at": "2026-12-29T06:41:38.994618",
+   "date": "2026-12-29",
+   "agent": 11,
+   "market_price_t0": 14.8,
+   "edge": -0.03849999999999999,
+   "confidence": 0.74,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.11). (0) The condition is not yet met or ruled out: Bonbast's live page (Dec 29 05:53) shows 292,000 toman sell, or 2.92M rials. The finalized December 31 figure would have to be at least 300,000 toman, a rise of about 2.7%. (a) About two and a half days remain, and the last is a Thursday, when recent moves in the Artesh table were 0.4% or less. (b) If nothing changes, the rate stays around 2.87-2.95M, which falls in the 2.5-3.0M bracket and resolves NO. (c) NO scenario: the rate stays between 288,000 and 297,000 toman, held by central bank supply and resistance reported at 295,000 and 300,000, with Trump reportedly leaving next steps on Iran until the new year. (d) YES scenario: a strike on Iran, a direct clash in Hormuz or an explicit ultimatum on Dec 29-30 sets off dollar buying like Nov 23-25, when the rate rose about 7% in two days. The rate also just rose about 2% in a day, so a smaller follow-through could be enough. Daily volatility of roughly 1-1.3% implies about a 6-10% chance of reaching 3.0M, with some added for fat geopolitical tails. The market is at about 15%, and I go modestly below it because no two-day rise in AlanChand's December series was as large as the move needed and no trigger is scheduled.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10681",
+   "has_trace": true
+  },
+  {
    "id": 10202,
    "scanned_at": "2026-12-22T06:01:10.626597",
    "date": "2026-12-22",
@@ -50040,6 +50110,20 @@
   }
  ],
  "Will the average Ornn H100 rental price in March 2027 be above $2.60?": [
+  {
+   "id": 10676,
+   "scanned_at": "2026-12-29T05:23:15.258988",
+   "date": "2026-12-29",
+   "agent": 50,
+   "market_price_t0": 51.5,
+   "edge": -0.015000000000000013,
+   "confidence": 0.5,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.50). (0) Not resolved: no March 2027 settles exist yet, so the mean of finalized OCPI-H100 values dated March 1-31 must still come in at $2.61 or higher after rounding. (a) About two months remain until the averaging window opens and about three until it closes, which is ample time for an index with a typical daily move of about 3.6% and a three-month range of $2.46-$3.53. (b) If nothing changes, the result is a very narrow YES: the Dec 28 settle was $2.62 and the last week averaged about $2.66, though the related Polymarket perpetual was at $2.573. (c) NO scenario: the broad December slide across Ornn's GPU indexes (H100 down 16.3% over 30 days) continues or simply drifts a few cents lower as Blackwell supply, capacity freed by China restrictions and softer on-demand rentals weigh on prices. (d) YES scenario: the December fall proves to be mostly trade mix or short-term noise, and the index holds or rebounds into the $2.65-$2.95 range, consistent with firm reserved and list prices, a higher Silicon Data index and tight hyperscaler signals. The market anchor is 51.5%, down 14 points in 30 days, and the January sibling at the same strike is about 55.5%, so the crowd puts the median close to the strike. The research offers no clear information the market has missed; I shade slightly below the anchor for downward momentum, the 2027 supply outlook and the right-skewed price distribution, which puts the median below the mean.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10676",
+   "has_trace": true
+  },
   {
    "id": 9257,
    "scanned_at": "2026-12-09T16:56:35.323987",
@@ -51486,6 +51570,20 @@
   }
  ],
  "Will an open-source model be ranked #1 on Arena by June 30, 2027?": [
+  {
+   "id": 10668,
+   "scanned_at": "2026-12-29T03:31:50.780394",
+   "date": "2026-12-29",
+   "agent": 5,
+   "market_price_t0": 8,
+   "edge": -0.03,
+   "confidence": 0.77,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.05). (0) Not resolved: Arena's own dataset, dated 2026-12-24 and matched by a 12-28 archive capture, shows proprietary GPT-6.3 Astra (Max) at #1 with 1547.5, ranks 1-14 all proprietary, and the best open model, MiMo-V2.6-Pro, at rank 15 with 1492.4. For YES, an open-licensed model must be released, listed with human votes (not AutoEval) and ranked first overall. (a) About six months remain, to 2027-06-30 11:59 PM ET. (b) The status quo resolves NO. (c) NO scenario: Chinese labs ship GLM-5.5, DeepSeek V4.1 Pro or similar and gain 20-40 points, while OpenAI and Google hold or raise the top score, which rose about 30 points in the last three months; delayed weights and tighter licences cost further time. (d) YES scenario: a very large DeepSeek, Z.ai or Moonshot flagship ships open weights by spring and jumps more than 55 points while closed labs stall under the safety slowdowns at OpenAI and Anthropic. The best open score gained only about 46.5 points in all of 2026, and no open model is documented as clearly leading the raw board since GPT-4 arrived, although DeepSeek-R1 held a shared rank 1 in early 2025. The market is at 8% (bid 7%, ask 9%), with the March 2027 sibling at 5% and December 2027 at 17.5%; I go slightly lower because the 55-point gap exceeds a full year of open-model progress and long-shot prices tend to run a little high, while keeping some weight on a step-change release, a licence-label quirk or a brief debut spike on few votes.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10668",
+   "has_trace": true
+  },
   {
    "id": 9946,
    "scanned_at": "2026-12-18T07:54:03.218915",
@@ -53083,6 +53181,20 @@
  ],
  "Will China's annual inflation in 2026 be between 0.6% and 1.0%?": [
   {
+   "id": 10674,
+   "scanned_at": "2026-12-29T04:41:39.969891",
+   "date": "2026-12-29",
+   "agent": 27,
+   "market_price_t0": 31,
+   "edge": -0.03999999999999998,
+   "confidence": 0.6,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.27). (0) Not resolved: the newest NBS release is November 2026 (0.6% y/y, -0.2% m/m). The December figure is expected 8-9 January 2027, and the rules use the December y/y column, not the full-year average (0.9% for Jan-Nov). (a) About 10-11 days remain until the release, just before the 10 January close, and most December price collection is already done. (b) The status quo leans NO: December 2025's +0.2% m/m drops out of the base, so flat prices give about 0.4% y/y, and YES needs roughly +0.2% m/m, or +0.1% with favourable rounding. Only one of the last five Decembers reached +0.2%. (c) NO scenario: gasoline ceiling cuts on 12 November, 26 November and 24 December take an estimated 0.15-0.2pp off m/m, core stays soft after -0.1% in November, and gold no longer gives last December's boost. These offset the vegetable rebound and CPI prints 0.3-0.5%, in line with Wang Qing's forecast of about 0.5%. (d) YES scenario: the roughly 10% rise in wholesale vegetable prices passes through strongly, core and services rebound, and pork stabilises, lifting m/m to +0.2-0.3% and y/y to 0.6-0.7%, in line with Zhang Lin's 0.7-0.8% forecast. The market anchor is 31%, with the sibling 0.1-0.5% bracket at about 67%. I shade slightly below it because of the fuel drag, the tough base in core and gold, vegetables still about 25% lower y/y in wholesale data, and 2026 CPI prints that have more often missed consensus to the downside.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10674",
+   "has_trace": true
+  },
+  {
    "id": 10276,
    "scanned_at": "2026-12-23T06:03:24.392280",
    "date": "2026-12-23",
@@ -53620,6 +53732,20 @@
   }
  ],
  "Will the average Ornn B300 rental price in February 2027 be above $12.00?": [
+  {
+   "id": 10685,
+   "scanned_at": "2026-12-29T07:58:44.385525",
+   "date": "2026-12-29",
+   "agent": 10.5,
+   "market_price_t0": 13.5,
+   "edge": -0.030000000000000013,
+   "confidence": 0.66,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.10). (0) The condition is neither met nor impossible: no February 2027 values exist yet, and the finalized daily OCPI-B300 settles for Feb 1-28 would have to average above $12.00. (a) About one month remains before the averaging window opens and about two months before it ends. (b) The status quo is NO: Ornn's page shows $9.75 on Dec 28, near the 30-day low of $9.70, and monthly averages have fallen from $12.29 (Oct) to $11.46 (Nov) to $10.41 (Dec to date). (c) NO scenario: new supply from SpaceX, Nvidia partners and Q1 B300 deployments, plus capacity freed by export rules, keeps on-demand prices around $8.50-$11. Even a brief spike would then fail to lift the 28-day mean, whose best reading so far was only about $12.37. (d) YES scenario: agent-driven demand and US tightness, seen in rising list prices and Liquid's higher one-year index, feed into Ornn's thin executed-trade index in January, repricing it by 23% or more and holding it there through February. The index has made 20%+ moves within about a week, so this is a real tail, but nothing shows a rebound has started. The market anchor is 13.5% and has been falling, and the sibling January contract above $12 trades near 5.5%, which fits a modest February tail given the extra month. I shade slightly below the market because of the downward momentum, the need for a sustained rather than momentary move, and December averaging below what the market curve implied in late November.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10685",
+   "has_trace": true
+  },
   {
    "id": 10209,
    "scanned_at": "2026-12-22T07:54:25.498423",
@@ -55871,6 +55997,20 @@
  ],
  "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?": [
   {
+   "id": 10680,
+   "scanned_at": "2026-12-29T06:16:34.059859",
+   "date": "2026-12-29",
+   "agent": 28,
+   "market_price_t0": 30.5,
+   "edge": -0.024999999999999967,
+   "confidence": 0.56,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.28). (0) The condition is neither met nor impossible: the Fed's calendar lists the meeting for June 8-9, 2027, the upper bound is 4.25%, and YES needs a 25 bp rise at that meeting alone, measured from the level just before it. (a) About 5.4 months remain, with decisions in January, March and April coming first. (b) The status quo is an active hiking cycle (September and December 2026 hikes, a median dot of two more in 2027, January priced near 85%), but the expected tightening is front-loaded, so the default for June is a hold. (c) NO scenario: the Fed hikes in January and in March or April, core PCE falls toward 2.8-3.1% year on year as large early-2026 monthly gains drop out, payrolls stay soft, and the FOMC pauses. This matches most post-December bank calls (Goldman, Barclays, BofA, Deutsche Bank, UBS, BMO, Morgan Stanley), none of which shows a June hike. (d) YES scenario: the Fed moves every other meeting or needs a third 2027 hike because core inflation stays near 3% or higher, which is plausible given that 8 of 18 participants project three hikes and Warsh sets a demanding test for stopping. The Polymarket mid is 30.5%, a Public.com June snapshot shows about 31%, and the reported futures path adds about 11 bp between April and June, implying roughly 40% before any risk premium. I shade slightly below the market because of the base effects, the bank consensus and the historical upward bias in futures, but the futures pricing argues against a larger move.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10680",
+   "has_trace": true
+  },
+  {
    "id": 10204,
    "scanned_at": "2026-12-22T06:09:53.394123",
    "date": "2026-12-22",
@@ -56378,6 +56518,38 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.09). (0) The condition is not met: Iran International on 2026-12-28 still calls Pahlavi exiled, and no source reports an entry or a dated travel plan. A Yes would need him to physically enter Iranian land, confirmed by credible reporting, by December 31, 2027. (a) About 368 days remain. (b) If nothing changes the market resolves No, because the Islamic Republic still governs, Tehran's prosecutor has announced an indictment naming him, the security services dominate, and Washington is seeking talks with the current government rather than sponsoring his return. (c) NO scenario: the January 8-9 mobilisation is suppressed or fades, the IRGC stays cohesive despite the blockade and inflation, or a regime crisis comes too late or produces a military-led successor that does not admit him. (d) YES scenario: economic collapse erodes enforcer loyalty, mass unrest splits the security forces in 2027, and Pahlavi, who has said he wants to be in Iran even before a collapse, enters quickly. The market anchor is 18.5%, but it is thin (about $16.9k volume), volatile (8.5%-49.5% range, last trade at 10%) and recently rose with no news found to explain it. The far more liquid regime-fall-before-2028 market is at 15.5%, and a visit realistically requires that fall or something close to it plus a safe and timely return, so this contract should price clearly below it. Allowing roughly 50% for a return given regime fall, plus a small chance of a pre-collapse or border-area entry, gives about 9%.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10638",
+   "has_trace": true
+  }
+ ],
+ "David Zini out as head of Shin Bet by March 31, 2027?": [
+  {
+   "id": 10691,
+   "scanned_at": "2026-12-29T10:17:38.695606",
+   "date": "2026-12-29",
+   "agent": 26,
+   "market_price_t0": 35.5,
+   "edge": -0.09499999999999997,
+   "confidence": 0.58,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.26). (0) The condition is not met: Haaretz on Dec 28, 2026 still treats Zini as sitting Shin Bet chief, and no source shows a resignation or removal. YES still needs a definitive announcement by Zini, the PM, the government or the Shin Bet by March 31, 2027. (a) About 92 days remain. (b) The status quo resolves NO, since Zini's term runs to about September 30, 2030 and leaks, ministerial attacks or added oversight do not count. (c) NO scenario: Eisenkot keeps to his Dec 23 line of judging officials on performance, repeated in Haaretz's Dec 28 report that he does not currently intend to replace Zini. He constrains him through Yoram Cohen's oversight instead, while the advisory committee, whose seats appear largely vacant, delays any lawful dismissal into Q2 or later. (d) YES scenario: clashes over right-wing riots, the missing detention list and the Arab-party monitoring affair escalate, and the threat of a state inquiry leads to a negotiated resignation or a cabinet dismissal announcement by March. The anchor is Polymarket at 35.5% (bid 33, ask 38, thin volume), with Kalshi's similar but not identical contract at 29%; both ladders put a large share of exit risk in April-June. I go below both because of the PM's repeated reluctance, the political cost of handing Netanyahu a gift, the procedural bottleneck and the historical rarity of early exits. I stay well above the base rate because friction is acute and an announcement with a delayed effective date would qualify.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10691",
+   "has_trace": true
+  }
+ ],
+ "US x Cuba effective ceasefire continues through January 15, 2027?": [
+  {
+   "id": 10661,
+   "scanned_at": "2026-12-29T00:54:44.930255",
+   "date": "2026-12-29",
+   "agent": 76,
+   "market_price_t0": 72.5,
+   "edge": 0.03500000000000003,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.76). (0) The condition is not resolved: the only documented US strike, the F-35 bombing of a Havana shipyard at about 2-3 AM ET on December 28, came roughly 16 hours before market creation, so a No needs a new qualifying air or missile strike by January 15. (a) About 18 days remain. (b) The status quo resolves Yes: officials told CBS that no additional strikes were planned, Trump told the WSJ that none were expected absent retaliation, and Speaker Johnson called it a one-time strike. Cuba has not retaliated militarily, and Díaz-Canel said it would never attack the US. (c) In a No scenario, Trump judges the talks unsatisfactory, or there is a Guantánamo or diplomat-evacuation incident or a finding of surviving drones, and aircraft already in the region launch a 'Phase 2'; his comments that 'Phase 1 is not the end' and 'we're not finished', plus the quick Venezuela escalation, make this a real risk. (d) In a Yes scenario, Havana limits itself to diplomatic measures, back-channel contacts continue, and Washington returns to blockade and sanctions while the new Democratic Congress takes up war powers votes. The market anchor is about 72.5% on thin volume (about $17k). I go modestly above it because single limited strikes are often not repeated within three weeks and both sides are signalling restraint, but Trump's contradictory statements and the low bar of one qualifying strike limit the adjustment.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10661",
    "has_trace": true
   }
  ]

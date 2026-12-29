@@ -23211,6 +23211,20 @@
  ],
  "Maduro guilty of all counts?": [
   {
+   "id": 10641,
+   "scanned_at": "2026-12-28T15:53:10.205249",
+   "date": "2026-12-28",
+   "agent": 13,
+   "market_price_t0": 12,
+   "edge": 0.010000000000000009,
+   "confidence": 0.64,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.13). (0) The condition is neither met nor impossible. The docket through Dec 23, 2026 shows no verdict, plea or immunity ruling, so a Yes still needs a guilty verdict or accepted plea on every count by Dec 31, 2027. (a) About 12 months remain, and the June 14, 2027 trial date leaves roughly 200 days for jury selection, trial and verdict. (b) If nothing changes from today, there is no verdict and the market resolves No. (c) NO scenario: Judge Torres denies immunity in early 2027 and Maduro takes an interlocutory appeal, which Halkbank suggests is available. Halkbank's own appeal took 378 days with a stay, and classified-evidence litigation could also cause a slip like the 302-day delay in the Hernández case. NO also follows if any count is dismissed (the Count Two venue motion is fully briefed), acquitted or hung, as with Noriega's split verdict. (d) YES scenario: immunity is denied without a lengthy stay, trial starts in summer or early fall 2027, and a jury convicts on everything with help from insiders such as Carvajal, as happened with Hernández, El Chapo and García Luna. I put a verdict by the deadline at about 30-35% and a clean sweep given a verdict at about 55-65%, which implies high teens before discounting for the S4/S5 mismatch and the added torture count. The market is at 12% and has fallen 11.5 points in 30 days, apparently already pricing in the appeal and delay risk, so I stay close to it at 13%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10641",
+   "has_trace": true
+  },
+  {
    "id": 1342,
    "scanned_at": "2026-08-16T02:00:51.664977",
    "date": "2026-08-16",
@@ -24244,7 +24258,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-28T11:28:13.957Z",
+  "last_sync": "2026-12-29T00:10:59.463Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -34860,6 +34874,20 @@
   }
  ],
  "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?": [
+  {
+   "id": 10657,
+   "scanned_at": "2026-12-28T23:05:55.025512",
+   "date": "2026-12-28",
+   "agent": 73.5,
+   "market_price_t0": 76.5,
+   "edge": -0.030000000000000027,
+   "confidence": 0.62,
+   "category": "Climate and Weather",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.73). (0) Not resolved: CPC's file shows ASO 2.01 and SON 2.15, so OND, NDJ or DJF must still first-print at 2.25 or more, with none reaching 2.5. (a) About three months remain, with releases expected around early January, early February and early March. (b) If no later season exceeds SON's 2.15, the market resolves No, but relative Niño-3.4 has warmed in December, with weekly readings of 2.4, 2.4, 2.6 and 2.6. Applying the recent 0.15-0.2 gap between OISST and ERSSTv6 puts December near 2.3-2.4 and OND near 2.23-2.27. NDJ could reach about 2.25-2.35 if January holds. (c) No scenario: ERSSTv6 keeps lagging the weekly data and shrinking subsurface heat brings a quick January decline, leaving the peak at 2.20-2.24; less likely, a further surge prints 2.5 or more. (d) Yes scenario: December and January stay near 2.3-2.5, so OND or NDJ prints at 2.25-2.45, consistent with CPC's December NDJ median of 2.31 and the later weekly strengthening. The market is at 76.5%, with sibling markets at about 7% for 2.0-2.25 and 16% for 2.5 or above. I think the market underprices the undershoot and overprices the overshoot, since 2.5 in NDJ would need December and January to average about 2.7 on ERSSTv6. These largely offset, leaving me slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10657",
+   "has_trace": true
+  },
   {
    "id": 10179,
    "scanned_at": "2026-12-21T22:57:50.967678",
@@ -48047,6 +48075,20 @@
  ],
  "Will Moonshot AI be added to the Chinese Military Companies list by June 30, 2027?": [
   {
+   "id": 10644,
+   "scanned_at": "2026-12-28T16:46:23.766079",
+   "date": "2026-12-28",
+   "agent": 19,
+   "market_price_t0": 27.5,
+   "edge": -0.08500000000000002,
+   "confidence": 0.56,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.19). (0) The condition is not met: the June 2026 list (188 entities) has no Moonshot/Kimi match, and the only later 1260H list notices in the Federal Register are removals (WuXi AppTec, Novogene, CXMT). A YES still needs a new full list or an interim addition naming Moonshot by June 30, 2027. (a) About six months (184 days) remain. (b) If nothing changes, the market resolves NO. (c) NO scenario: DoD, slowed by the Hesai due-process ruling and ongoing litigation, and with the US-China trade truce extended to July 10, 2027, publishes its next list after June 30 or publishes one without Moonshot. Only one of the four previous gaps between full lists was short enough to fit this window, and no interim addition of a new company was found. (d) YES scenario: DoD meets the annual-update requirement around June 2027 and adds Chinese AI labs, drawing on the House report's evidence of 18.1% indirect state ownership, state compute subsidies and a PLA procurement notice requiring Kimi, plus the distillation accusations. I put a timely update with additions at roughly 40% and Moonshot's inclusion in it at roughly 40-45%, which gives about 17%. The anchors are higher, with Polymarket at 27.5% and Kalshi near 28%, and the Polymarket price has risen 7 points in a week, so I shade up slightly. I stay below the market because of the new pre-designation notice step, the truce covering the whole window, and the absence of any 1260H-specific push for Moonshot.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10644",
+   "has_trace": true
+  },
+  {
    "id": 10161,
    "scanned_at": "2026-12-21T16:40:55.527710",
    "date": "2026-12-21",
@@ -52281,6 +52323,20 @@
  ],
  "Will Russia enter Druzkhivka by June 30, 2027?": [
   {
+   "id": 10629,
+   "scanned_at": "2026-12-28T11:37:49.910753",
+   "date": "2026-12-28",
+   "agent": 37,
+   "market_price_t0": 50,
+   "edge": -0.13,
+   "confidence": 0.56,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.37) after one crux research pass. (0) The condition is not met. ISW on Dec 18 put the nearest Russian activity 10.7 km from Druzhkivka and rejected Gerasimov's claim of fighting in the city, while DeepState on Dec 26 showed occupied ground 9 km and grey zone 4.5 km from the city limits. A YES still needs ISW to shade infiltration, advance or control inside the municipal boundary, persisting through the next update, by June 30, 2027. (a) About 184 days remain. (b) If nothing changes, the outcome is NO: Kostiantynivka is still contested, Ukraine has been clearing infiltrators around Oleksiievo-Druzhkivka, and ISW says the Chasiv Yar-area defence has blocked advances toward Druzhkivka. (c) NO scenario: Russia stays tied down in Kostiantynivka and Dobropillia with falling recruitment and very low 2026 net gains (roughly 106-112 sq km per ISW), and local gains such as under 1 km in six weeks near Maiske-Virolyubivka fail to close the gap. (d) YES scenario: Russia regroups over the winter, pushes from the south through Oleksiievo-Druzhkivka or from the southwest, and small groups using April-June foliage produce one persistent infiltration polygon at the city's edge. The CSIS pace of about 50 m/day on this axis would cover 9 km in roughly 180 days, so entry is plausible but has little margin. The market anchor is 50%, on thin volume of about $36k. I shade below it because of ISW's 10.7 km distance, the clearing of infiltrators, the 11.5% price on capturing Oleksiievo-Druzhkivka by March 31, and past over-pricing of entry by end-2026 (48% in an autumn snapshot), but the low infiltration threshold keeps YES substantial.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10629",
+   "has_trace": true
+  },
+  {
    "id": 10426,
    "scanned_at": "2026-12-25T11:27:39.666733",
    "date": "2026-12-25",
@@ -54713,6 +54769,20 @@
  ],
  "Next Claude Haiku (5.6+) released by January 31, 2027?": [
   {
+   "id": 10652,
+   "scanned_at": "2026-12-28T19:56:05.266309",
+   "date": "2026-12-28",
+   "agent": 7,
+   "market_price_t0": 7.5,
+   "edge": -0.0049999999999999906,
+   "confidence": 0.72,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.07). (0) The condition is not met: Anthropic's models overview (checked Dec 28) lists Haiku 5.5 as the newest Haiku, and the release notes and newsroom show only Opus 5.6 and Sonnet 5.6 launching on Dec 21. The Wikipedia row showing a Haiku 5.6 dated Dec 21 is contradicted by Anthropic's own pages. A publicly accessible model named Haiku and versioned 5.6 or higher would still have to launch by Jan 31, 2027, 11:59 PM ET. (a) About 34 days remain, or roughly four working weeks after the holidays. (b) If nothing changes, the market resolves No. (c) NO scenario: Anthropic leaves Haiku 5.5, only 82 days old and recently repriced, as its small model, promotes Sonnet 5.6 at low effort for cheaper workloads, and ships the next Haiku in spring or later. This fits past Haiku gaps of about 8 to 12 months, Haiku's habit of skipping versions, and the lack of any 'coming weeks' line like the one that preceded Haiku 5.5. (d) YES scenario: Anthropic completes the 5.6 family with an unannounced mid or late January launch, consistent with the 84 to 90 day 5.5-to-5.6 step for Opus and Sonnet and the unconfirmed Nov 29 'Haiku 5.6' commit trailers. The market anchor is 7.5% (bid 6%, ask 9%), with sibling markets at 1.4% for Dec 31, 25% for Feb 28 on negligible volume, and 37% for Mar 31. The commit rumour and faster 2026 cadence keep some probability alive, but the silence in the 5.6 post and system card offsets them, so I stay close to the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10652",
+   "has_trace": true
+  },
+  {
    "id": 10166,
    "scanned_at": "2026-12-21T18:46:06.979181",
    "date": "2026-12-21",
@@ -56292,6 +56362,22 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.61). (0) The condition is not yet met: Anthropic's models overview and release notes show Fable 5.2 (Nov 9) as the newest Fable, with no 5.3+ ID, so a publicly accessible Fable 5.3+ would still have to launch by Jan 31, 11:59 PM ET. (a) About 35 days remain, with roughly four full working weeks after the holidays. (b) If nothing changes from today, the market resolves NO, and Anthropic has neither announced nor teased a successor. (c) NO scenario: the safeguard-conditional hold on frontier releases, which already delayed Opus 5.6, pushes the next Fable into February, or Opus 5.6's strength at half the price removes the urgency; the slower Opus-to-Fable lag (48 days) points to about Feb 7. (d) YES scenario: Anthropic reuses the classifier stack shipped with Opus 5.6 on Dec 21 and launches a post-trained Fable 5.5 or 5.6 in the second half of January, consistent with prior Fable gaps of 69 and 84 days (Jan 17 to Feb 1), the unconfirmed 'Fable Next' sightings, and competitive pressure from GPT-6.3 Astra. Polymarket is the anchor at 67.5%, with its February contract at 83.5%, but other crowds are lower: Manifold is at 58% and Kalshi was reported at about 48% to 61%. The deadline also sits at the late edge of a cadence based on only two gaps, so I shade modestly below the Polymarket price.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10558",
+   "has_trace": true
+  }
+ ],
+ "Will Reza Pahlavi visit Iran by December 31, 2027?": [
+  {
+   "id": 10638,
+   "scanned_at": "2026-12-28T14:49:13.036922",
+   "date": "2026-12-28",
+   "agent": 9,
+   "market_price_t0": 18.5,
+   "edge": -0.095,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) The condition is not met: Iran International on 2026-12-28 still calls Pahlavi exiled, and no source reports an entry or a dated travel plan. A Yes would need him to physically enter Iranian land, confirmed by credible reporting, by December 31, 2027. (a) About 368 days remain. (b) If nothing changes the market resolves No, because the Islamic Republic still governs, Tehran's prosecutor has announced an indictment naming him, the security services dominate, and Washington is seeking talks with the current government rather than sponsoring his return. (c) NO scenario: the January 8-9 mobilisation is suppressed or fades, the IRGC stays cohesive despite the blockade and inflation, or a regime crisis comes too late or produces a military-led successor that does not admit him. (d) YES scenario: economic collapse erodes enforcer loyalty, mass unrest splits the security forces in 2027, and Pahlavi, who has said he wants to be in Iran even before a collapse, enters quickly. The market anchor is 18.5%, but it is thin (about $16.9k volume), volatile (8.5%-49.5% range, last trade at 10%) and recently rose with no news found to explain it. The far more liquid regime-fall-before-2028 market is at 15.5%, and a visit realistically requires that fall or something close to it plus a safe and timely return, so this contract should price clearly below it. Allowing roughly 50% for a return given regime fall, plus a small chance of a pre-collapse or border-area entry, gives about 9%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10638",
    "has_trace": true
   }
  ]

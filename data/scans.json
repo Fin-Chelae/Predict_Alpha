@@ -1333,6 +1333,20 @@
  ],
  "Will CATL be removed from Chinese Military Companies list by June 30, 2027?": [
   {
+   "id": 10696,
+   "scanned_at": "2026-12-29T12:25:01.400061",
+   "date": "2026-12-29",
+   "agent": 29,
+   "market_price_t0": 37,
+   "edge": -0.08000000000000002,
+   "confidence": 0.52,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.29). (0) The condition is not met. CATL is on the June 2026 Section 1260H list, and the only removal notices since then cover WuXi AppTec, Novogene and CXMT. A YES needs an official DoD delisting notice or an updated list without CATL. (a) About six months remain until June 30, 2027. (b) If nothing changes, CATL stays listed and the market resolves NO. (c) NO scenario: the Pentagon discloses its unclassified evidence, takes CATL's response and keeps or reissues the designation, or the December 17 lawsuit is still being briefed at the deadline. Hesai itself stayed listed after its appeal win, and Alibaba and BYD won only partial relief without removal. (d) YES scenario: the Pentagon applies the Hesai due-process reasoning to CATL's similar claim and delists it around its answer or administrative-record deadline, reserving the right to relist. It did this for Novogene 38 days after suit and for CXMT about four months after suit, and a later relisting would not undo a YES. The market mid is 37%, but the 21%/53% spread is very wide and the price jumped about 25 points in a week, so it is a weak anchor. I shade below the mid because CATL is a prominent target of Congress, the affiliation standard is easy to meet, no preliminary-injunction motion or Pentagon signal on CATL was found, and other prominent litigants remain listed. I stay well above the earlier price of about 12% because of the lawsuit and the two recent Hesai-based removals.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10696",
+   "has_trace": true
+  },
+  {
    "id": 10603,
    "scanned_at": "2026-12-28T03:35:09.553056",
    "date": "2026-12-28",
@@ -24258,7 +24272,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-29T10:56:59.049Z",
+  "last_sync": "2026-12-29T21:49:39.668Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -46075,6 +46089,20 @@
  ],
  "Will François Hollande be on the ballot for the 2027 French presidential election?": [
   {
+   "id": 10700,
+   "scanned_at": "2026-12-29T14:39:43.246742",
+   "date": "2026-12-29",
+   "agent": 22,
+   "market_price_t0": 25.5,
+   "edge": -0.035,
+   "confidence": 0.6,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.22). (0) Not resolved: the Constitutional Council has published no list, and Hollande is neither declared nor ruled out. Yes still needs a declaration, 500 valid sponsorships by 5 March 2027 at 18:00, and no withdrawal before the list expected around 9 March (backstop 19 March). (a) That leaves about nine and a half weeks to the sponsorship deadline, and only about five weeks after his self-imposed late-January or early-February decision point. (b) The status quo is No: Glucksmann won the PS-Place publique primary with 66%, claims 1,000 sponsorship pledges, has Cazeneuve's endorsement, and is holding at 10-15% in mid-December polls, while Hollande polled 8% in Elabe and has said he will not be one candidate too many. (c) No scenario: Glucksmann stays at 11-14% through January, PS leaders keep refusing a handover, and Hollande backs him or simply stands aside, as he did in December 2016. (d) Yes scenario: Glucksmann slips or stays far below the 20% bar Hollande set, Hollande declares in early February with his existing network and some centrist support, and gathers 500 signatures quickly. The market anchor is 25.5%, down 23 points in 30 days, which fits Glucksmann's resilience; the sibling 'announces by 28 February' market near 57% is very thin, with a wide spread and a last trade of 0.30, so I give it little weight. I shade slightly below the market because several steps must all succeed and the delay shrinks the pool of free sponsors, but his persistent signalling and unmet conditions for Glucksmann keep Yes well above a tail probability.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10700",
+   "has_trace": true
+  },
+  {
    "id": 10228,
    "scanned_at": "2026-12-22T14:35:12.735543",
    "date": "2026-12-22",
@@ -55081,6 +55109,20 @@
  ],
  "Will Google be the best AI lab on January 15, 2027?": [
   {
+   "id": 10716,
+   "scanned_at": "2026-12-29T20:44:42.665284",
+   "date": "2026-12-29",
+   "agent": 30,
+   "market_price_t0": 31.5,
+   "edge": -0.015000000000000013,
+   "confidence": 0.57,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.30). (0) The condition is not met and not impossible. In Arena's raw overall text dataset dated 2026-12-28, OpenAI's GPT-6.3 Astra (Max) leads at 1546.82 and Google's Gemini 4 Carbon is second at 1541.49, so Google must close about 5.3 points or list a stronger model by the check. (a) About 17 days remain until the January 15, 12:00 PM ET check, with several leaderboard refreshes likely before then. (b) If nothing changes, OpenAI stays first and this resolves No. (c) No scenario: Astra gains votes slowly (about 133 between the Dec 24 and Dec 28 snapshots), its score barely moves, Carbon stays near 1539-1542, and no Google flagship arrives after the holidays. (d) Yes scenario: the gap, which already narrowed from 8.4 to 5.3 points between Dec 24 and Dec 28, keeps closing through re-rating, or Google launches a Carbon-class upgrade in early January that is listed on launch day, as Carbon and Helium were. The gap is only about 0.9 standard errors and OpenAI has no backup model near the top, but snapshot-to-snapshot drift is usually smaller than the full statistical error, and the Neon 2 and checkpoint leaks are unconfirmed. The market's 31.5% mid already appears to reflect the narrow lead and release risk, and the sibling end-December market at about 13% for Google fits a modest near-term drift chance that grows with time, so I stay close to the anchor.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10716",
+   "has_trace": true
+  },
+  {
    "id": 10244,
    "scanned_at": "2026-12-22T20:38:47.066476",
    "date": "2026-12-22",
@@ -56550,6 +56592,54 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.76). (0) The condition is not resolved: the only documented US strike, the F-35 bombing of a Havana shipyard at about 2-3 AM ET on December 28, came roughly 16 hours before market creation, so a No needs a new qualifying air or missile strike by January 15. (a) About 18 days remain. (b) The status quo resolves Yes: officials told CBS that no additional strikes were planned, Trump told the WSJ that none were expected absent retaliation, and Speaker Johnson called it a one-time strike. Cuba has not retaliated militarily, and Díaz-Canel said it would never attack the US. (c) In a No scenario, Trump judges the talks unsatisfactory, or there is a Guantánamo or diplomat-evacuation incident or a finding of surviving drones, and aircraft already in the region launch a 'Phase 2'; his comments that 'Phase 1 is not the end' and 'we're not finished', plus the quick Venezuela escalation, make this a real risk. (d) In a Yes scenario, Havana limits itself to diplomatic measures, back-channel contacts continue, and Washington returns to blockade and sanctions while the new Democratic Congress takes up war powers votes. The market anchor is about 72.5% on thin volume (about $17k). I go modestly above it because single limited strikes are often not repeated within three weeks and both sides are signalling restraint, but Trump's contradictory statements and the low bar of one qualifying strike limit the adjustment.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10661",
+   "has_trace": true
+  }
+ ],
+ "Will Eurozone annual GDP growth in 2026 be between 1.0% and 2.0%?": [
+  {
+   "id": 10714,
+   "scanned_at": "2026-12-29T20:20:13.596421",
+   "date": "2026-12-29",
+   "agent": 94.5,
+   "market_price_t0": 91.2,
+   "edge": 0.03299999999999992,
+   "confidence": 0.82,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.94). (0) Not resolved: no full-year 2026 or Q4 2026 euro area figure exists yet. Eurostat's preliminary flash, provisionally set for 29 January 2027, still has to print an annual rate of 1.0% to 2.0%. (a) About one month remains to that release and to the 1 February close; a Eurostat database update on 19 January could revise Q1-Q3. (b) On current EA21 seasonally and calendar adjusted levels, a flat Q4 gives about 1.03% for the year, and Q4 growth of +0.2% to +0.3% (S&P Global PMI reading, ECB staff, BNP Paribas) gives about 1.08-1.11%. The ECB and Consensus are at 1.1% and the Commission at 1.2%, so the status quo is YES. (c) NO scenario: Irish GDP falls by a double-digit percentage after its +10.7% and +5.9% quarters while the rest of the area stalls, or downward Q1-Q3 revisions combine with a weak Q4, so the print is 0.9%. That needs Q4 at about -0.3% q/q or worse on unrevised data. (d) YES scenario: Q4 is flat to +0.3% and the release shows 1.0-1.2%; a printed 1.0% counts because ties go to the higher bracket. The market anchor is about 91%, with the 0-1.0% bracket at 6.6%. I go modestly higher because one-decimal rounding gives extra cushion and even a repeat of Ireland's -7.7% Q1 would leave the year near 1.0%. I hold back from more because of Irish volatility, revision risk and the ambiguity over which release the rules mean.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10714",
+   "has_trace": true
+  }
+ ],
+ "US recognizes Cuban opposition leader by March 31, 2027?": [
+  {
+   "id": 10713,
+   "scanned_at": "2026-12-29T20:07:05.115352",
+   "date": "2026-12-29",
+   "agent": 3,
+   "market_price_t0": 8,
+   "edge": -0.05,
+   "confidence": 0.77,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.03). (0) The condition is not met: the resolution-source read found no US recognition of any Cuban opposition figure as of 29 December 2026. YES still needs an eligible non-PCC, non-government individual with a claim to executive authority, plus a direct, unqualified US announcement by 31 March 2027. (a) About 92 days remain. (b) Under the status quo Díaz-Canel stays in office, Washington pursues pressure and talks with people inside the system, and the market resolves No. (c) NO scenario: talks drag on, or an insider replaces Díaz-Canel in a Delcy Rodríguez-style deal, which does not count. A council without a US-recognized individual head also would not count. (d) YES scenario: the regime fractures, no insider deal emerges, the exile coalition names a provisional president such as Rosa María Payá, and Trump recognizes that person as he did Guaidó in 2019. The market is at 8% (7/9 bid-ask) on only about $14.6k of volume and two days of trading, so it is a weak anchor. The related contract on the regime falling by 31 March was reported at about 11.5%, and recognition of a named outsider should be only a fraction of that, plus a small allowance for Guaidó-style recognition without collapse. Trump bypassed Machado in Venezuela, no opposition claimant has declared a government, and officials reportedly see no suitable successor, so I go below the market while leaving room for a fast-moving crisis and an unpredictable president.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10713",
+   "has_trace": true
+  }
+ ],
+ "US x Cuba diplomatic meeting by January 31, 2027?": [
+  {
+   "id": 10710,
+   "scanned_at": "2026-12-29T19:27:43.194227",
+   "date": "2026-12-29",
+   "agent": 24,
+   "market_price_t0": 26,
+   "edge": -0.020000000000000018,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.24). (0) The resolving condition has not been met: neither the resolution-source read nor the research reports found a qualifying in-person or same-city mediated meeting since December 2. A YES still needs authorized US and Cuban representatives to meet deliberately, and credible reporting to confirm it, by 11:59 PM ET on January 31. (a) About 33 days remain. (b) The status quo is NO: Cuba severed relations on December 28, its foreign minister denied contacts and ruled out talks, no venue or delegation is scheduled, and the June-to-November contracts in the earlier series all resolved No. (c) NO scenario: Rubio's outreach stays at phone calls, Havana refuses to negotiate under coercion, the Mexico/Brazil/Canada, CARICOM and Panama offers go unaccepted, and further strikes or a slow standoff use up January. (d) YES scenario: the ceasefire holds, Trump pushes for a quick result, and a Rubio, CIA, special-envoy or SOUTHCOM team meets Cuban counterparts in Panama, Mexico or at Guantanamo, with press confirmation. This is plausible because Cuba's ambassador to Spain says Havana remains open to direct talks, Cuban denials early in 2026 preceded admitted meetings, and several meetings took place between February and May. The live Polymarket price is 26% (bid 25%, ask 27%), set after the strike and on thin volume of about $15,000. The research shows nothing the market has clearly missed, so I stay close to it and shade slightly lower for the short window, the lack of a clear Cuban interlocutor, and the risk that a secret or military meeting is not confirmed or not counted.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10710",
    "has_trace": true
   }
  ]

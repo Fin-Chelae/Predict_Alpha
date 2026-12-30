@@ -17569,6 +17569,20 @@
  ],
  "Will China invade Taiwan by June 30, 2027?": [
   {
+   "id": 10785,
+   "scanned_at": "2026-12-30T20:55:13.256586",
+   "date": "2026-12-30",
+   "agent": 3.5,
+   "market_price_t0": 7.1,
+   "edge": -0.03599999999999999,
+   "confidence": 0.77,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met: Taiwan's MND bulletin of 2026-12-30 shows only routine activity (5 aircraft, 5 naval ships, 1 official ship), so YES still requires China to start an offensive to seize inhabited ROC-administered territory by June 30, 2027. (a) About six months remain. (b) If nothing changes, the status quo of grey-zone coercion, coast guard 'enforcement' and drills resolves NO. (c) NO scenario: Beijing answers the chip law with economic countermeasures and more patrols, keeps the trade truce that runs to July 10, 2027, rebuilds its purged command, and waits for the 21st Party Congress and Taiwan's January 2028 election. (d) YES scenario: the chip law or a clash at sea becomes the pretext for a quick seizure of a small garrisoned island such as Pratas, Wuchiu or part of Matsu, with Xi betting on US non-intervention after Trump's remarks; the November Fujian small-island drill shows this is feasible, though Pratas carries 'inhabited' ambiguity. The market anchor is 7.1%, up 2.8 points in a week, apparently on Trump's 'inevitable' rhetoric rather than any sign of mobilisation. I go below it because Metaculus is about 4% for full-scale invasion by end-2027, Superforecasters are about 2% for Chinese troops on Taiwan by mid-2028, US officials reportedly see invasion before 2028 as increasingly unlikely, and the Pentagon sees no significant change in Beijing's approach to force. I stay above a pure six-month share of those forecasts because this contract also covers limited outlying-island seizures and because US deterrence signals have weakened.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10785",
+   "has_trace": true
+  },
+  {
    "id": 4309,
    "scanned_at": "2026-10-09T22:27:38.127008",
    "date": "2026-10-09",
@@ -24272,7 +24286,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-30T10:43:38.397Z",
+  "last_sync": "2026-12-30T21:22:37.554Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -47791,6 +47805,20 @@
  ],
  "Will the Fed increase interest rates by 25 bps after the April 2027 meeting?": [
   {
+   "id": 10766,
+   "scanned_at": "2026-12-30T13:06:16.961901",
+   "date": "2026-12-30",
+   "agent": 33,
+   "market_price_t0": 36,
+   "edge": -0.02999999999999997,
+   "confidence": 0.56,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.33). (0) Not resolved: the Fed's pages show the upper bound at 4.25% after the December 9 hike, and the April 27-28, 2027 meeting has not happened. YES needs a 25 bp hike at that meeting, measured from whatever level January and March leave. (a) About four months remain, with two FOMC decisions and several CPI, PCE and jobs reports before then. (b) The status quo is an active but gradual hiking cycle (September hike, October hold, December hike). Most banks place the next hikes in January and March, which leaves April as a hold. (c) NO: the Fed hikes in January and March, or once and then pauses, and holds in April as the 0.9% March 2026 CPI print drops out of the 12-month rate and officials assess earlier tightening. (d) YES: core PCE stays near 3.4% and oil stays firm, so April becomes a third straight hike (Morgan Stanley's call), or March is skipped after January and April makes up for it (BMO's call, consistent with Goldman's every-other-meeting cadence). The anchor is Polymarket at 36%, up 10.5 points in a week. December 20 FedWatch figures (52.6% for two hikes and 14.9% for three by April), set against January at about 84-85% and March at about 63%, imply roughly 30% for April alone. The 2027 hike-count markets centre on two hikes, which also makes 36% look slightly rich. However, recent repricing, eight dots at three hikes and hawkish comments from Williams and Waller justify staying close to the market, so I shade only modestly below it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10766",
+   "has_trace": true
+  },
+  {
    "id": 10295,
    "scanned_at": "2026-12-23T13:02:56.344996",
    "date": "2026-12-23",
@@ -55651,6 +55679,20 @@
  ],
  "Will Google be the best AI lab at the end of January 2027?": [
   {
+   "id": 10770,
+   "scanned_at": "2026-12-30T14:50:24.484661",
+   "date": "2026-12-30",
+   "agent": 38,
+   "market_price_t0": 40.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.55,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.38). (0) The market is not resolved. The publisher's 2026-12-28 raw Text/Overall data shows OpenAI's GPT-6.3 Astra first at 1546.82 and Google's Gemini 4 Carbon second at 1541.49, so Google must overtake by the January 31, 2027 noon ET check. (a) About 32 days remain, enough for several leaderboard refreshes and possibly a new model from Google or a rival. (b) If nothing changes, this resolves NO, and the month-end leader changed in only 3 of 21 monthly transitions. (c) NO scenario: Astra holds around 1545-1548 as it has since December 15, Google ships nothing stronger than Carbon (Neon, Hydrogen and Helium all scored below it), or OpenAI adds another top model. (d) YES scenario: Google releases an upgraded Neon, Carbon or larger Gemini in January that Arena lists quickly and that beats Astra, or vote drift closes the 5.3-point gap, which is within roughly one standard error. The gap narrowed from about 8.4 to 5.3 points between December 24 and 28, and Google's roughly 20-day release cadence keeps YES well alive, but the Neon 2 and carbon-ultra signals are unconfirmed. The venue mid is 40.5% (bid 38%, ask 43%, last trade 38%) on thin volume; I shade slightly below the mid for incumbency, Google's recent releases failing to beat Carbon, and possible rival launches.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10770",
+   "has_trace": true
+  },
+  {
    "id": 10298,
    "scanned_at": "2026-12-23T14:45:43.546467",
    "date": "2026-12-23",
@@ -56022,6 +56064,20 @@
   }
  ],
  "Will Anthropic (ANT) Q1 revenue be above $23B?": [
+  {
+   "id": 10773,
+   "scanned_at": "2026-12-30T15:54:10.166333",
+   "date": "2026-12-30",
+   "agent": 85,
+   "market_price_t0": 85.5,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.62,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.85). (0) Nothing has resolved: Q1 2027 has not begun, and the latest filed quarter is Q3 2026 at $16.96B. YES needs Anthropic to report January-March 2027 GAAP revenue above $23B in official materials released by June 30, 2027. (a) Trading closes in about 4.5 months, and the rules allow about six months for the release; a public company's 10-Q would normally be out by mid-May, so non-release risk is small. (b) On the status quo, the company-disclosed run-rate of about $81B at October 31 equals only about $20B a quarter, so flat revenue resolves NO. However, $23B needs an average pace of only about $93B, roughly 3.5% monthly growth from October 31 to mid-February versus about 7.6% monthly from July to October. (c) NO scenario: Q4 lands near Barclays' $19.3B, then price cuts, OpenAI competition, large customers trimming use, lost revenue from restricted accounts and a 90-day quarter hold the rebound below about 19%. (d) YES scenario: Q4 prints around $21-22B, as the sibling markets imply, holiday-depressed usage recovers, and new models and compute capacity lift Q1 to $24-27B. Q1 consensus of about $24.3B sits roughly 6% above the line, and listed software companies usually beat consensus, though Anthropic has no public track record and Q4 estimates differ by more than $2B. The market is at 85.5%, consistent with sibling strikes ($25B at about 71.5%, $27B at about 43.5%); the flat Ramp spend data and the low Barclays Q4 estimate are public and offset by stronger December signals, so I stay essentially at the market price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10773",
+   "has_trace": true
+  },
   {
    "id": 10091,
    "scanned_at": "2026-12-20T13:30:09.425996",
@@ -56828,6 +56884,22 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.52). (0) The condition is neither met nor impossible. No February 2027 values exist yet, and the mean of the February daily settles must come in at $2.61 or higher after rounding. (a) About a month remains before the averaging window opens, and about two months until it closes on Feb 28. (b) If nothing changes, the outcome is a marginal YES: the Dec 28 settle was $2.62 and the last two weeks averaged about $2.65, but that cushion is smaller than one day's typical move. (c) NO scenario: the December downtrend continues, with lower local highs of $3.02, $2.82 and $2.66. H200's 37% monthly fall, new 2027 capacity, the Feb 17 export-authorization deadline and softer AI-lab growth could push the February mean to $2.30-$2.55. (d) YES scenario: the $2.52 low of Dec 17-18 holds, demand returns after the holidays, and the index stays at $2.65-$3.00, as it did when it rebounded from October's $2.46 low. The market anchor is 54.5% (bid 54%, ask 55%), down 21 points in 30 days, and the March $2.60 sibling is also at 54.5%. I shade slightly below the anchor because of the negative momentum and H200 weakness, but the evidence that simply carrying the last price forward beats models keeps the forecast near even.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10730",
+   "has_trace": true
+  }
+ ],
+ "Roman Gofman out as director of Mossad by March 31, 2027?": [
+  {
+   "id": 10780,
+   "scanned_at": "2026-12-30T18:44:21.924629",
+   "date": "2026-12-30",
+   "agent": 6.5,
+   "market_price_t0": 9.5,
+   "edge": -0.03,
+   "confidence": 0.72,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.07). (0) The condition is not met. Gofman is still Mossad director, he hosted Eisenkot at headquarters on Dec 24, and no source shows a resignation, dismissal, committee referral or named successor. A Yes still needs a definitive official announcement of his exit by March 31, 2027. (a) About 91 days remain. (b) The status quo is No: he is about seven months into a five-year term, and Eisenkot said on the record on Dec 23 that he would not dismiss either chief without first judging performance. Haaretz-derived, Israel Hayom and Jerusalem Post reporting all point to him staying for now. (c) NO scenario: Eisenkot spends the window on the budget and coalition survival, lets Gofman prove himself, and avoids a legally exposed dismissal that would need advisory committee involvement and face High Court review under the Ronen Bar standards. (d) YES scenario: fallout from Barnea's interviews, more senior departures or a clash over Iran policy leads to a negotiated resignation or a fast removal, helped by Eisenkot's earlier view that the appointment was wrong. The market anchor is 9.5% (bid 8%, ask 11%), down from nearly 50% as the early-December 'within weeks' reports faded. I go slightly lower because early Mossad exits are rare (about 3 of 13 predecessors), the procedural hurdles are slow, and even critics such as Melman expect Gofman to be kept. I keep a meaningful tail because the new PM opposed the appointment and the agency is in unusual turmoil.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10780",
    "has_trace": true
   }
  ]

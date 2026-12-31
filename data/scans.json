@@ -6685,6 +6685,20 @@
  ],
  "Base FDV above $2B one day after launch?": [
   {
+   "id": 10828,
+   "scanned_at": "2026-12-31T11:22:40.800156",
+   "date": "2026-12-31",
+   "agent": 23,
+   "market_price_t0": 34.5,
+   "edge": -0.11499999999999996,
+   "confidence": 0.6,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.23). (0) The condition is not met and not impossible: no official Base token trades as of 2026-12-31, so Yes still needs a public launch by 2027-12-31 and an FDV above $2B at 4 PM ET the next day. (a) About 12 months remain. (b) The status quo resolves No, because Base is only 'exploring' a token, and Pollak said on Nov 22, 2026 that there is no rush, with no date, supply or tokenomics published. (c) NO scenario: Base spends 2027 on engineering, tokenized stocks and growth while the weak market (BTC near $51K, ARB FDV about $1B) and unfinished US rules encourage delay, as with OpenSea and MetaMask; or it launches below $2B, as Linea, Scroll and MegaETH did. (d) YES scenario: the market recovers, Base announces a token in H1 2027 and lists it in H2 with a limited float and Coinbase distribution, clearing $2B on about $55M of annualised revenue and $4.2B TVL. The anchor is a 34.5% mid on a wide 28/41 spread, with a last trade of 25%. The sibling launch-by-end-2027 market is about 31-36%, and the neighbouring strikes ($1B at 29.5%, $3B at 24%) imply roughly 26-28% for $2B, so the quoted mid looks too high. With a launch probability of about 28-30% and roughly an 80% chance of clearing $2B if launched, I land near 23%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10828",
+   "has_trace": true
+  },
+  {
    "id": 6129,
    "scanned_at": "2026-11-01T11:18:52.933786",
    "date": "2026-11-01",
@@ -11054,6 +11068,20 @@
   }
  ],
  "Major meteor strike (10kt+) in 2026?": [
+  {
+   "id": 10840,
+   "scanned_at": "2026-12-31T16:08:01.194638",
+   "date": "2026-12-31",
+   "agent": 3.5,
+   "market_price_t0": 1.5,
+   "edge": 0.020500000000000004,
+   "confidence": 0.77,
+   "category": "Climate and Weather",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.04). (0) The condition is not met: the CNEOS API lists zero 2026 events at or above 10 kt, with a maximum of 1.1 kt on May 30. The feed has no entries after Oct 4, so the last ~88 days are not confirmed by the resolution source. (a) About 13 hours remain in the event window (to 11:59 PM ET Dec 31), but CNEOS updates can count until Feb 28, 2027. (b) If nothing changes, this resolves No. (c) No scenario: CNEOS backfills October-December with the usual sub-kiloton events, consistent with no reports of a large airburst in the news, the ESA newsletter or satellite coverage. (d) Yes scenario: a remote ocean airburst of 10 kt+ between Oct 5 and Dec 31 went unpublicised and is posted late, as with the December 2018 Bering Sea event, which was only disclosed in March 2019. At 0.3-0.5 such events per year, the unposted stretch carries roughly a 7-11% unconditional chance, which I cut by more than half because no news, infrasound or satellite report has surfaced. The market anchor is inconsistent: the live mid is 1.45% (bid 0.6%, ask 2.3%), while the last daily close is 8.2% and the related-market listing shows 10.2%, above the 5 kt market's 9.05%, which is logically incoherent. I settle at 3.5%, slightly above the live quote to reflect the data lag and a possible outage in the public GLM detection pipeline.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10840",
+   "has_trace": true
+  },
   {
    "id": 2938,
    "scanned_at": "2026-09-14T21:08:45.646153",
@@ -24300,7 +24328,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-31T10:53:13.562Z",
+  "last_sync": "2026-12-31T21:23:29.352Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -50639,6 +50667,20 @@
  ],
  "Will the average Ornn B200 rental price in March 2027 be above $8.00?": [
   {
+   "id": 10846,
+   "scanned_at": "2026-12-31T17:40:59.814467",
+   "date": "2026-12-31",
+   "agent": 39.5,
+   "market_price_t0": 42.5,
+   "edge": -0.02999999999999997,
+   "confidence": 0.52,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.40). (0) The condition is neither met nor impossible. No March 2027 values exist yet, and Ornn's page shows OCPI-B200 at $7.77 on Dec 30, so the March daily mean would have to round to at least $8.01. (a) The averaging window opens in about two months and closes in three, which is long for an index that ranged from $7.38 to $9.94 since October. (b) If nothing changes, the index stays around $7.73-7.87 and resolves NO, about 3% short. (c) NO scenario: December's 16% slide flattens or resumes as 2027 neocloud capacity, displaced China-linked compute and the early-March export-licensing rule add on-demand supply, while quoted list-price increases keep failing to reach Ornn's transacted prices. (d) YES scenario: demand returns after the holidays, tighter AWS and Nebius B200 spot signals and higher list prices feed into executed trades, and an ordinary rebound month lifts the index above $8 through March. The market anchor is 42.5%, down 24 points in 30 days. The sibling January market prices above $8.00 at about 29.5% and above $7.50 at about 54.5%, implying a January median near $7.55-7.60, or mild downward drift. With roughly 25-30% volatility to the March average and a median slightly below spot, I get about 38-41%, so I shade only slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10846",
+   "has_trace": true
+  },
+  {
    "id": 10366,
    "scanned_at": "2026-12-24T17:34:55.729906",
    "date": "2026-12-24",
@@ -54301,6 +54343,20 @@
  ],
  "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?": [
   {
+   "id": 10849,
+   "scanned_at": "2026-12-31T18:22:12.252579",
+   "date": "2026-12-31",
+   "agent": 59,
+   "market_price_t0": 61,
+   "edge": -0.020000000000000018,
+   "confidence": 0.62,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.59). (0) The condition is neither met nor impossible: the Fed's own table and the Dec 9 statement confirm the December hike to 4.00-4.25%, so YES still needs hikes at both the Jan 26-27 and Mar 16-17, 2027 meetings. (a) About 11 weeks remain, with December, January and February jobs and CPI reports due before the March decision. (b) If current conditions persist, a January hike is very likely (about 91% on Polymarket, 85-87% on FedWatch) and a March hike is favoured but contested (about 69% on Polymarket, 61-64% on FedWatch). (c) NO scenario: the Fed hikes in January, then holds in March as cheaper energy, weaker activity (Atlanta Fed GDP tracker at 0.78%, November payrolls at -6,000) and equity stress support a gradual pace. Goldman, Citi, S&P Global, BMO and OCBC have no March hike. (d) YES scenario: core PCE stays near 3.4%, oil rebounds on Iran risk, and the Committee hikes in January and again in March alongside new projections, as Morgan Stanley, TD, Oxford Economics and several other banks forecast. The markets are consistent with each other: a March hike near 69%, less the roughly 6 points where March follows a January skip, gives about 62-63%, and FedWatch's 61-62% for 50bp cumulative by March matches the 61% venue price. I shade slightly below the anchor because futures carry term and risk premia, the New York Fed's pre-meeting survey path skipped January, the minutes refer to 'gradual increases', and hike streaks have been rare outside the 2004-06 and 2022-23 cycles. The hawkish dots, 'almost all' participants seeing further hikes, and Williams' shift argue against a larger discount.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10849",
+   "has_trace": true
+  },
+  {
    "id": 10371,
    "scanned_at": "2026-12-24T18:15:35.160880",
    "date": "2026-12-24",
@@ -57100,6 +57156,70 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.30). (0) The condition is not met: Wikipedia's RSA table leaves RSA-1024 blank and a 21 December 2026 fact-check lists it as unfactored, so someone must still complete the factorisation and publish both primes by 11:59 PM ET on 31 December 2027. (a) About 12 months remain. (b) The status quo is No, since the largest public RSA factorisation is 896 bits and no RSA-1024 campaign has been announced. (c) NO scenario: nobody commits roughly 900-1,050 GPU-years (about $28-32M at list price) plus a tightly networked cluster for a matrix several times larger than RSA-896's, because GPUs are scarce, there is no prize, and the security point has already been made. (d) YES scenario: an AI lab or hyperscaler scales the existing GPU sieve on idle capacity, with software optimisation cutting the cost, and posts the factors without warning, as happened with RSA-260 and RSA-896 in September 2026. At 10,000-20,000 GPUs the compute would take weeks to about a month, so feasibility is less of a barrier than willingness and linear-algebra engineering. The long historical gaps between records argue for a low number, but the 2026 jump in GPU implementations and rapid AI-assisted engineering weaken that base rate. Polymarket at 30% and Kalshi's near-identical question at 32% agree, and the research shows no unpriced information that justifies moving away from them.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10790",
+   "has_trace": true
+  }
+ ],
+ "Will 3 Fed rate hikes happen in 2027?": [
+  {
+   "id": 10843,
+   "scanned_at": "2026-12-31T16:59:07.852878",
+   "date": "2026-12-31",
+   "agent": 21.5,
+   "market_price_t0": 19.5,
+   "edge": 0.01999999999999999,
+   "confidence": 0.6,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.21). (0) The condition is neither met nor impossible: the counting window opens January 1, 2027, the Fed's pages show zero 2027 hikes, and the upper bound is 4.25%. YES needs exactly three separately announced increases by December 31, 2027. (a) A full year remains, but the reported Fed calendar has only seven scheduled decision dates (January 27 to November 17). (b) If nothing changes there are zero hikes and NO; if the Fed follows its own median path there are two hikes, also NO. The December dots split 9 for two hikes, 8 for three and 1 for cuts. (c) NO scenario: the Fed hikes in January and March or April, then pauses as energy, tariff and AI-related price pressures fade, in line with Goldman, Citi, BMO and most bank calls. A fourth hike, or a 50 bp step that compresses the count, would also resolve NO. (d) YES scenario: core PCE stays near 3.4%, the neutral rate is seen as higher, and the Fed hikes in January, March and April or June before holding, as Morgan Stanley forecasts and Hammack's 'few more times' suggests. The anchor is Polymarket at 19.5%, with Kalshi at about 21% for exactly three and Polymarket's two-hike bucket at 44.5%. December 2027 futures settled near 95.325 on December 30, implying roughly 60 bp of net tightening, which is slightly more hawkish than the prediction-market distribution, although term premium explains part of that. The December 31 futures prints look much more hawkish but have zeroed open/high/low fields, so I give them little weight. The large three-hike bloc and renewed oil risk justify only a small move above the market price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10843",
+   "has_trace": true
+  }
+ ],
+ "Will Jon Ossoff announce a Presidential run before 2028?": [
+  {
+   "id": 10842,
+   "scanned_at": "2026-12-31T16:31:35.072041",
+   "date": "2026-12-31",
+   "agent": 73,
+   "market_price_t0": 74,
+   "edge": -0.010000000000000009,
+   "confidence": 0.58,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.73). (0) The condition is not met: no source shows an explicit announcement as of Dec 31, 2026, and Ossoff would still have to declare unambiguously by Dec 31, 2027. (a) A full year remains, and it covers the normal launch window; CNN reports many launches from late March onward, a first DNC debate in June 2027, and early primaries in January 2028, so a real candidacy would almost certainly be declared in time. (b) If nothing changes, silence or continued non-answers resolve NO, since draft PACs, 'considering' remarks and donor interest do not count. (c) NO scenario: he honors his October full-term pledge, defers to Warnock or cites his age (39) and young children, and declines after deliberating, as Sherrod Brown did in 2019. (d) YES scenario: after weighing it over the holidays, he uses his top-tier polling (about 10% average, 17% in Emerson), large small-donor base and safe Senate seat through 2033 to launch in spring 2027. His shift from 'zero interest' to 'I don't have anything to add publicly' and CNN's report that he is weighing a run support a probability well above even, as does Ocasio-Cortez's exit. The market is at 74%, and the related dated contracts (Polymarket 66% by June 30, Kalshi 69% before July 1) are consistent with that level. The research adds little the market has not already priced, so I stay near the anchor with a slight discount for the lack of any staff hires, committee or early-state travel and for the 30-day run-up in price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10842",
+   "has_trace": true
+  }
+ ],
+ "Will the Swiss National Bank make no change to the SNB policy rate at the June meeting?": [
+  {
+   "id": 10837,
+   "scanned_at": "2026-12-31T14:38:17.341904",
+   "date": "2026-12-31",
+   "agent": 42,
+   "market_price_t0": 34.5,
+   "edge": 0.07500000000000001,
+   "confidence": 0.5,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.42). (0) Not resolved: the SNB calendar lists the June assessment for 24 June 2027, and the policy rate is 0% after the 10 December 2026 hold. The Board must still decide in March, which sets the baseline, and then in June. (a) About six months remain, with one assessment (18 March) in between. (b) The status quo is a hold at 0%, which resolves YES; the SNB's conditional forecast at a constant 0% rate keeps inflation at 0.9% in 2027 and 2028, inside its target range. (c) NO scenario: inflation keeps broadening, the ECB and Fed tighten further and the franc stays weak, so the SNB either makes its first hike in June (the Bloomberg median) or follows a March hike with a second one (UBS, J. Safra Sarasin, ZKB). (d) YES scenario: energy effects fade in spring, core inflation stays near 0.6% and the franc firms, so the SNB holds in both meetings (ING, Capital Economics, Continuum), or it hikes once in March and pauses (Nomura). The market anchor is 34.5% for YES with a wide 31/38 spread on thin volume, down 12.5 points in a week without an obvious catalyst in the research. I go moderately above it because 16 of 28 economists in the Reuters poll saw no hike by end-2027, March hike pricing slipped after the December decision, EUR/CHF has since fallen from about 0.934 to 0.920, and a March hike followed by a pause also resolves YES. I stay below 50% because rate markets and several banks still lean toward a June move, and the SNB's tone turned more hawkish between September and December.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10837",
+   "has_trace": true
+  }
+ ],
+ "Will John Lee be the next Chief Executive of Hong Kong?": [
+  {
+   "id": 10832,
+   "scanned_at": "2026-12-31T12:10:17.587279",
+   "date": "2026-12-31",
+   "agent": 60,
+   "market_price_t0": 61.5,
+   "edge": -0.015000000000000013,
+   "confidence": 0.5,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.60). (0) The condition is neither met nor impossible. Lee is still the sixth-term incumbent, and he would have to declare, get Beijing's backing, win the vote provisionally set for 28 March 2027, and take office on 1 July 2027. (a) About three months remain until the reported vote and trading close, and the rules' cut-off for assuming office is 31 December 2027, so timing risk is small. (b) The status quo leans towards Lee: Xi gave 'full affirmation' on 21 December, a new five-year plan favours continuity, no rival has declared, and the 188-nomination threshold blocks anyone Beijing does not tolerate. (c) NO scenario: Lee bows out in January or February citing age, family or the Tai Po fire, and Beijing backs Eric Chan, Chris Tang or a less expected figure, much as Leung and Lam left after receiving praise. (d) YES scenario: Beijing signals support in January or February, Lee declares, runs effectively unopposed and is sworn in on 1 July. The base rate is split, with 2 of 4 Hong Kong leaders continuing, although both incumbents who ran won. The market anchor is a 61.5% live mid, but a related-market snapshot shows 52.5% and the 7-day trend is down 8.5 points in thin trading. I found no specific news explaining the drop, so I stay close to the anchor with a slight discount for the weaker prices and for Lee's and Beijing's continued silence.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10832",
    "has_trace": true
   }
  ]

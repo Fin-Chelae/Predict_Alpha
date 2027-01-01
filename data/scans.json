@@ -3695,6 +3695,20 @@
  ],
  "Will China invade Taiwan by December 31, 2027?": [
   {
+   "id": 10923,
+   "scanned_at": "2027-01-01T18:18:55.902846",
+   "date": "2027-01-01",
+   "agent": 5,
+   "market_price_t0": 8.5,
+   "edge": -0.035,
+   "confidence": 0.72,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.05). (0) The condition is neither met nor impossible: Taiwan's MND report for Jan 1, 2027 shows only 5 PLAN ships and 1 balloon, so a YES still needs China to start an offensive to seize ROC-administered inhabited territory by Dec 31, 2027. (a) Twelve months remain, covering the April and October weather windows, the PLA centenary on Aug 1 and the autumn Party Congress. (b) The status quo resolves No: 2026 sorties halved to 2,713, no major Taiwan-targeted drill was announced, Xi's New Year message gave no timeline, and no mobilisation is reported. (c) NO scenario: Beijing keeps up coast guard and naval pressure while it handles the Party Congress, the command gaps left by the purges and US-China diplomacy, and waits for Taiwan's January 2028 election. (d) YES scenario: a political shock or a resupply clash leads to a quick seizure of Pratas or another garrisoned outer island, which needs little visible preparation and could count, though whether Pratas is 'inhabited' is ambiguous. The market anchor is 8.5% (bid 8%, ask 9%), but superforecasters are at about 2% for Chinese troops on Taiwan by mid-2028, Metaculus is at about 5-6% for a full-scale invasion before 2028, and US intelligence and later reported US official views lean against a 2027 invasion. Long-dated tail markets also tend to overprice YES because of capital lockup, so I shade below the market to 5%, keeping a premium over the superforecasters for the outer-island path and broader wording.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10923",
+   "has_trace": true
+  },
+  {
    "id": 10532,
    "scanned_at": "2026-12-27T01:28:17.151908",
    "date": "2026-12-27",
@@ -19423,6 +19437,20 @@
  ],
  "AI data center in space by December 31, 2027?": [
   {
+   "id": 10930,
+   "scanned_at": "2027-01-01T20:26:41.637121",
+   "date": "2027-01-01",
+   "agent": 21,
+   "market_price_t0": 24.5,
+   "edge": -0.035,
+   "confidence": 0.56,
+   "category": "Climate and Weather",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.21). (0) The condition is not met. The largest payloads reported in orbit are Starcloud-1 (one H100) and Google's Suncatcher prototype (four TPUs), so a spacecraft or accepted cluster with at least 100 data-center-grade accelerators must still reach orbit by 11:59 PM ET on December 31, 2027. (a) About 12 months remain. (b) The status quo resolves No, and the only credible 2027 route is SpaceX's Starmind/AI1, since Starcloud-2 carries about 8 H100s and the rack-scale Starcloud-3 and Google designs are listed for 2028 and 2029. (c) NO scenario: AI1 slips from its Q3-Q4 2027 guidance into 2028, which the SpaceX filing already allowed for, as Starship prioritises Starlink/Mobile V2 and lunar tanker flights; or a single 72-GPU satellite flies and is judged below the threshold. (d) YES scenario: a Starship launch in the second half of 2027 carries two or more AI1 satellites (144+ GPUs) and resolvers treat them as a qualifying orbital data center, or a redesigned higher-power satellite exceeds 100 GPUs on its own. I put a 2027 AI1 launch at roughly 40%, and the chance that it meets the threshold and is accepted at roughly 50-55%, which gives about 21%. That is slightly below the 24.5% market price because of the 72-GPU-per-satellite issue and SpaceX's record of schedule slips. Lenient resolution, recent Starship progress and the Kalshi 1 MW-before-2028 price of about 18-22% argue against going much lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10930",
+   "has_trace": true
+  },
+  {
    "id": 6384,
    "scanned_at": "2026-11-04T17:09:37.654935",
    "date": "2026-11-04",
@@ -24342,7 +24370,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2027-01-01T11:02:37.293Z",
+  "last_sync": "2027-01-01T21:41:13.625Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -37721,6 +37749,20 @@
  ],
  "Will the Iranian regime fall before 2028?": [
   {
+   "id": 10914,
+   "scanned_at": "2027-01-01T15:37:30.343857",
+   "date": "2027-01-01",
+   "agent": 15,
+   "market_price_t0": 18.5,
+   "edge": -0.035,
+   "confidence": 0.62,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.15). (0) The condition is not met. Iran International and CTP-ISW reporting from Dec 31 to Jan 1 shows the Islamic Republic still governing, policing and carrying out sentences, with its core institutions in place. YES would need a clear break in continuity, or loss of de facto control over most Iranians, by Dec 31, 2027. (a) Almost exactly 12 months remain. (b) If nothing changes, the outcome is NO: succession, IRGC ascendancy within the existing structures and partial territorial loss are all excluded by the rules. (c) NO scenario: the regime prints rials to keep its security forces paid, suppresses the January anniversary and later protests, absorbs any new US or Israeli strikes as it did in 2026, and then muddles through or gains relief from a deal or pressure from the new Congress. (d) YES scenario: oil cash runs out in early 2027, 91% inflation and real pay cuts reach conscripts and police, a nationwide uprising coincides with renewed strikes, and defections break central command under an unseen and possibly incapacitated Supreme Leader. The market anchor is 18.5%, with sibling contracts at 4.6% by March and 7.5% by June, while Sentinel's late-November team estimate was higher at 32% (range 15-50%) over 12 months. I shade slightly below the market for several reasons: the regime survived decapitation, war and mass protest in 2026, recent US intelligence reportedly saw no serious splits, no current defections or alternative authority are documented, and the resolution bar is strict. Historical breakdown rates are roughly 6% or less per year, but the unprecedented blockade, fiscal collapse and war risk justify staying well above that.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10914",
+   "has_trace": true
+  },
+  {
    "id": 9680,
    "scanned_at": "2026-12-15T00:09:30.110170",
    "date": "2026-12-15",
@@ -46377,6 +46419,20 @@
  ],
  "Will Alice Huang be federally charged by March 31, 2027?": [
   {
+   "id": 10933,
+   "scanned_at": "2027-01-01T21:09:10.393127",
+   "date": "2027-01-01",
+   "agent": 33,
+   "market_price_t0": 34.5,
+   "edge": -0.014999999999999958,
+   "confidence": 0.55,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.33). (0) The condition is not met: reporting through Dec 28-30, 2026 says Huang has not been charged, and the Dec 8 SDNY superseding indictment refers to her only as the unnamed 'Owner-1'. A federal complaint, information or indictment naming her would still have to be filed and made public by March 31, 2027. (a) About 89 days remain. (b) If nothing changes, the market resolves No. (c) NO scenario: prosecutors keep building the case past March, file under seal because she is in China, or charge only Megaspeed or others; the Liaw trial is set for May 3, Blanche disclaimed knowledge of any coming indictment, NBC saw no docket activity, and the US-China trade truce gives some reason for restraint. (d) YES scenario: SDNY returns another superseding or standalone indictment naming her on smuggling or export-control conspiracy counts and announces it while she is abroad, as it did with fugitives Shao and Chang. That path is supported by CNN's report that some prosecutors favored charging her, Lutnick's 'very soon' testimony, a reported FBI foreign-agent probe and strong congressional pressure. The Polymarket price of 34.5% already reflects Lutnick's statement and the Owner-1 identification. The Kalshi sibling near 54% is thin, noisy and also counts Singapore charges, so it is only weak upward evidence. Typical multi-year export-control timelines and sealing risk offset it, so I stay close to the market, slightly below.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10933",
+   "has_trace": true
+  },
+  {
    "id": 10433,
    "scanned_at": "2026-12-25T13:29:43.471762",
    "date": "2026-12-25",
@@ -48958,6 +49014,20 @@
   }
  ],
  "Will Israel be top 5 in the World Happiness Report 2027?": [
+  {
+   "id": 10907,
+   "scanned_at": "2027-01-01T13:40:37.881532",
+   "date": "2027-01-01",
+   "agent": 72,
+   "market_price_t0": 68.5,
+   "edge": 0.03499999999999992,
+   "confidence": 0.6,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.72). (0) Not resolved: no 2027 ranking exists yet. The report is due around 20 March 2027, and Israel must rank 5th or higher on what should be the 2024-26 average. (a) About 11 weeks remain until expected publication, with a June 30 fallback; Gallup's 2026 Israel fieldwork (May 31-July 10) is done, but no life-evaluation score was found. (b) On the published 2026 table the status quo is No, with Israel 8th at 7.187 against Sweden's 5th-place 7.255. However, the rolling window drops Israel's weak 2023 reading (about 6.78), leaving a 2024+2025 sum of about 14.78, so a 2026 score near 7.0 already matches last year's 5th-place mark. Backing out annual scores from the published averages and my approximate recollection of earlier yearly values, Israel's two-year sum leads Sweden's by roughly 0.18 and Norway's and the Netherlands' by about 0.3 or more. (c) No scenario: the sour spring-summer 2026 mood after the Iran war and memorandum pulls Israel's 2026 score to about 7.0 or lower, or Sweden rebounds to around 7.4 while Costa Rica holds 4th. (d) Yes scenario: Israel scores its usual 7.2-7.5, averages about 7.33-7.43, and passes all three bunched European rivals, possibly challenging Costa Rica too. The market anchor is 68.5% (bid 64, ask 73) and a thin Kalshi line is at 66%; I go slightly higher because of the window arithmetic, tempered by Israel's volatile annual scores and the weak 2026 mood polls.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10907",
+   "has_trace": true
+  },
   {
    "id": 10370,
    "scanned_at": "2026-12-24T18:03:17.657049",
@@ -52785,6 +52855,20 @@
  ],
  "Will Russia enter Druzkhivka by June 30, 2027?": [
   {
+   "id": 10903,
+   "scanned_at": "2027-01-01T12:17:33.198662",
+   "date": "2027-01-01",
+   "agent": 28,
+   "market_price_t0": 33,
+   "edge": -0.04999999999999999,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.28). (0) The condition is not met. ISW's control and infiltration layers returned no features around Druzhkivka in the resolution-source read, and DeepState on Dec 26 put occupied ground about 9 km and grey zone about 4.5 km from the city limits. Putin's Dec 24 claim of entry does not count because claimed territory is excluded. A Yes still needs qualifying ISW shading inside the municipal boundary that persists through an update cycle by June 30, 2027. (a) About 180 days remain, including the April-June foliage season that helps infiltration. (b) If nothing changes the outcome is No: Kostyantynivka is still contested, ISW recorded no advance by either side on Dec 29, and DeepState counts only 76 km² of Russian gains across the whole front in July-December. (c) NO scenario: Russia spends the first half of 2027 finishing Kostyantynivka while the Dobropillia and Chasiv Yar flanks stay stalled, with manpower losses above recruitment and Ukrainian drones blunting infiltration. (d) YES scenario: small infantry groups bypass northern Kostyantynivka via Oleksiievo-Druzhkivka in spring, pushed by political pressure to validate Putin's claim, and ISW maps one small persistent infiltration patch on the southern edge. The market anchor is 33%, down 13 points in a week. Related markets price entry into adjacent Oleksiievo-Druzhkivka by March 31 at about 55% (very thin volume) and full capture of Kostyantynivka by June 30 at 28.5%, so a meaningful Yes chance is plausible. I shade slightly below the market because of the second-half stagnation, the reported Ukrainian clearing operations and the declining effectiveness of infiltration, while the low 'any territory' bar keeps me from going much lower.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10903",
+   "has_trace": true
+  },
+  {
    "id": 10629,
    "scanned_at": "2026-12-28T11:37:49.910753",
    "date": "2026-12-28",
@@ -54213,6 +54297,20 @@
  ],
  "Will Chen Min’er be the next member of China’s Politburo Standing Committee?": [
   {
+   "id": 10901,
+   "scanned_at": "2027-01-01T11:37:45.467848",
+   "date": "2027-01-01",
+   "agent": 12.5,
+   "market_price_t0": 17,
+   "edge": -0.04500000000000001,
+   "confidence": 0.5,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.12). (0) Not resolved: Xinhua's leadership page still lists the same seven Standing Committee members in office since October 2022, and Chen remains an ordinary Politburo member and Tianjin Party Secretary. Yes requires that he be announced as the next new member, and as the highest-ranked newcomer if several are named on the same day, by December 31, 2027. (a) About 12 months remain, and the decisive event is almost certainly the first plenum after the 21st Party Congress, which is expected in autumn 2027. (b) If nothing changes before then, no one is added and the question turns on that lineup; a mid-term addition would be very unusual, with the last one found dating to 1989. (c) NO scenario: Chen is passed over again, as in 2017 and 2022, and moves to an NPC or CPPCC deputy post, or he enters but ranks below Zhang Guoqing, Liu Guozhong, Yin Li or another newcomer. NUS places him behind several peers, and corruption cases in Chongqing and Guizhou are a political liability, though no official source implicates him. (d) YES scenario: Li Qiang stays premier and Xi gives Chen, a Zhejiang associate and the only age-eligible two-term Politburo member outside the Standing Committee, the NPC chair, CPPCC chair or first secretary post, which would rank him above the other newcomers. The market anchor is 17% (bid 16%, ask 18%), but the separate market on 21st Standing Committee membership puts him at only about 21-25%. Even if his seniority gives him a 50-60% chance of being the top newcomer once he enters, that implies roughly 11-15%, so I shade modestly below the market. I do not go lower because the membership books are thin, the selection process is opaque, and purges have shrunk the field of rivals.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10901",
+   "has_trace": true
+  },
+  {
    "id": 9141,
    "scanned_at": "2026-12-08T06:03:43.199529",
    "date": "2026-12-08",
@@ -54768,6 +54866,20 @@
   }
  ],
  "Will Xi Jinping be a member of China’s 21st Politburo Standing Committee?": [
+  {
+   "id": 10918,
+   "scanned_at": "2027-01-01T16:57:55.560271",
+   "date": "2027-01-01",
+   "agent": 92,
+   "market_price_t0": 86.1,
+   "edge": 0.05900000000000005,
+   "confidence": 0.77,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.92). (0) The condition is neither met nor impossible. The 21st Congress has not met, and Xinhua's 7 Nov 2026 notice sets it for the second half of 2027. Xi must still be named to the Standing Committee at the First Plenum and announced by Dec 31, 2027. (a) About 12 months remain to the deadline, and roughly 9-11 months to a likely autumn plenum. (b) The status quo leads to Yes: Xi is running the Politburo, steering delegate selection and making regular public appearances, with no designated successor. AP, BBC, the Asia Society, MERICS and others expect a fourth term. (c) A No scenario is death or serious incapacity before the plenum (Xi turns 74 in June 2027, and frailty reports are real but show no disabling illness). Less likely routes are an elite rupture, a full voluntary exit from the Committee, or a slip into 2028. (d) A Yes scenario is an on-schedule congress in October or November, with the new Central Committee re-electing Xi as General Secretary, a post the party charter requires be drawn from the Standing Committee. The Polymarket anchor is 86.1%, down about 8 points in 30 days on thin volume of about $31k. I go above it because baseline mortality is about 2-3%, and adding incapacity, rupture, retirement and delay gives roughly 6-9% for No. The market price also probably includes a discount for tying up capital for a year and a premium for unconfirmed health rumours. I stay below 0.95 because Xi's health is opaque and the recent price decline may reflect information I cannot see.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10918",
+   "has_trace": true
+  },
   {
    "id": 9412,
    "scanned_at": "2026-12-11T16:42:44.196319",
@@ -56879,6 +56991,20 @@
  ],
  "Will no Politburo member be purged by June 30, 2027?": [
   {
+   "id": 10912,
+   "scanned_at": "2027-01-01T14:56:47.319145",
+   "date": "2027-01-01",
+   "agent": 71,
+   "market_price_t0": 73.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.71). (0) The condition is neither met nor impossible. The CCDI list through Dec 30, 2026 shows no listed Politburo member under investigation since the market opened, and Chen Jining (Nov 24) is explicitly excluded. NO still needs a new official investigation notice, an expulsion, or a removal widely described as a purge by June 30, 2027. (a) About six months remain. (b) If nothing changes, the market resolves YES: a secondary source counts 21 members at the Dec 24-25 Politburo session, which implies no unexplained absence, and the rumoured target Li Ganjie was publicly active on Dec 24. (c) NO scenario: pre-Congress vetting, with delegate elections running to late June 2027, produces a sudden CCDI notice against a civilian member such as Li Ganjie, much as Chen fell days after a public appearance. (d) YES scenario: Xi keeps the top stable before the 21st Congress, older members are left to retire there, and any member in trouble simply disappears from view without an announcement until after June, as the months-long lags for He Weidong and Ma Xingrui show. On base rates, four cases in about 50 months implies roughly a 60% chance of no purge in six months, the last 13 months' pace implies far lower, and the longer history implies above 90%. Two of the four cases were military, and that pool is nearly exhausted. The market's 73.5% is a reasonable blend of these; I shade slightly lower for the recent clustering and the pre-Congress vetting, though no specific credible evidence points to a new target.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10912",
+   "has_trace": true
+  },
+  {
    "id": 10421,
    "scanned_at": "2026-12-25T09:27:31.786611",
    "date": "2026-12-25",
@@ -57018,6 +57144,20 @@
   }
  ],
  "Military action against Crimean Bridge by January 31, 2027?": [
+  {
+   "id": 10920,
+   "scanned_at": "2027-01-01T17:36:43.739333",
+   "date": "2027-01-01",
+   "agent": 69,
+   "market_price_t0": 69.5,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.69). (0) Not resolved: the resolution-source read and all four reports find no confirmed impact since the market opened on 22 December. The 18 and 20 December hits predate it, and the 1 January 'strike' entries look like recirculated footage of earlier damage. A new missile, one-way drone, air or naval drone impact on the structure itself is still needed by 23:59 MSK on 31 January. (a) About 30 days remain, but the New Year truce and the 5-7 January Christmas truce cut the usable window to roughly 24-27 days. (b) If nothing changes, the market resolves No. However, the current pattern is an active campaign with two strike clusters about 29 days apart (16-19 November and 18-20 December), which would put a similar follow-up around mid to late January. (c) NO scenario: preparing another massed raid takes longer than a month, munitions are intercepted or hit only non-qualifying approaches, or Abu Dhabi talks and truce extensions restrain Kyiv, with the bridge already badly degraded. The sibling contract's 30 November and 15 December legs resolving No shows that multi-week gaps do occur. (d) YES scenario: after 7 January, Ukraine suppresses air defences again and lands at least one Flamingo, Neptune or long-range drone on the weakened rail arch, which now carries both road and rail traffic. Khmara and Brovdi have both publicly said strikes will continue, and a single hit is enough. A hazard of about one cluster per month, raised by stated intent and the low single-impact threshold but lowered by the truces, gives roughly 60-75%. That matches the 69.5% market price, and I found no unpriced information that justifies moving away from it.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10920",
+   "has_trace": true
+  },
   {
    "id": 10439,
    "scanned_at": "2026-12-25T17:16:09.455304",
@@ -57494,6 +57634,86 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.66). (0) Resolution check: the condition is not met. No source shows an official statement from Inception, Nvidia or another buyer of a definitive agreement. The homepage and the wind-down page name no buyer, so a qualifying official announcement is still needed by December 31, 2027, 11:59 PM ET. (a) About 12 months remain. (b) If nothing changes, the market resolves No: the API has shut down and staff have reportedly moved to Nvidia, but neither side has confirmed a deal. (c) NO scenario: Nvidia completes a license-and-hire deal like Groq or Poolside, or buys the company quietly as reported with Kumo AI, and a roughly $500M purchase sits unnamed in its filings. (d) YES scenario: the reported $500M+ deal is a true equity or asset purchase, and Nvidia, Inception or its founders officially confirm it in 2027 through a blog post, company statement or filing. The Nvidia talks, the earlier bank-run sale process, the API wind-down and the 'Acquired by NVIDIA' LinkedIn entry all point to a real transaction. The December 17 FTC/DOJ policy also reduces the advantage of a license-and-hire structure. I anchor on the 70.5% market price and shade down slightly, because more than three weeks of silence after the reported staff moves and Nvidia's record of unannounced or license-based deals raise the disclosure and structure risk. The near-identical 71% price on the 'acquired or acquihired' market suggests traders may be underpricing the structure risk specific to this contract.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10872",
+   "has_trace": true
+  }
+ ],
+ "Will Bitcoin dip to $40,000 in January?": [
+  {
+   "id": 10928,
+   "scanned_at": "2027-01-01T19:43:41.547866",
+   "date": "2027-01-01",
+   "agent": 22,
+   "market_price_t0": 24.5,
+   "edge": -0.024999999999999994,
+   "confidence": 0.66,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.22). (0) The condition is not met: Binance's API shows a January window low of 48,611 and a last trade near 49,141, so a 1-minute low at or below 40,000 still needs a fall of about 18.6% by 11:59 PM ET on Jan 31. (a) About 30 days remain, covering the jobs report (Jan 8), CPI (Jan 13), the Fed (Jan 27) and options expiry (Jan 29). (b) If nothing changes, this resolves No: BTC has made higher lows since Dec 5 and traded roughly 47.7k-51.7k over the last week. (c) No scenario: BTC ranges between about 43k and 55k, or retests the 40,833 December low but holds on the resting bids Glassnode reports at 40-42k. (d) Yes scenario: a credible elliptic-curve result or exploit, an Iran/oil escalation or a hawkish Fed sets off a liquidation cascade like Dec 3-5, when BTC fell over 20% in two days. The Polymarket mid of 24.5% closely matches Kalshi's similar market at about 23%. The Deribit Jan 29 40k put (delta -0.11, IV 65.7%) implies roughly a 12-15% chance of settling below the strike, which by the reflection rule of thumb gives a touch probability in the mid-to-high 20s before real-world adjustment. I shade slightly below the market because option prices usually carry a crash-risk premium and the strike needs a new cycle low, but fat tails and live catalysts argue against a larger discount.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10928",
+   "has_trace": true
+  }
+ ],
+ "Will the Republicans win the Maryland Senate race in 2028?": [
+  {
+   "id": 10925,
+   "scanned_at": "2027-01-01T19:00:29.161365",
+   "date": "2027-01-01",
+   "agent": 2.5,
+   "market_price_t0": 7,
+   "edge": -0.045000000000000005,
+   "confidence": 0.85,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.03). (0) Resolution check: the condition is neither met nor impossible; a Republican would have to win the general election on November 7, 2028, and no nominee exists yet. (a) About 22 months remain until the vote and the 2028-11-08 close. (b) The status quo is No: two-term Democrat Chris Van Hollen won 65.8% in 2022, has ruled out a presidential bid, has filed with the FEC and holds $3.64M, while no Republican has filed. (c) NO scenario: Van Hollen or a replacement Democrat faces a weak Republican in a presidential year in a state Harris carried by 28 points and wins by 20 or more. (d) YES scenario: Larry Hogan reverses his repeated 2026 refusals, the Democratic nominee is badly damaged by scandal or a primary, and the national climate swings hard to Republicans; even then Hogan lost by about 12 points in 2024 with heavy funding. Republicans have not won a Maryland Senate race since 1980, and the 2026 results (Moore 65-30, loss of 27 state and local offices) show a depleted bench. The market anchor is 7% (bid 6%, ask 8%), but this is a thin, two-week-old market that has fallen from 49.5%, and long-dated longshots tend to be overpriced because of capital lockup, so I go below it to 2.5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10925",
+   "has_trace": true
+  }
+ ],
+ "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?": [
+  {
+   "id": 10915,
+   "scanned_at": "2027-01-01T16:15:28.384829",
+   "date": "2027-01-01",
+   "agent": 8,
+   "market_price_t0": 9.5,
+   "edge": -0.015,
+   "confidence": 0.74,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.08). (0) The condition is not met. CMI's problems page, read 1 January 2027, lists only Poincaré under 'Solved problems', with Riemann, BSD and Navier-Stokes under 'Active problems'; its 23 December 2026 statement declares nothing solved. A Yes needs CMI to award a prize or officially call one of the six solved by 11:59 PM ET on 31 December 2027. (a) About 12 months remain. (b) The status quo resolves No: the 2018 rules require qualifying publication, at least two years' wait and general acceptance, and no qualifying publication has been found for any of the 2026 claims, so a normal award would fall in 2029 or later. (c) NO scenario: experts digest the proofs during 2027, papers enter refereeing, and CMI keeps issuing cautious updates stressing 'rigorous human understanding' while the problems stay 'Active'. (d) YES scenario: human-readable proofs of Riemann or forced Navier-Stokes win broad acceptance in 2027, and CMI uses its sole discretion, or simply moves a problem to 'Solved' or states it is solved, while deferring the prize and AI-credit questions. That path is real because CMI already said Navier-Stokes had 'apparently been settled', added an 'Active' category outside its rules, and the contract does not require an award. The market anchor is about 9.5% (bid 8%, ask 11%), with Kalshi's Riemann prize market before 2028 at 7%; I shade slightly below because CMI has just reaffirmed its unhurried process and no source signals a rule change or an early declaration.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10915",
+   "has_trace": true
+  }
+ ],
+ "Will none of these people be impeached by December 31, 2027?": [
+  {
+   "id": 10909,
+   "scanned_at": "2027-01-01T14:19:22.789603",
+   "date": "2027-01-01",
+   "agent": 13.5,
+   "market_price_t0": 13.5,
+   "edge": 0,
+   "confidence": 0.66,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.14). (0) The condition is neither met nor impossible: the House historian's list shows no listed person impeached since market creation, so NO still needs a House majority to pass articles against at least one of them by December 31, 2027. (a) About 12 months remain, nearly all under a new House with roughly 260 Democrats that convenes January 3, 2027. (b) If nothing changes, the market resolves 'Nobody' (YES), and history leans that way: only one of five recent opposition takeovers produced an executive impeachment in its first calendar year. That base rate understates the risk here, because Democrats present voted as a bloc against shelving the Hegseth articles, Jeffries called himself a 'hard yes', Adam Smith now says impeachment is likely, and any single member can force a privileged vote with about 42 defections to spare. (c) NO scenario: after the Cuba and Iran hearings, the House passes Hegseth articles in the first half of 2027, or later impeaches Trump or Lutnick over war powers or the Nvidia affair. (d) YES scenario: Hegseth resigns or is fired before a floor vote, leadership keeps Trump and Lutnick in the investigation phase, and privileged resolutions are referred or tabled through December. The market anchor is 13.5% (bid 12%, ask 15%), and it fits the related contracts, with Trump impeached by end-2027 at about 62.5% and Hegseth at about 68% by June 30. Leadership caution, the lack of any floor timetable and the chance of a Hegseth exit keep a real tail for 'Nobody', but the research shows nothing the market appears to have missed, so I stay at its price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10909",
+   "has_trace": true
+  }
+ ],
+ "Miguel Díaz-Canel leaves Cuba by January 31, 2027?": [
+  {
+   "id": 10904,
+   "scanned_at": "2027-01-01T12:59:00.390747",
+   "date": "2027-01-01",
+   "agent": 6,
+   "market_price_t0": 8.5,
+   "edge": -0.02500000000000001,
+   "confidence": 0.72,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.06). (0) The condition is not met: the Cuban Presidency page and press reports place Díaz-Canel in Havana through December 30-31, and no source shows him abroad. Yes still needs a confirmed physical presence in another country by January 31, 11:59 PM ET, and Guantánamo, airspace and boats do not count. (a) About 30 days remain. (b) The status quo is No: he has publicly refused exile ('here we will die'), FM Rodríguez repeated that on December 28, and CNN reports US intelligence sees the government as firmly entrenched. (c) No scenario: the standoff continues with intermittent back-channel contact through Raúl Castro's grandson and perhaps more strikes, while he stays home, hosts the Brazilian Workers' Party delegation around January 10 and skips foreign travel, as he did by joining the December EAEU summit by video. (d) Yes scenario: a Maduro-style US capture raid, a sudden negotiated exit to Türkiye or Mexico, or an unannounced solidarity or diplomatic trip such as Lula's January 5 inauguration. The market is at 8.5% (bid 8, ask 9) on thin volume of about $15.6k. Related markets price him out as leader by January 31 at 8.5% and in US custody by March 31 at 9%, which implies roughly 3-4% for capture in January, plus about 1-1.5% each for exile and a foreign trip. I therefore land slightly below the market, since losing office or being killed would not by itself resolve Yes and CNN's source said capturing leaders is not currently planned.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10904",
    "has_trace": true
   }
  ]

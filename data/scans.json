@@ -14233,6 +14233,20 @@
  ],
  "Will the National Regeneration Movement (Morena) win the most seats in the 2027 Mexico legislative election?": [
   {
+   "id": 10873,
+   "scanned_at": "2027-01-01T03:56:53.942449",
+   "date": "2027-01-01",
+   "agent": 97,
+   "market_price_t0": 93.8,
+   "edge": 0.03249999999999997,
+   "confidence": 0.88,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.97). (0) Not resolved: INE's site shows the 6 June 2027 vote still pending, so Morena must still win more seats as a single party than any rival. (a) About five months remain until election day, with a fallback cutoff of 31 March 2028 that the statutory seat-assignment calendar (August 2027) should comfortably beat. (b) Under the status quo Morena wins easily: it holds about 253 seats against PAN's 70, and every late-2026 poll has it first by roughly 21-36 points (LaEncuesta 40.8 vs 17.6, Mitofsky 35 vs 14, Enkoll 39 vs 12, El Financiero 40 vs 15). (c) NO scenario: the INE scandal, cartel indictments and alliance friction turn the late-2026 slide into a collapse, opposition voters consolidate behind PAN, and Morena cedes many districts to PVEM and PT, letting one rival pass it; the election being postponed or left without definitive results is a smaller tail. (d) YES scenario: Morena repeats or modestly underperforms its weak 2021 midterm (198 seats vs PAN's 114 on about 35% of the vote) and still finishes far ahead, helped by PAN and PRI splitting 163 joint districts and MC running alone. Coalition seat accounting can trim Morena's total, but even in 2024, with many winners booked to allies, it took 236 seats against 77 for the next party. The market anchor is 93.75% (bid 92.5, ask 95); I go a few points higher because the seat gap, the poll leads and the party-by-party allocation ruling leave only tail risks, and the remaining discount plausibly reflects thin volume and capital lock-up until June.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10873",
+   "has_trace": true
+  },
+  {
    "id": 10399,
    "scanned_at": "2026-12-25T03:20:06.612664",
    "date": "2026-12-25",
@@ -24328,7 +24342,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2026-12-31T21:23:29.352Z",
+  "last_sync": "2027-01-01T11:02:37.293Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -32354,6 +32368,20 @@
   }
  ],
  "Will Missouri enact a data center moratorium by June 30, 2027?": [
+  {
+   "id": 10865,
+   "scanned_at": "2027-01-01T00:56:06.162024",
+   "date": "2027-01-01",
+   "agent": 5.5,
+   "market_price_t0": 13.5,
+   "edge": -0.08000000000000002,
+   "confidence": 0.72,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.06). (0) The condition is not met. The Missouri Senate page lists SB 73 only as prefiled with no committee, and the House list shows HB 780 as introduced. YES still needs passage by both chambers and enactment by June 30, 2027. (a) About six months remain, but the session opens January 6 and bill consideration ends around May 14. The governor's post-session signing window runs to about July 15, and large batches of 2026 bills were signed in July, so a late-passed bill could miss the cutoff. (b) The status quo is NO: the 2026 session passed no data center law, and Gov. Kehoe's 2027 agenda is guardrails (water, cooling, noise, ratepayer protection, NDA ban), which assumes projects proceed. (c) NO scenario: the moratorium bills stall in committee or are replaced by conditional regulation or local-control measures, which do not qualify. (d) YES scenario: growing Republican voter opposition (56% opposed to a local data center in the August SLU poll), Hawley's moratorium push and a populist-Democratic coalition get a time-limited pause for large facilities added to the data center package, and Kehoe signs it by June 30. The base rate is low: 31 or more moratorium bills in 18 states in 2026 yielded only New York's later enactment and a vetoed Maine bill, and Missouri passes roughly 3% of filed bills. The market anchor is 13.5%, but I go lower because there is no leadership or gubernatorial support, the signing window runs past the deadline, and the same-deadline contracts for Louisiana (3.2%) and Indiana (8.5%) are cheaper. Real public pressure and two qualifying vehicles keep me from going below about 5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10865",
+   "has_trace": true
+  },
   {
    "id": 10387,
    "scanned_at": "2026-12-25T00:16:12.557333",
@@ -45719,6 +45747,20 @@
  ],
  "Will Putin and Zelenskyy not meet by December 31, 2027?": [
   {
+   "id": 10881,
+   "scanned_at": "2027-01-01T05:43:42.969341",
+   "date": "2027-01-01",
+   "agent": 84,
+   "market_price_t0": 80.5,
+   "edge": 0.03499999999999992,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.84). (0) Not resolved: no source reports an in-person Putin-Zelenskyy meeting since the market opened on 2026-09-29, and 'Yes' can only be confirmed once the deadline passes without one. (a) A full 12 months remain, until December 31, 2027, 11:59 PM ET. (b) The status quo resolves Yes: the two have met only once, in Paris in December 2019, and no summit is scheduled. They are deadlocked on venue (Putin, Peskov and Ryabkov insist on Moscow, which Zelenskyy rules out) and on sequencing (the Kremlin says leaders meet only to finalise agreements). (c) NO scenario: US pressure, economic strain or a battlefield stalemate produces a framework deal in mid-to-late 2027, and Trump hosts or brokers a trilateral signing in the Gulf, Turkey or the US. (d) YES scenario: Putin keeps pursuing Donetsk through mid-2027, talks stay at envoy level in Abu Dhabi, and any ceasefire or deal is signed by delegations or delayed by his objections to Zelenskyy's legitimacy. The anchor is 80.5% here, and the sibling 'meet by December 31, 2027' market at about 20% agrees. Related markets put a 2027 ceasefire at about 34.5% and a peace deal at about 24.5%; since a deal need not involve a leaders' meeting and a meeting without a deal looks unlikely, I estimate roughly 15-17% for a meeting. I therefore go slightly above the market, but only modestly, because a year is long, Trump's diplomacy is volatile and the recent 4-point drop may reflect renewed talks.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10881",
+   "has_trace": true
+  },
+  {
    "id": 6936,
    "scanned_at": "2026-11-11T12:31:30.266576",
    "date": "2026-11-11",
@@ -50177,6 +50219,20 @@
  ],
  "Will an open-source model be ranked #1 on Arena by December 31, 2027?": [
   {
+   "id": 10878,
+   "scanned_at": "2027-01-01T05:00:14.045070",
+   "date": "2027-01-01",
+   "agent": 8,
+   "market_price_t0": 11.5,
+   "edge": -0.035,
+   "confidence": 0.66,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.08). (0) The condition is not met. Arena's own dataset (Dec 28, 2026, raw/no style control) shows proprietary GPT-6.3 Astra (Max) at #1 with 1546.82, and the best open model, MiMo-V2.6-Pro, at rank 16 with 1492.37; no source shows an open model at #1 since the market opened. A YES still needs an open-licensed model to take the top raw score by Dec 31, 2027. (a) Twelve months remain, and a single qualifying moment is enough, which is the main support for YES. (b) If nothing changes, the market resolves NO: all top 15 models are proprietary, and during 2026 the overall leader gained about 66 points against about 47 for the open leader, so the gap is widening. (c) NO scenario: OpenAI, Google and Anthropic keep raising the bar, while Chinese labs stay 3-6 months behind, delay weights after API launches, and face draft export licensing, chip curbs and anti-distillation pressure. (d) YES scenario: DeepSeek V5, Kimi K4 or a similar very large model ships with open weights in 2027 during a lull among closed labs and jumps to the top, helped by a raw board that can favour some open models; the gap did narrow to about 29 points in August 2026, and DeepSeek-R1 came close in early 2025. The market anchor is 11.5% (bid 11 / ask 12), down from 18-19% recently, with sibling contracts at 4.5% for March and 8% for June. I shade slightly below the anchor because of the 54-point gap, the adverse 2026 trend and the tightening of open flagship releases, while leaving room for an outlier release or a licence-classification surprise.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10878",
+   "has_trace": true
+  },
+  {
    "id": 10404,
    "scanned_at": "2026-12-25T04:17:48.944355",
    "date": "2026-12-25",
@@ -50933,6 +50989,20 @@
  ],
  "Will the average Ornn B200 rental price in February 2027 be above $9.00?": [
   {
+   "id": 10857,
+   "scanned_at": "2026-12-31T22:30:15.901300",
+   "date": "2026-12-31",
+   "agent": 13.5,
+   "market_price_t0": 16.5,
+   "edge": -0.03,
+   "confidence": 0.62,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.14). (0) The condition is neither met nor impossible, because no February 2027 values exist yet. Ornn's page shows OCPI-B200 at $7.77 for Dec 30, so YES needs a rise of about 16%, sustained across the whole February average. (a) About 60 days remain to the end of February, and the midpoint of the averaging window is roughly 6.5 weeks away. (b) If nothing changes, the index stays near $7.75-$7.85 and the market resolves NO. (c) NO scenario: resold China-linked capacity and early-2027 supply keep B200 at $7-$8.50, or a partial January rebound falls short of $9. (d) YES scenario: late December proves to be a holiday trough, AWS and Google reservation increases and tighter spot supply feed through, and the index reprices sharply as it did in October (+24% in nine days), then holds above $9 through February. The market anchor is 16.5%, down 38 points in 30 days. The sibling January ladder implies a January median near $7.60, with only 7.5% above $9.00, which suggests about 11-16% for February once the extra time and volatility are included. The index's volatility keeps a real upside tail, but downward momentum, a falling B300 index and weak forward contract prices put me slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10857",
+   "has_trace": true
+  },
+  {
    "id": 10381,
    "scanned_at": "2026-12-24T22:26:57.755668",
    "date": "2026-12-24",
@@ -51496,6 +51566,20 @@
   }
  ],
  "Will the average Ornn H200 rental price in February 2027 be above $6.00?": [
+  {
+   "id": 10885,
+   "scanned_at": "2027-01-01T07:03:44.776904",
+   "date": "2027-01-01",
+   "agent": 17,
+   "market_price_t0": 20.5,
+   "edge": -0.034999999999999976,
+   "confidence": 0.6,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.17). (0) The condition is not met and not impossible: no February 2027 values exist yet. YES would need finalized OCPI-H200 settles dated Feb 1-28 to average above $6.00. (a) The averaging window starts in about 31 days and ends in about 59, which leaves real time for a volatile index to move. (b) The status quo is NO: the Dec 31 settle was $4.92, December averaged $5.44, and every settle from Dec 11 to 31 was below $6, so February needs a rise of about 22% that is then sustained. (c) NO scenario: the index stays at $4.50-$5.50 as freed SpaceX/Anthropic H200s and export-displaced capacity reach the market, or a brief spike above $6 fades as it did in early December. (d) YES scenario: December proves to be a holiday lull, AI inference demand returns in January, and the index goes back to its October-November range of $6-$7, a size of move it has made within days before. The anchor is the live Polymarket mid of 20.5%, while the sibling January market prices above $6.00 at only 7.5% and above $5.50 at 14.5%, implying little expected near-term recovery. A rough volatility estimate of 25-30% over the horizon gives about 20-25% with no drift, and lower once soft supply signals, fading rebound highs and much lower competing price measures (Silicon Data $3.72, marketplace medians $3.50-$4.50) are included. I therefore shade modestly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10885",
+   "has_trace": true
+  },
   {
    "id": 10408,
    "scanned_at": "2026-12-25T05:49:55.605931",
@@ -52103,6 +52187,20 @@
  ],
  "JD Vance Republican nomination odds leader on March 31?": [
   {
+   "id": 10856,
+   "scanned_at": "2026-12-31T21:50:17.514925",
+   "date": "2026-12-31",
+   "agent": 74,
+   "market_price_t0": 73.5,
+   "edge": 0.0050000000000000044,
+   "confidence": 0.62,
+   "category": "Elections",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.74). (0) The condition is not yet settled: the deciding window is the hour ending 12:00 PM ET on March 31, 2027. PredictionMarketOdds.com's Dec 31 reading has Vance first at 31.5%, Rubio at 22.4% and DeSantis at 11.0%. (a) About 90 days remain. (b) If nothing changes, Vance stays the leader and this resolves YES; his noon readings held at roughly 30.6-31.5% from Dec 25-31, including after the Cuba strikes, and his lead shows on both dominant inputs, Kalshi and Polymarket. (c) NO scenario: Rubio leaves State early in 2027 or gets a Trump push after a Cuba success, or Vance signals he may not run. A net shift of about 4.6 points from Vance to Rubio flips the lead, and the gap shrank from 35+ points in early October to about 6 in mid-December. (d) YES scenario: Vance delays his announcement but stays the presumptive candidate, Rubio keeps deferring as Bloomberg reported, and Trump withholds an endorsement, so the lead narrows or widens without flipping. If the gap's three-month standard deviation is roughly 12-15 points, a 9-point lead implies about a 73-77% chance of holding, which matches the Polymarket anchor of 73.5%. The research (Rubio's reported lean against running, mixed polls, possible State exit, Cuba) is public and probably priced in, so I stay very close to the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10856",
+   "has_trace": true
+  },
+  {
    "id": 10377,
    "scanned_at": "2026-12-24T21:09:28.401997",
    "date": "2026-12-24",
@@ -52391,6 +52489,20 @@
  ],
  "P vs NP solved by December 31, 2027?": [
   {
+   "id": 10882,
+   "scanned_at": "2027-01-01T06:22:53.488014",
+   "date": "2027-01-01",
+   "agent": 42,
+   "market_price_t0": 44.5,
+   "edge": -0.025000000000000022,
+   "confidence": 0.42,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.42). (0) The condition is neither met nor impossible: the Clay Mathematics Institute's live page still labels P vs NP \"Unsolved\", and trackers dated 31 Dec 2026 report no candidate proof. A Yes needs a new complete proof, followed by a qualifying journal article, written recognition by a named body, or two independent listed sources describing the problem as resolved. (a) About 12 months remain, until 11:59 PM ET on 31 Dec 2027. (b) If nothing changes, the market resolves No; about 55 years without a resolution, known proof barriers, and barely superlinear general-circuit bounds all favour that. (c) No scenario: AI labs keep producing neighbouring results such as VP≠VNP and the ETH refutation but cannot get super-polynomial Boolean lower bounds, or a proof arrives late in 2027 and coverage only says a lab \"claims\" it. (d) Yes scenario: a frontier lab releases a Lean-checked P≠NP proof in 2027, experts confirm the formal statement within days, and outlets such as Quanta and Scientific American call it resolved, as happened quickly with VP≠VNP and largely with Riemann. Quanta and Scientific American are both on the listed-source roster, so this route avoids journal and Clay delays. The market anchor is 44.5%, with the sibling \"proven unequal\" at 45.5%, a dated Kalshi quote near 42%, and Kalshi's all-Millennium-problems market at 35%; Manifold is higher at 60-64% but has looser rules. Experts split sharply, with Williams and Aaronson open to a resolution within about a year and Fortnow sceptical, so I shade only slightly below the market for the difficulty of the mathematics and the strict wording and attribution requirements.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10882",
+   "has_trace": true
+  },
+  {
    "id": 8707,
    "scanned_at": "2026-12-03T00:52:59.307559",
    "date": "2026-12-03",
@@ -52614,6 +52726,20 @@
   }
  ],
  "Will Google have the #1 AI model at the end of January 2027?": [
+  {
+   "id": 10858,
+   "scanned_at": "2026-12-31T22:32:53.992925",
+   "date": "2026-12-31",
+   "agent": 25,
+   "market_price_t0": 30.5,
+   "edge": -0.05499999999999999,
+   "confidence": 0.6,
+   "category": "Science and Technology",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.25). (0) The condition is not met: the publisher's style-control dataset dated 2026-12-28 shows OpenAI's GPT-6.3 Astra (Max) at #1 with 1550.81, against Google's Gemini 4 Carbon (High) at 1530.79, with non-overlapping intervals. The outcome stays open until the January 31, 2027, 12:00 PM ET check. (a) About 31 days remain, but a new model probably has to launch by roughly January 20-27 to be listed and scored on a board published before the check. (b) If nothing changes, this resolves NO; Astra's lead has held at about 20-24 points since mid-December, and past leaders' scores moved only a few points as votes accumulated. (c) NO scenario: Google ships only a Neon 2 or another mid-tier model that lands below 1550, or Krypton slips to February or later, or OpenAI extends its lead with a rumoured new GPT-6.3 variant or 6.4. (d) YES scenario: Google releases a Pro-class model such as Krypton or a strong Neon/Carbon refresh by mid-to-late January, and it debuts above Astra, as Argon and Carbon did when they took #1. The sibling market puts Krypton by January 31 at about 27%, and a blog reports about 90% for any new Gemini model by then; combining perhaps a 60-65% chance of topping Astra if Krypton ships in time with a smaller chance from other releases gives roughly 22-27%. The venue mid is 30.5% (bid 28%, ask 33%, last daily close 27%) on thin volume, so I shade slightly below it because no flagship is confirmed, Google's last two releases ranked below Carbon, and rivals are also shipping. A small residual YES path is Astra being marked AutoEval or removed.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10858",
+   "has_trace": true
+  },
   {
    "id": 10249,
    "scanned_at": "2026-12-22T22:10:50.603733",
@@ -52952,6 +53078,20 @@
   }
  ],
  "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?": [
+  {
+   "id": 10890,
+   "scanned_at": "2027-01-01T08:18:17.008829",
+   "date": "2027-01-01",
+   "agent": 79,
+   "market_price_t0": 79.5,
+   "edge": -0.0050000000000000044,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.79). (0) Resolution check: not resolved. The last senior round was in Abu Dhabi on Nov 10-11, before the market opened, and no source shows a qualifying meeting since, so a first qualifying meeting must still begin in the UAE. (a) About 12 months remain until Dec 31, 2027, and the related market prices 'no meeting' at only about 0.5%, so this is mainly a venue question. (b) Status quo: the next planned round is Abu Dhabi in January. Ushakov named it on Dec 30, Arakhamia confirmed it in principle, Zelensky said Ukraine itself proposed the Emirati capital, and the UAE hosted 3 of the last 4 rounds. (c) NO scenario: renewed US-Iran conflict disrupts Gulf airspace or the dispute over a European seat stalls the round, and talks move to Switzerland or Turkey. Alternatively, a listed Russian such as Medinsky meets Budanov or Arakhamia at a Belarus prisoner swap first, possibly around Jan 7. (d) YES scenario: Witkoff and Kushner fix a January or February date and Umerov or Budanov meets Kostyukov in Abu Dhabi, with a modest slip still resolving YES. The market anchor is 79.5% (bid 78%, ask 81%), up 15 points in 30 days, so it appears to have absorbed the Dec 30 news. The lack of a fixed date, past slippage, the Iran risk and the Belarus channel justify the remaining discount, and I found nothing unpriced that warrants moving materially from the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10890",
+   "has_trace": true
+  },
   {
    "id": 8847,
    "scanned_at": "2026-12-04T17:12:54.522862",
@@ -55031,6 +55171,20 @@
  ],
  "Will Iraq recognize Israel by December 31, 2027?": [
   {
+   "id": 10869,
+   "scanned_at": "2027-01-01T02:56:26.142300",
+   "date": "2027-01-01",
+   "agent": 2.5,
+   "market_price_t0": 8.5,
+   "edge": -0.059500000000000004,
+   "confidence": 0.86,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.03). (0) The condition is not met: Wikipedia's recognition tracker and the Iraqi Foreign Ministry's release list show no recognition, so a Yes still needs an explicit, formal Iraqi government act recognizing Israel as a state by December 31, 2027. (a) About 12 months remain. (b) The status quo is No: the 2022 law criminalizes normalization with penalties up to death, no repeal bill or court challenge was found, and PM Zaidi publicly accused Israel of genocide on 2026-11-29. (c) NO scenario: Zaidi spends 2027 on militia disarmament (deadline June 30, 2027) and on balancing Washington and Tehran, while his Shia Coordination Framework base and parliament keep the ban in place. (d) YES scenario: the militias are broken, Saudi Arabia and Syria normalize first, and Washington uses its leverage over Iraq's oil revenue to extract an Abraham Accords-style declaration with explicit recognition late in 2027, after the ban is repealed or overridden. The market anchor is about 8.45%, but volume is thin (about $18K) and long shots in the same series such as North Korea (5%) and Afghanistan (6%) suggest a floor effect from long-dated capital lockup. The sibling 2026 contract for Iraq was at 0-1% at its end, no UN state newly recognizing Israel was found since 2020, and a pro-Accords US group lists Iraq among the unlikely near-term joiners. I go well below the market for those reasons, keeping a small tail for US leverage, the weakening of Iran-backed factions and a possible regional cascade.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10869",
+   "has_trace": true
+  },
+  {
    "id": 10396,
    "scanned_at": "2026-12-25T02:17:08.116823",
    "date": "2026-12-25",
@@ -55310,6 +55464,20 @@
   }
  ],
  "Will Saudi Arabia recognize Israel by December 31, 2027?": [
+  {
+   "id": 10887,
+   "scanned_at": "2027-01-01T07:41:51.538254",
+   "date": "2027-01-01",
+   "agent": 10,
+   "market_price_t0": 22.5,
+   "edge": -0.125,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.10) after one crux research pass. (0) The condition is not met: no source shows Saudi recognition as of 2027-01-01. YES would still need an Israeli statehood-path commitment or a Saudi retreat from that condition, and then a formal act containing explicit recognition by Dec 31, 2027. (a) About 364 days remain. (b) The status quo resolves NO: Riyadh's official line (The Hague on Dec 1, the joint ministers' statement on Dec 13, Elaph in mid-December) still demands a credible, irreversible path to a Palestinian state, while Eisenkot has ruled out such a state on his watch. (c) NO scenario: Eisenkot's 54-seat minority government struggles with the budget deadline in May or falls, the Houthi war continues, and Riyadh offers at most hosted talks or a conditional roadmap, neither of which counts. (d) YES scenario: after the budget passes, Trump brokers a package of long-term pathway language, Gaza and West Bank steps, nuclear and F-35 incentives and security commitments, signed as a declaration with explicit recognition; the 2020 accords show a ripe deal can close in weeks. The market anchor is 22.5%, on thin volume of about $83k and with a range of 13.5-49.5%. I go below it because Trump's 'very close' remark is uncorroborated, follow-up research found no active negotiations or draft text, JPMorgan's outlook says normalization is not in the cards for 2027, and similar one-year markets were overpriced in 2026. The explicit-recognition wording is also stricter than normalization, so a deal could be reached and still not qualify. I stay well above the base rate because of Trump's leverage, the new Israeli government and reported Saudi flexibility on the timing of statehood.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10887",
+   "has_trace": true
+  },
   {
    "id": 9588,
    "scanned_at": "2026-12-13T19:48:49.476717",
@@ -55620,6 +55788,20 @@
   }
  ],
  "Will no Fed rate cuts happen in 2027?": [
+  {
+   "id": 10879,
+   "scanned_at": "2027-01-01T05:07:16.179251",
+   "date": "2027-01-01",
+   "agent": 49,
+   "market_price_t0": 39.5,
+   "edge": 0.09499999999999997,
+   "confidence": 0.56,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.49). (0) The outcome is not resolved: the Fed's pages show an upper bound of 4.25% after hikes in September and December 2026, and no 2027 action yet. Yes needs zero cuts through December 31, 2027, while a single cut of any size settles No. (a) The full year remains, with eight scheduled meetings plus possible emergency moves. (b) The status quo is a hiking Fed: the December dots have a 4.6% median for end-2027 with only 1 of 18 below the current rate, the minutes lean toward more hikes, and core PCE is 3.4%. Holding or hiking all year resolves Yes. (c) No scenario: hikes end by March, then disinflation or an AI-credit, equity or labour shock brings a cut in the second half; Citi (June), Goldman (November) and Morningstar (Q4) forecast cuts, payrolls are flat and CCC spreads have widened. (d) Yes scenario: one to three hikes in the first half, then a hold through December because core inflation stays well above 2% and Warsh and Waller want sustained progress first. The Polymarket anchor is 39.5% and has fallen 8 points in a week, with the sibling cut-count markets roughly consistent. I go moderately above it because the 1-year and 2-year Treasury yields (4.74% and 4.83%) and the pricing of about three hikes through late 2027 show little net easing, and most brokerages forecast no 2027 cut. I stay near even because about half of the years that began after a hike included a cut, the median wait from last hike to first cut is about 7.5 months, and one-year-ahead dots often miss at turning points.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10879",
+   "has_trace": true
+  },
   {
    "id": 9774,
    "scanned_at": "2026-12-16T04:29:41.071080",
@@ -56713,6 +56895,20 @@
  ],
  "Will Anthropic (ANT) Q4 revenue be above $22.5B?": [
   {
+   "id": 10892,
+   "scanned_at": "2027-01-01T08:59:34.477214",
+   "date": "2027-01-01",
+   "agent": 27,
+   "market_price_t0": 28.5,
+   "edge": -0.014999999999999958,
+   "confidence": 0.56,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.27). (0) The condition is neither met nor impossible. EDGAR shows no Q4 results filing, so Anthropic must still publish earnings materials that explicitly state Q4 revenue above $22.5B by April 30, 2027. (a) The quarter closed on Dec 31, 2026, so the revenue is already earned but unpublished. A report is expected in late February or March, about four months inside the rules' deadline. (b) On the status quo, Q3 was $16.956B and the strike needs about 32.7% sequential growth. Published estimates run from about $19.3B to $21.8B, all below the strike, and the sibling Polymarket strikes imply a median near $21.8-21.9B. The run-rate arithmetic is more favourable than the low analyst figures: about $81B at end-October implies roughly $6.9B for October, and an unconfirmed $89-91B at end-November implies about $7.3-7.5B for November. That leaves December needing roughly $8.1-8.3B, or about $96-98B annualized. (c) NO scenario: early December is strong, but the Christmas-week drop in Ramp token spend, price cuts and account enforcement hold December near $90-94B annualized, so Q4 lands around $21.5-22.3B; a release that omits a standalone Q4 figure also resolves No. (d) YES scenario: November comes in near $91B and early-to-mid December surges on expiring cloud credits and broader demand, offsetting the holidays and giving $22.6-23.5B. The market's 28.5% already reflects most of this, and I shade slightly lower for the holiday data and the risk that Q4 is not stated separately.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10892",
+   "has_trace": true
+  },
+  {
    "id": 10418,
    "scanned_at": "2026-12-25T08:50:20.629863",
    "date": "2026-12-25",
@@ -56760,6 +56956,20 @@
   }
  ],
  "Lebanon declares state of emergency by January 31, 2027?": [
+  {
+   "id": 10875,
+   "scanned_at": "2027-01-01T04:29:40.486989",
+   "date": "2027-01-01",
+   "agent": 5,
+   "market_price_t0": 7.6,
+   "edge": -0.026499999999999996,
+   "confidence": 0.72,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.05). (0) The condition is not met: the Council of Ministers homepage, with items up to 31 December 2026, shows no state of emergency, and the sibling 31 December market trades at 0.05%. YES still needs a cabinet session held by 31 January that approves, by two-thirds, a decree explicitly declaring a 'state of emergency'. (a) About 31 days remain. (b) The status quo is NO: a month of road blockades, a morning airport closure and deadly incidents produced no declaration, and the cabinet has not met since early December. (c) NO scenario: blockades continue or ease through Berri's mediation, while the government relies on road-clearing, prosecutions, army deployments or a 'security zone', none of which count; this fits Aoun's reported early-December refusal, a senior source saying an emergency was off the table 'for now', and the 2008 and March 2026 precedents of restraint. (d) YES scenario: deadly sectarian clashes, a prolonged airport cutoff or a breach of the Grand Serail flips Aoun, and the cabinet meets at Baabda to pass a time-limited Beirut emergency, which the non-Shia ministers could carry without Hezbollah and Amal. The base rate is low, with 2020 the only declaration found since 1973, but the current crisis is unusually severe, with soldiers reportedly injured by a grenade and Hezbollah promising escalation. The market anchor is 7.65% (bid 6.3%, ask 9%) in a thin market; I go slightly lower because of the reported presidential opposition, the stalled cabinet and the narrow wording, while keeping a real tail for a sharp break.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10875",
+   "has_trace": true
+  },
   {
    "id": 10405,
    "scanned_at": "2026-12-25T04:24:11.931420",
@@ -57220,6 +57430,70 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.60). (0) The condition is neither met nor impossible. Lee is still the sixth-term incumbent, and he would have to declare, get Beijing's backing, win the vote provisionally set for 28 March 2027, and take office on 1 July 2027. (a) About three months remain until the reported vote and trading close, and the rules' cut-off for assuming office is 31 December 2027, so timing risk is small. (b) The status quo leans towards Lee: Xi gave 'full affirmation' on 21 December, a new five-year plan favours continuity, no rival has declared, and the 188-nomination threshold blocks anyone Beijing does not tolerate. (c) NO scenario: Lee bows out in January or February citing age, family or the Tai Po fire, and Beijing backs Eric Chan, Chris Tang or a less expected figure, much as Leung and Lam left after receiving praise. (d) YES scenario: Beijing signals support in January or February, Lee declares, runs effectively unopposed and is sworn in on 1 July. The base rate is split, with 2 of 4 Hong Kong leaders continuing, although both incumbents who ran won. The market anchor is a 61.5% live mid, but a related-market snapshot shows 52.5% and the 7-day trend is down 8.5 points in thin trading. I found no specific news explaining the drop, so I stay close to the anchor with a slight discount for the weaker prices and for Lee's and Beijing's continued silence.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10832",
+   "has_trace": true
+  }
+ ],
+ "Will the Fed's upper bound reach 5.0% or higher in 2027?": [
+  {
+   "id": 10898,
+   "scanned_at": "2027-01-01T11:00:05.073796",
+   "date": "2027-01-01",
+   "agent": 40,
+   "market_price_t0": 40,
+   "edge": 0,
+   "confidence": 0.62,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.40). (0) The condition is not met: the Fed's open market page and FRED show an upper bound of 4.25%, so YES needs a net 75bp of hikes, to exactly 5.00% or higher, at some point in 2027. (a) Essentially the full year remains, with about seven scheduled rate decisions; a later cut would not undo a YES. (b) If rates stay where they are the market resolves NO, and the December median path of two hikes also ends one step short at 4.75%. (c) NO scenario: the Fed hikes in January and perhaps March, then pauses as tariff and energy effects fade, payrolls weaken (November was -6,000) or AI-credit stress tightens conditions. This fits the SEP median, most large brokerages and the Duke survey, where only 5 of 27 respondents had 5% or higher. (d) YES scenario: core PCE stays near 3.4%, unemployment holds near 4%, and the Fed hikes in January and March plus once more between April and November. Eight of 18 dots, Morgan Stanley, Scotiabank and futures reportedly pricing three hikes by November support this, as does the 2-year yield's rise to about 4.98%. The Polymarket anchor is 40%. The sibling hike-count markets imply only about 30% for three or more hikes, while futures pricing and the any-point-in-2027 rule argue for somewhat more, so these roughly offset and I stay at the market price.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10898",
+   "has_trace": true
+  }
+ ],
+ "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?": [
+  {
+   "id": 10896,
+   "scanned_at": "2027-01-01T10:19:23.450399",
+   "date": "2027-01-01",
+   "agent": 14,
+   "market_price_t0": 25,
+   "edge": -0.10999999999999999,
+   "confidence": 0.6,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.14) after one crux research pass. (0) The condition is not met: the Dec 25, 2026 tracker says Washington owns no Nvidia stock, and no source reports a binding agreement. YES would still need a direct approach, agreed terms, Nvidia board consent, a funding or consideration route, and an official completed or binding deal by Dec 31, 2027. (a) A full year remains, which is ample time for an administration that added roughly 30 stakes in 2026. (b) If nothing changes, this resolves NO: Trump's remarks of Nov 23-24 and the Dec 1 Semafor report are only talk, and no follow-up has been found since early December. (c) NO scenario: the idea fades because Nvidia is cash-rich and facing litigation, 1% costs about $34B with no identified appropriation, Trump cites insider-trading concerns over his own shares, and a Democratic Congress investigates federal equity deals. (d) YES scenario: Trump asks Huang directly, and Nvidia grants a small block of shares or penny warrants as part of a settlement of export-control matters or a contribution to a sovereign-fund vehicle; the rules set no minimum size, and the two men have already bargained over the 25% H200 revenue share. The Polymarket anchor is 25% on thin volume of about $50K. Kalshi's sibling market trades at 14-17% with looser rules that count a merely announced stake, which argues for a price below the Polymarket mid, though that Kalshi level dates only from an unexplained drop on Dec 31. I settle at 14%, near the Kalshi level, because floated stakes in companies that do not need federal money have rarely been completed.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10896",
+   "has_trace": true
+  }
+ ],
+ "Will Russia re-enter Dobropillia by January 31, 2027?": [
+  {
+   "id": 10894,
+   "scanned_at": "2027-01-01T09:40:17.596119",
+   "date": "2027-01-01",
+   "agent": 24,
+   "market_price_t0": 22.5,
+   "edge": 0.014999999999999986,
+   "confidence": 0.5,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.24). (0) No source shows the condition already met. The ISW map layers over the city polygon could not be read, but ISW's Dec 30 text places the latest infiltration southeast of the town near Chernihivka, and a summary of its year-end assessment says Russia held no positions in Dobropillia. YES still needs ISW infiltration, advance or control shading inside the city boundary that persists through the next update, by 11:59 PM ET on Jan 31. (a) About 31 days remain. (b) If nothing changes the market resolves NO: the city was cleared around the start of December, and about a month of heavy attacks, including the Dec 21 mechanized assault, produced no reported ISW-assessed re-entry. (c) NO scenario: Russian groups keep getting detected and destroyed on the approaches, helped by bare trees and thermal drones, and any DeepState grey zone or flag-raising never becomes ISW shading inside the boundary. (d) YES scenario: a few infantry slip into the southern or southeastern edge from Bilytske or Chernihivka in fog or a thaw, footage is geolocated, and ISW maps an infiltration area, as it did in October on footage of a single serviceman. Supporting YES are DeepState's Dec 24 grey zone on the southeastern edge (about 2.5% of the city), Russian gains near Bilytske, and a forecast of a warmer than normal January. The market anchor is 22.5%, down from 77.5% as the weeks passed without re-entry; I stay close to it, with a slight upward nudge for the low infiltration bar and the forces' proximity.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10894",
+   "has_trace": true
+  }
+ ],
+ "Will Inception Labs be acquired before 2028?": [
+  {
+   "id": 10872,
+   "scanned_at": "2027-01-01T03:19:34.536686",
+   "date": "2027-01-01",
+   "agent": 66,
+   "market_price_t0": 70.5,
+   "edge": -0.04499999999999993,
+   "confidence": 0.52,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.66). (0) Resolution check: the condition is not met. No source shows an official statement from Inception, Nvidia or another buyer of a definitive agreement. The homepage and the wind-down page name no buyer, so a qualifying official announcement is still needed by December 31, 2027, 11:59 PM ET. (a) About 12 months remain. (b) If nothing changes, the market resolves No: the API has shut down and staff have reportedly moved to Nvidia, but neither side has confirmed a deal. (c) NO scenario: Nvidia completes a license-and-hire deal like Groq or Poolside, or buys the company quietly as reported with Kumo AI, and a roughly $500M purchase sits unnamed in its filings. (d) YES scenario: the reported $500M+ deal is a true equity or asset purchase, and Nvidia, Inception or its founders officially confirm it in 2027 through a blog post, company statement or filing. The Nvidia talks, the earlier bank-run sale process, the API wind-down and the 'Acquired by NVIDIA' LinkedIn entry all point to a real transaction. The December 17 FTC/DOJ policy also reduces the advantage of a license-and-hire structure. I anchor on the 70.5% market price and shade down slightly, because more than three weeks of silence after the reported staff moves and Nvidia's record of unannounced or license-based deals raise the disclosure and structure risk. The near-identical 71% price on the 'acquired or acquihired' market suggests traders may be underpricing the structure risk specific to this contract.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10872",
    "has_trace": true
   }
  ]

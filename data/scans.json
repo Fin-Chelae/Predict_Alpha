@@ -24370,7 +24370,7 @@
   }
  ],
  "_meta": {
-  "last_sync": "2027-01-01T21:41:13.625Z",
+  "last_sync": "2027-01-02T10:21:10.949Z",
   "source": "traces-api"
  },
  "Will Christine Fréchette be the next Premier of Quebec following the 2026 Quebec general election?": [
@@ -29113,6 +29113,20 @@
  ],
  "Anthropic lab leak by June 30, 2027?": [
   {
+   "id": 10952,
+   "scanned_at": "2027-01-02T03:02:21.512319",
+   "date": "2027-01-02",
+   "agent": 2.5,
+   "market_price_t0": 6.5,
+   "edge": -0.04,
+   "confidence": 0.9,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.03). (0) Resolution check: no source shows a confirmed pathogen escape from an Anthropic-operated lab; the sibling December 31, 2026 market with identical rules resolved No, and the only contrary item is an uncorroborated X post from September whose replies read as jokes. A Yes still needs a qualifying pathogen to physically leave the facility and a consensus of credible reporting to confirm it by June 30, 2027. (a) About 180 days remain. (b) The status quo is No, which requires nothing to happen. (c) NO scenario: the lab continues BSL-1/BSL-2 work with standard lab strains, any spill is minor and handled internally, and nothing reaches credible reporting. (d) YES scenario: a modified microbe or phage gets out as the lab expands while its safety programme is still being built (the EHS posting says the Institutional Biosafety Committee is not yet set up), and a whistleblower or regulator confirms it in major outlets. The base rate is extremely low: reviews count roughly one or fewer documented escapes per year across all labs worldwide, mostly involving dangerous agents in higher-risk settings, while Anthropic says it handles no human-infecting pathogens. The market anchor is 6.5% (bid 6%, ask 7%), but I go well below it because low-priced novelty markets with long lockups tend to carry a longshot premium, as the related Anthropic bankruptcy market at 5.5% also suggests, and the research found no incident or precursor that would justify the price. The small residual covers the loose wording ('pathogen' not limited to human pathogens), undisclosed incidents and resolution error.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10952",
+   "has_trace": true
+  },
+  {
    "id": 10468,
    "scanned_at": "2026-12-26T02:22:09.311087",
    "date": "2026-12-26",
@@ -33718,6 +33732,20 @@
   }
  ],
  "Will Texas enact a data center moratorium by December 31, 2027?": [
+  {
+   "id": 10961,
+   "scanned_at": "2027-01-02T05:07:03.187548",
+   "date": "2027-01-02",
+   "agent": 8.5,
+   "market_price_t0": 17.5,
+   "edge": -0.08999999999999998,
+   "confidence": 0.69,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) The condition is not met: Texas Legislature Online shows SB 296 and HB 1273, the only bills captioned as imposing a moratorium, as merely filed. A YES still needs passage by both chambers and enactment by December 31, 2027. (a) About 12 months remain, but the regular session runs only January 12 to May 31, and any later route needs a special session called by the governor. (b) The status quo is NO, and an executive permit freeze by Gov.-elect Hinojosa would not count. (c) NO scenario: the 19-12 Republican Senate passes tax-exemption repeal (Huffman's SB 293, 23 senators behind it) and conditional water, grid and cost rules (Perry's bill, 16 co-authors), while Hinojosa relies on an executive pause; none of that qualifies. (d) YES scenario: Hinojosa uses her freeze, veto and special-session power to get a time-limited statutory pause on large loads into a broader package, with at least four to six Republican senators joining a united Democratic caucus. Public concern and some rural GOP sympathy make that possible, but no Republican senator is reported as endorsing it, Democrats are split, and no state was found to have enacted such a statute as of late 2026. The market anchor is 17.5%, with the June 30 sibling at 5%, which implies most of the value sits in a special session nobody has announced. I go well below the market because of the Senate barrier, the strict exclusion of conditional or executive measures, and momentum toward non-qualifying alternatives, while leaving some room for a negotiated pause.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10961",
+   "has_trace": true
+  },
   {
    "id": 10474,
    "scanned_at": "2026-12-26T04:22:24.198137",
@@ -38814,6 +38842,20 @@
   }
  ],
  "Will the Iranian regime fall by June 30, 2027?": [
+  {
+   "id": 10946,
+   "scanned_at": "2027-01-02T01:01:57.333966",
+   "date": "2027-01-02",
+   "agent": 9,
+   "market_price_t0": 13.5,
+   "edge": -0.04500000000000001,
+   "confidence": 0.66,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.09). (0) The condition is not met: the CNN live blog and other January 2, 2027 reporting show the Islamic Republic still governing, with the Supreme National Security Council functioning and no provisional government or rival authority. Yes would still need a break in the system itself, recognised by a broad consensus of reporting, by June 30, 2027. (a) About 179 days remain. (b) If nothing changes the outcome is No, and even Mojtaba Khamenei's death or an IRGC-led reshuffle would count as succession or an internal shift rather than regime fall. (c) NO scenario: the strikes last days to weeks, a successor or interim council takes over as in March 2026, security forces contain the January 8-9 anniversary and economic protests, and the system limps on. (d) YES scenario: Mojtaba and IRGC chief Vahidi are both lost, the blockade-driven fiscal crisis leaves security forces unpaid, mass protests return, and units defect or a military or transitional authority openly replaces the clerical system. The market anchor is 13.5%, up 6 points in a week on the strikes, with sibling markets at about 10% for March 31 and 22.5% for before 2028. I go somewhat lower because the regime already survived the killing of Ali Khamenei, a full war and the largest uprising since 1979, no defections or ground force are reported, revolutionary regimes historically fail at only about 3% a year, and the strict rules exclude the most likely forms of upheaval. I stay well above the base rate because of simultaneous leadership targeting, 91% inflation, a collapsing rial and the information blackout.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10946",
+   "has_trace": true
+  },
   {
    "id": 10535,
    "scanned_at": "2026-12-27T03:33:45.077072",
@@ -44751,6 +44793,20 @@
  ],
  "Will David Lisnard win the 2027 French presidential election?": [
   {
+   "id": 10965,
+   "scanned_at": "2027-01-02T06:03:08.355825",
+   "date": "2027-01-02",
+   "agent": 27,
+   "market_price_t0": 28.2,
+   "edge": -0.012499999999999956,
+   "confidence": 0.6,
+   "category": "Other",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.27). (0) The condition is neither met nor impossible: no vote has occurred, and Lisnard would have to reach the top two on 11 April 2027 and win the 25 April runoff (or win outright in round one). (a) About 99 days remain to the first round and 113 to the runoff; the rules allow for results up to 31 December 2027. (b) If nothing changes, he finishes third: mid-December polls average about 16% for him, against about 31% for Le Pen and 18% for Mélenchon, which resolves NO. (c) NO scenario: the weeks-old surge fades under attacks on his pension and social security plans, or Philippe, Attal, Retailleau and possibly Bertrand keep the centre-right split. He then misses the runoff as Pécresse did in 2022, or narrowly loses to Le Pen. (d) YES scenario: Retailleau withdraws in late January or early February, centre-right voters consolidate tactically, and Lisnard passes Mélenchon and wins a runoff that polls put between 47% and 53% for him. Ifop's line-up without Philippe, Attal or Retailleau already has him at 23%, ahead of Mélenchon. I estimate roughly a 45-50% chance of reaching the runoff, allowing for consolidation, and slightly better than even odds once there, since a Mélenchon opponent or a Le Pen ineligibility ruling would help him; that gives about 25-28%. The Polymarket price of 28.25% is liquid and already reflects the polls, the likely Retailleau rally and the Cour de cassation risk. One outside model is lower at 14-17%, so I shade only slightly below the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10965",
+   "has_trace": true
+  },
+  {
    "id": 10563,
    "scanned_at": "2026-12-27T15:53:52.026452",
    "date": "2026-12-27",
@@ -49339,6 +49395,20 @@
  ],
  "Will the Iranian regime fall by March 31, 2027?": [
   {
+   "id": 10955,
+   "scanned_at": "2027-01-02T03:20:30.021720",
+   "date": "2027-01-02",
+   "agent": 5.8,
+   "market_price_t0": 7.8,
+   "edge": -0.020499999999999997,
+   "confidence": 0.69,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.06). (0) The condition is neither met nor impossible. CNN, PBS and Wikipedia reads from Jan 1-2, 2027 show the Islamic Republic still governing and retaliating militarily; YES would still need a clear break in the system, recognised by a consensus of reporting, by March 31. (a) About 88 days remain. (b) If nothing changes, the market resolves NO: Khamenei's death or a further shift of power to the IRGC inside existing structures does not qualify, and the system already survived the 2026 war and the loss of its previous leader. (c) NO scenario: the strikes last days to weeks, an Article 111 interim council or a new Supreme Leader takes over if Mojtaba is dead, and the security forces contain the January anniversary protests and the economic strain. (d) YES scenario: the loss of both Khamenei and Vahidi produces a contested succession just as pre-blockade oil receipts end around mid-January, a nationwide uprising follows, and part of the IRGC or army defects or openly discards clerical rule. The market anchor is about 7.9%, up 4.2 points in a week, so the strikes appear at least partly priced in. I shade slightly below it because early-2026 wartime collapse odds faded sharply, an Israeli official says regime change is not the aim, US intelligence reportedly saw no major cracks, and no defections or rival government have been reported. I stay well above the historical quarterly base rate because of the possible decapitation, the blockade and the fiscal crunch.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10955",
+   "has_trace": true
+  },
+  {
    "id": 8949,
    "scanned_at": "2026-12-05T23:10:32.603285",
    "date": "2026-12-05",
@@ -51565,6 +51635,20 @@
  ],
  "Will the average Ornn H200 rental price in January 2027 be above $6.00?": [
   {
+   "id": 10978,
+   "scanned_at": "2027-01-02T09:54:06.750309",
+   "date": "2027-01-02",
+   "agent": 5,
+   "market_price_t0": 7.5,
+   "edge": -0.024999999999999994,
+   "confidence": 0.77,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.05). (0) The market is not resolved: only the Jan 1 value ($4.79) is published on Ornn's page. For YES, Jan 2-31 would have to average about $6.05, roughly 26% above the latest settle. (a) About 30 daily settles remain before month-end, and trading closes Feb 1 (04:59 UTC). (b) The status quo is clearly NO: settles have averaged about $4.81 over the past two weeks, none has reached $6.00 since Dec 10, and even an immediate jump to exactly $6.00 held all month would average only about $5.96. (c) NO scenario: the index stays in its recent $4.46-$5.21 range or recovers moderately to $5-$5.75, consistent with sibling February and March markets implying about $4.90-$4.97, B200 at a three-month low, and reports of H200 supply quoted near $5. (d) YES scenario: a sharp repricing in the first week to $6.25 or more that then holds, similar to the Oct 31-Nov 3 jump of 30%, possibly driven by a change in transaction mix in this volatile, unsmoothed index. No 31-day window in the three-month public history averaged 25% above its starting settle, though that sample is small. The market anchor is 7.5% (bid 7%, ask 8%). I go slightly lower because a rough volatility estimate for the monthly average gives about 2-6%, no January catalyst was found, and each day near $4.80 raises the required average for the rest of the month.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10978",
+   "has_trace": true
+  },
+  {
    "id": 10477,
    "scanned_at": "2026-12-26T05:09:40.305471",
    "date": "2026-12-26",
@@ -51780,6 +51864,20 @@
   }
  ],
  "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?": [
+  {
+   "id": 10940,
+   "scanned_at": "2027-01-01T23:24:48.189895",
+   "date": "2027-01-01",
+   "agent": 89,
+   "market_price_t0": 86.7,
+   "edge": 0.02300000000000002,
+   "confidence": 0.74,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.89). (0) The condition is not yet met: no General Secretary election or announcement has occurred since the market opened. Xinhua still gives Xi the title as of 1 January 2027, but that reflects his 2022 election, so the 21st Congress and its First Plenum must still elect him and the result must be announced. (a) About 12 months remain until 31 December 2027; the congress is officially set for the second half of 2027, and recent congresses met in October, which leaves weeks of margin. (b) If nothing changes, Xi is re-elected: he is publicly active, controls delegate selection, has no designated successor, and Asia Society, Brookings, MERICS, Foreign Policy and Reuters all expect him to stay. (c) NO scenario: Xi dies or is incapacitated (roughly 2-3% over the year), the congress slips, or he revives the party chairmanship and the General Secretary post is abolished or handed to a loyalist such as Li Qiang. (d) YES scenario: the congress meets around October 2027, the First Plenum re-elects Xi the day after it closes, and Xinhua announces it. The market anchor is 86.7%, down about 6 points in 30 days, with Li Qiang at 10.6%, which may reflect the title-split scenario. I found no official proposal or credible report supporting that route, and similar chairmanship speculation before 2022 came to nothing, so I go modestly above the market while respecting that the Li Qiang price could carry information the research missed.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10940",
+   "has_trace": true
+  },
   {
    "id": 8410,
    "scanned_at": "2026-11-29T09:23:44.962008",
@@ -53014,6 +53112,20 @@
   }
  ],
  "US recession by end of 2027?": [
+  {
+   "id": 10948,
+   "scanned_at": "2027-01-02T01:44:04.359494",
+   "date": "2027-01-02",
+   "agent": 22.5,
+   "market_price_t0": 26.5,
+   "edge": -0.04000000000000001,
+   "confidence": 0.6,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.23). (0) Neither condition is met: BEA/FRED show every quarter from Q2 2025 to Q3 2026 positive (latest +4.3%), and the NBER page still lists February 2020 as the latest peak. Yes still needs two consecutive negative quarters within Q4 2026-Q4 2027, or an NBER announcement before the Q4 2027 advance release. (a) About 12 months remain to the close, or roughly 13 to that release in about late January 2028. (b) The status quo is No: jobless claims are near 188k, unemployment is 4.0%, the real-time Sahm reading is about zero, and Q3 private domestic final sales grew 5.5%. (c) No scenario: growth slows to 1-2.5% in 2027, or there is one trade-distorted negative quarter, or a downturn starts in the second half of 2027, too late for two negative prints or an NBER call (typical lag 4-12 months). (d) Yes scenario: an AI-capex and equity unwind, Fed hikes with a 5.2% 10-year yield, and an Iran oil shock push Q1-Q2 or Q2-Q3 2027 negative; a faster path opens if the record November goods deficit turns Q4 2026 negative, since GDPNow was only 0.8% before that data. The anchor is Polymarket at 26.5%, with Kalshi's related 2027 contract at 26%; forecasters mostly cluster at 15-27%, and the SPF puts single-quarter negative odds at about 17-23% for 2027. I shade slightly below the market because these criteria are narrower than most recession surveys and late-2027 downturns may not qualify, but the real macro risks and the fact that advance prints count keep the discount small.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10948",
+   "has_trace": true
+  },
   {
    "id": 10809,
    "scanned_at": "2026-12-31T04:51:00.486574",
@@ -54403,6 +54515,20 @@
  ],
  "Iran full airspace closure by January 31, 2027?": [
   {
+   "id": 10937,
+   "scanned_at": "2027-01-01T22:33:59.723398",
+   "date": "2027-01-01",
+   "agent": 61,
+   "market_price_t0": 60.5,
+   "edge": 0.0050000000000000044,
+   "confidence": 0.56,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.61). (0) No source shows a qualifying closure as of January 1, 2027. The December 13 three-hour permit-only restriction has not resolved the market, and flights were still operating on December 30, so Iran would still have to issue a new FIR-wide suspension. (a) About 30 days remain, until 11:59 PM ET on January 31. (b) If nothing changes, the airspace stays open with localized restrictions and the market resolves No. (c) NO scenario: Trump delays, chooses limited coastal strikes, or the Tehran, Qatar and Oman diplomacy holds. Iran could also close only part of its airspace, as it did in the summer, when nine straight nights of US strikes reportedly produced no general closure. (d) YES scenario: a joint US-Israeli campaign hits central Iran or Tehran and the CAO shuts the whole FIR, as on February 28, 2026 and June 13, 2025, or an acute scare prompts a brief precautionary closure like January 14, 2026. The anchor is Polymarket at 60.5%, with the January 15 contract at 54.5%. The related market giving only 18.5% to the Israel-Iran ceasefire lasting through January 31 implies high odds of Israeli involvement, which makes a full closure more likely than in the US-only summer strikes. The reported strike decision, UK staff withdrawal and unexplained Mashhad explosions support the sharp repricing, but the summer precedent and unconfirmed sourcing argue against going much above the market.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10937",
+   "has_trace": true
+  },
+  {
    "id": 10455,
    "scanned_at": "2026-12-25T22:10:33.109421",
    "date": "2026-12-25",
@@ -54564,6 +54690,20 @@
   }
  ],
  "Will Oracle (ORCL) get a credit rating downgrade before 2028?": [
+  {
+   "id": 10942,
+   "scanned_at": "2027-01-02T00:12:20.863052",
+   "date": "2027-01-02",
+   "agent": 67,
+   "market_price_t0": 73.5,
+   "edge": -0.06499999999999995,
+   "confidence": 0.56,
+   "category": "Economics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.67). (0) The condition is not met. S&P's cut to BBB- on 2026-07-09 predates the market, and no source shows a cut by any agency since the 2026-11-25 open. A Yes still needs S&P, Moody's or Fitch to publish an issuer-level cut by 2027-12-31. (a) About 12 months remain, covering roughly four earnings reports and the FY28 capex guidance around June 2027. (b) The status quo is No: S&P BBB- stable, Moody's Baa2 negative and Fitch BBB stable, with Moody's and Fitch both affirming on 2026-11-02. (c) NO scenario: second-half FY27 cash burn shrinks to about -$5B as guided, equity raises and customer prepayments hold, OpenAI completes a raise or IPO, and Moody's keeps its negative outlook or returns to stable because its leverage test matures only in FY28 or later. (d) YES scenario: FY28 capex or funding needs rise, or OpenAI falls short, and Moody's cuts to Baa3, which still leaves Oracle investment grade; Fitch moving to BBB- or S&P breaching its 4.5x trigger are secondary routes. I put Moody's at roughly 40-45%, with Fitch and S&P each around 20-25% and strongly correlated, which gives about 55-62% combined. The market anchor is 73.5%, supported by CDS near 355bp, a 20% price on a cut to junk by June 2027, and -$24.4B of free cash flow last quarter. I shade modestly below the market because of the recent affirmations, two stable outlooks, completed equity funding, and cash burn tracking better than S&P's July forecast.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10942",
+   "has_trace": true
+  },
   {
    "id": 9204,
    "scanned_at": "2026-12-09T01:33:06.959987",
@@ -54961,6 +55101,20 @@
  ],
  "Will the average Ornn H100 rental price in February 2027 be above $2.80?": [
   {
+   "id": 10976,
+   "scanned_at": "2027-01-02T09:05:43.589925",
+   "date": "2027-01-02",
+   "agent": 30.5,
+   "market_price_t0": 32.5,
+   "edge": -0.020000000000000018,
+   "confidence": 0.58,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.30). (0) The condition is neither met nor impossible: no February 2027 values exist yet, and Ornn's latest settle is $2.64 for January 1. A Yes needs the mean of February's finalized daily settles to round to at least $2.81. (a) The averaging window opens in about 30 days and closes in about 57, which leaves time for a sizeable move in an index that often moves 3% or more in a day. (b) If nothing changes the outcome is No: settles since mid-December average about $2.65-2.66, roughly $0.15 short, and only one settle since December 14 topped $2.80. (c) No scenario: loosening supply from re-let compute, stranded Southeast Asian clusters and cheaper B200 hours keeps H100 around $2.50-2.75, and brief rallies fade as they did after December 12, 21 and 30. (d) Yes scenario: December's drop proves to be a mix or year-end effect, and the index returns to its October-November range of $2.94-3.15, in line with Silicon Data's steady reading of about $3.16; October's step-up of roughly 12% within days shows this is feasible. The market anchor is 32.5%, and the sibling January market implies a median near $2.63 with about 20% above $2.80. Widening that distribution for an extra month, with slight mean reversion, gives roughly 28-34%, so I stay close to the market and shade slightly lower for the weak late-December level and failed rebounds.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10976",
+   "has_trace": true
+  },
+  {
    "id": 10262,
    "scanned_at": "2026-12-23T01:46:49.542456",
    "date": "2026-12-23",
@@ -55109,6 +55263,20 @@
  ],
  "Will Saudi Arabia join the Abraham Accords before 2028?": [
   {
+   "id": 10935,
+   "scanned_at": "2027-01-01T21:52:02.941637",
+   "date": "2027-01-01",
+   "agent": 13,
+   "market_price_t0": 22.5,
+   "edge": -0.095,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.13). (0) The condition is not met: sources through late December 2026 show no Saudi signing. A YES still needs a formal signature plus explicit Saudi and Israeli acknowledgment that it is Saudi Arabia joining the Abraham Accords, all by Dec 31, 2027 ET. (a) About 12 months remain. (b) The status quo is No: Riyadh still demands irreversible progress toward a Palestinian state (Dec 1 principles; Elaph's 'hasn't moved an inch' report of Dec 16; Kan on Dec 23), while Eisenkot and Lapid have ruled out a state for now. (c) NO scenario: the minority coalition spends the first half of the year on the budget deadline and the Gaza disarmament window, then either falls or offers too little, and Riyadh settles for hosted talks or informal cooperation, which do not count. (d) YES scenario: Eisenkot passes a two-year budget, Gaza improves, and a long-dated statehood formula is packaged with the held nuclear notes, F-35 contracts and a US defense commitment, leading to a signing in late 2027. The market anchor is 22.5%, and the new Israeli government and Trump's pressure justify more than a minimal chance. I go below it because JPMorganChase expects no deal in 2027, McGurk points to 2028, INSS doubts the change of government will produce an agreement, earlier Saudi normalization deadlines all passed without a deal, and the dual-acknowledgment wording is strict, since Riyadh could prefer a different label even if it normalized.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10935",
+   "has_trace": true
+  },
+  {
    "id": 9483,
    "scanned_at": "2026-12-12T13:04:44.723183",
    "date": "2026-12-12",
@@ -55170,6 +55338,20 @@
   }
  ],
  "OpenAI's Broadcom chip serves a public model before 2028?": [
+  {
+   "id": 10951,
+   "scanned_at": "2027-01-02T02:29:56.155084",
+   "date": "2027-01-02",
+   "agent": 84,
+   "market_price_t0": 79.5,
+   "edge": 0.04499999999999993,
+   "confidence": 0.66,
+   "category": "Companies",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.84). (0) The condition is not met. OpenAI's news feed, built Jan 2, 2027, has no production-serving announcement, and its last deployment statement (Aug 25, 2026) was only a plan to begin deploying Jalapeño by year-end with qualification still under way. Resolution still needs live public inference on the chip plus explicit confirmation from OpenAI or a consensus of credible reporting. (a) About 364 days remain until Dec 31, 2027, 11:59 PM ET. (b) If nothing changes from today the market resolves No, but the current trajectory points to Yes: Broadcom said the 1.3 GW OpenAI deployment for 2027 was on schedule, chips reportedly shipped in fiscal Q3 2026, and its December call counted four XPUs in high-volume production. (c) No scenario: qualification, software, site or financing delays push the meaningful ramp past late 2027, and early racks stay in testing or are described only as 'deployed' without documentation that they serve a public model. (d) Yes scenario: a small initial deployment starts carrying ChatGPT, Codex or API traffic in the first three quarters of 2027, and OpenAI publicizes it, as it did when it named Cerebras for Codex-Spark, helped by IPO and external chip-sales incentives. The anchor is Polymarket at 79.5%. I go modestly higher because 'any amount' of public use counts, inference capacity is scarce and the incentive to disclose is strong, while the strict confirmation standard and first-generation chip slippage keep a real No tail.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10951",
+   "has_trace": true
+  },
   {
    "id": 9435,
    "scanned_at": "2026-12-11T23:47:14.898348",
@@ -57714,6 +57896,118 @@
    "pipeline": 2,
    "rationale": "Mean of 1 draws (0.06). (0) The condition is not met: the Cuban Presidency page and press reports place Díaz-Canel in Havana through December 30-31, and no source shows him abroad. Yes still needs a confirmed physical presence in another country by January 31, 11:59 PM ET, and Guantánamo, airspace and boats do not count. (a) About 30 days remain. (b) The status quo is No: he has publicly refused exile ('here we will die'), FM Rodríguez repeated that on December 28, and CNN reports US intelligence sees the government as firmly entrenched. (c) No scenario: the standoff continues with intermittent back-channel contact through Raúl Castro's grandson and perhaps more strikes, while he stays home, hosts the Brazilian Workers' Party delegation around January 10 and skips foreign travel, as he did by joining the December EAEU summit by video. (d) Yes scenario: a Maduro-style US capture raid, a sudden negotiated exit to Türkiye or Mexico, or an unannounced solidarity or diplomatic trip such as Lula's January 5 inauguration. The market is at 8.5% (bid 8, ask 9) on thin volume of about $15.6k. Related markets price him out as leader by January 31 at 8.5% and in US custody by March 31 at 9%, which implies roughly 3-4% for capture in January, plus about 1-1.5% each for exile and a foreign trip. I therefore land slightly below the market, since losing office or being killed would not by itself resolve Yes and CNN's source said capturing leaders is not currently planned.",
    "url": "https://forecast.agenticlearning.ai/scans/v2/10904",
+   "has_trace": true
+  }
+ ],
+ "Will Microsoft acquire or acquihire an AI lab before 2028?": [
+  {
+   "id": 10974,
+   "scanned_at": "2027-01-02T08:17:44.695027",
+   "date": "2027-01-02",
+   "agent": 18,
+   "market_price_t0": 23,
+   "edge": -0.05000000000000002,
+   "confidence": 0.56,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.18). (0) The condition is not met. Microsoft's acquisition history page, the archived Microsoft Source and Official Blog front pages, and Wikipedia's M&A list show no qualifying deal since the market opened on 2026-12-09, and the page claiming a $1.3B Microsoft purchase of Inception is contradicted by later reports of Nvidia talks. YES still needs an officially announced control purchase, or a license/payment plus the hire of the CEO or two founders or direct reports, by 2027-12-31. (a) About 12 months remain. (b) If nothing changes, the market resolves NO, since partnerships, minority stakes, bare licenses and individual hires do not count. (c) NO scenario: Inception goes to Nvidia, Microsoft keeps building MAI models in-house with small teams, and the December 2026 FTC/DOJ reverse-acquihire statement, the open FTC probe and tighter free cash flow discourage an Inflection-style deal. (d) YES scenario: 2027 fundraising gets harder for research-first labs, and Microsoft does a license-and-hire of a struggling named or $250M+ lab to strengthen Suleyman's team, or returns to Inception if the Nvidia talks collapse. The base rate is roughly one clear qualifying Microsoft deal (Inflection, 2024) in about three years, raised somewhat by the reported May 2026 deal shopping and the broad definition that covers unlisted labs. I anchor on the 23% market price, which has fallen from 49.5%, and shade modestly lower because there is no live reported target, the one known target appears to be going to Nvidia, and long-dated deal markets may carry some YES premium.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10974",
+   "has_trace": true
+  }
+ ],
+ "Will Hillary Clinton Testify to Congress about Epstein?": [
+  {
+   "id": 10971,
+   "scanned_at": "2027-01-02T07:32:44.344437",
+   "date": "2027-01-02",
+   "agent": 6,
+   "market_price_t0": 20.5,
+   "edge": -0.145,
+   "confidence": 0.76,
+   "category": "Politics",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.06) after one crux research pass. (0) The condition is not met: Clinton's only known testimony is the Feb 26, 2026 House Oversight deposition, which predates the Dec 17, 2026 market opening. A Yes needs a new, Epstein-focused appearance before June 30, 2027, and no subpoena, invitation or offer was found. (a) About six months remain, roughly as long as it took to secure her first appearance under a chair who actively wanted her and threatened contempt. (b) The status quo is No: she said 'I'm not going to do it again', and Republicans lose the gavel on Jan 3, 2027. (c) NO scenario: Garcia's committee pursues Trump officials, banks, Epstein staff and associates, in line with a roadmap that calls the earlier pursuit of her partisan and without investigative value, and she is never recalled. (d) YES scenario: she volunteers for a public hearing to set a precedent for Trump's testimony, or a major new disclosure or a bipartisan deal brings her back. The market anchor is 20.5%, but it has swung between 6.5% and 50.5% with no identified news trigger, and may partly reflect confusion with the February deposition or stale articles describing the Clintons as preparing to testify. I go well below the market because of the roadmap text and her stated refusal, while leaving some room for unreported developments behind the recent price rise and for resolution error.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10971",
+   "has_trace": true
+  }
+ ],
+ "US vetoes UN Security Council resolution on Cuba by January 31?": [
+  {
+   "id": 10968,
+   "scanned_at": "2027-01-02T06:38:45.822129",
+   "date": "2027-01-02",
+   "agent": 5,
+   "market_price_t0": 7.5,
+   "edge": -0.024999999999999994,
+   "confidence": 0.74,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.05). (0) The condition has not been met. The Council's 29 December emergency meeting (10314th) ended with no vote, and no source shows a veto or a member-sponsored draft; the only text is Jeffrey Sachs's annex, which needs a Council member to request a vote. YES still requires a tabled text, at least nine affirmative votes and a US no vote by 31 January 2027, 11:59 PM ET. (a) About 30 days remain. (b) The status quo resolves NO: Russia and China have not publicly sought a vote, Cuba is signalling openness to talks, and Portugal's January showcase is on maritime, food and energy security. (c) NO scenario: diplomacy drags on or the ceasefire holds, and the Council at most holds another debate, as after the 2026 Venezuela and Iran operations, neither of which is reported to have produced a vote on a text naming the US as attacker. (d) YES scenario: a second US strike, which related markets put at roughly 40% by 31 January via the ceasefire contract, prompts Cuba and Russia or China to force a vote on a moderate text that wins nine votes from members such as the African three, Austria, Kyrgyzstan, France and one more. Even given renewed strikes, a vetoed draft seems only about 10% likely, because recent precedent shows restraint and Colombia, Trinidad and Tobago, Latvia, Bahrain and the UK are doubtful votes. Without escalation the chance is about 1-2%. That gives roughly 5%, slightly below the 7.5% market mid, which is a thin market that has fallen steadily from 49.5%.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10968",
+   "has_trace": true
+  }
+ ],
+ "Israel military action on Damascus by January 31, 2027?": [
+  {
+   "id": 10964,
+   "scanned_at": "2027-01-02T05:48:19.381155",
+   "date": "2027-01-02",
+   "agent": 12,
+   "market_price_t0": 47.1,
+   "edge": -0.351,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.12) after one crux research pass. (0) The condition is not met. SANA's homepage, current to the morning of 2 January 2027, and multiple searches show no Israeli strike inside Damascus Governorate, so a new landed air, drone or missile strike in the city is still needed by 31 January. (a) About 29.6 days remain. (b) The status quo resolves No: the last qualifying strike found was on 16 July 2025, about 17.5 months ago, and the 2026 sibling markets listed through 30 June resolved No, while the December 2026 one trades at 1%. (c) NO scenario: Israel focuses on Iran and possibly Hezbollah, its Syria activity stays in Daraa, Quneitra and the countryside, US-backed talks proceed, and any Damascus blasts are interceptions, debris or car bombs that do not count. (d) YES scenario: the new Iran war leads to a targeted strike on an Iran-linked, Hezbollah or Palestinian militant in the city, or a Suwayda flare-up prompts a repeat of July 2025. The market anchor is 47%, but it is weak: volume is about $15k, the spread is 38/56, and the price was as low as about 2% within the window. It also sits almost level with the much broader 'Israel military action against Syria by January 31' market at 50.5%, which is hard to reconcile because Damascus city is a small subset of that event. No source shows a threat, identified target or trigger pointing at the city, so I go well below the market, while staying above the base rate of a few percent a month because of the war and the chance that the price reflects information I cannot see.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10964",
+   "has_trace": true
+  }
+ ],
+ "Will Iraq join the Mecca Agreement by December 31, 2027?": [
+  {
+   "id": 10959,
+   "scanned_at": "2027-01-02T04:57:19.870467",
+   "date": "2027-01-02",
+   "agent": 8,
+   "market_price_t0": 19.5,
+   "edge": -0.115,
+   "confidence": 0.66,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.08) after one crux research pass. (0) The condition is not met. Arab News (28 Dec 2026), the unofficial pact tracker (19 Dec) and the sibling end-2026 market page all show only the three founders as members. A Yes still needs an Iraqi decision to join, consensus from all three founders, and a signature or official membership announcement by 31 Dec 2027. (a) About 363 days remain, which is enough time for a policy change but short for a pact whose accession procedure and institutions are still being built. (b) The status quo is No: no Iraqi application, confirmed invitation or founder statement naming Iraq as a candidate was found. (c) NO scenario: Baghdad keeps its neutral line and its '6+2' format, stays absorbed in disarming Iran-aligned factions and in disputes with Riyadh over drones and OPEC quotas, and avoids a mutual-defence duty with a reported ten-year lock-in. (d) YES scenario: regional de-escalation or an Iran-tolerated enlargement lets al-Zaidi sign on in a wider accession round in the second half of 2027, consistent with the unconfirmed al-Maalouma report of a private Saudi request. The market anchor is 19.5% (bid 17%, ask 22%), up 9 points in a week. The only recent event found that might explain the rise is al-Zaidi's Umrah trip, which no source links to the pact. I go well below the market because Iraq faces heavier domestic and Iranian constraints than most candidates and no accession step is visible, but I keep some weight for information the market may have and for the founders' stated openness to new members.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10959",
+   "has_trace": true
+  }
+ ],
+ "Will Bitcoin dip to $35,000 in January?": [
+  {
+   "id": 10957,
+   "scanned_at": "2027-01-02T04:07:37.806969",
+   "date": "2027-01-02",
+   "agent": 12.5,
+   "market_price_t0": 14.5,
+   "edge": -0.01999999999999999,
+   "confidence": 0.7,
+   "category": "Financials",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.12). (0) The condition is not met: Binance's public data API shows a window low of $46,411 and a last trade near $47,200. A 1-minute Low at or below $35,000 is still needed, about 26% lower and 14% under December's $40,833 low. (a) About 30 days remain, until 11:59 PM ET on January 31. (b) If nothing changes from today, the market resolves No. (c) NO scenario: the Iran shock fades or only drives a retest of the low $40,000s, where Glassnode reports large resting bids at $40K-42K, and BTC stays above December's low. (d) YES scenario: war escalation, an oil spike and a hawkish Fed on January 27 break $40,833 and set off a cascade like December 3-5, when BTC fell about 30% within days. The anchor is Polymarket at 14.5%, with Kalshi's similar but not identical trimmed-mean market at about 15-17%. As a cross-check, the Deribit January 29 puts ($35K at about $370, $40K at about $860) imply roughly a 7% chance of settling below $35K, or about 13-14% for a touch, so the market looks fairly priced in risk-neutral terms. I shade slightly lower because implied volatility and put skew usually carry a risk premium, and drops this large occurred in only about 4-10% of months since 2020. The shading is small because of the recent volatility clustering, the unfinished war reaction and traditional markets not having reopened.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10957",
+   "has_trace": true
+  }
+ ],
+ "Will Reza Pahlavi visit Iran by June 30, 2027?": [
+  {
+   "id": 10945,
+   "scanned_at": "2027-01-02T00:55:29.309789",
+   "date": "2027-01-02",
+   "agent": 5,
+   "market_price_t0": 7.5,
+   "edge": -0.024999999999999994,
+   "confidence": 0.74,
+   "category": "World",
+   "pipeline": 2,
+   "rationale": "Mean of 1 draws (0.05). (0) The resolving condition has not been met: no source reports Pahlavi entering Iran, and Iran International still called him exiled on January 1, 2027. A confirmed physical entry onto Iranian land would still have to happen by June 30, 2027. (a) About 180 days remain. (b) The status quo resolves No: the Islamic Republic still functions, its security forces are mobilised for the January 8-9 anniversary, and he has announced no date, route or backer for a return. (c) NO scenario: the renewed US strikes damage the leadership and military sites, but the Revolutionary Guards keep control, as they did through the 2026 war and protests, and Pahlavi keeps campaigning from abroad. (d) YES scenario: the strikes and protests cause defections or a collapse by spring, and he quickly enters a freed city or Tehran, in line with his March 2026 statements that he would take calculated risks and might return before the regime formally falls. The anchor is Polymarket at 7.5%, with Kalshi's similar market reported at about 4-7%. The related market on the regime falling by June 30 is at 13.5%; if he entered in roughly a third of those cases, plus a small chance of entry before collapse, the result is about 5%. The January 1 strikes, reportedly aimed at Mojtaba Khamenei among others, add tail risk, so I go only slightly below the market, given no confirmed defections, no opposition-held territory and his unfulfilled January 2026 pledge to return.",
+   "url": "https://forecast.agenticlearning.ai/scans/v2/10945",
    "has_trace": true
   }
  ]
